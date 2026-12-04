@@ -1,0 +1,53 @@
+"""news-brief CLI.
+
+  python tools/brief.py gather <slug> [--extra extra.json]   -> compact candidate lines on stdout
+  python tools/brief.py publish <slug> <picks.json> [--no-send]
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.stdout.reconfigure(encoding="utf-8")
+
+from newsbrief.feeds import fetch_feeds  # noqa: E402
+from newsbrief.paywall import load_paywalls  # noqa: E402
+from newsbrief.prepare import prepare, to_compact  # noqa: E402
+from newsbrief.state import load_state  # noqa: E402
+from newsbrief.topic import load_topic  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+PAYWALLS = ROOT / ".claude" / "skills" / "news-brief" / "paywalls.txt"
+GATHER_OUT = ROOT / "gather.tmp.json"
+
+
+def cmd_gather(args) -> int:
+    topic = load_topic(ROOT / "topics" / f"{args.slug}.md")
+    raw = fetch_feeds(topic.feeds)
+    if args.extra:
+        raw.extend(json.loads(Path(args.extra).read_text(encoding="utf-8")))
+    state = load_state(ROOT / "state" / f"{args.slug}.json")
+    items = prepare(raw, topic, state, load_paywalls(PAYWALLS), datetime.now(timezone.utc))
+    GATHER_OUT.write_text(json.dumps({str(i["id"]): i for i in items}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(to_compact(items))
+    print(f"kept {len(items)} of {len(raw)} from {len(topic.feeds)} feeds", file=sys.stderr)
+    return 0
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(prog="brief")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    g = sub.add_parser("gather")
+    g.add_argument("slug")
+    g.add_argument("--extra")
+    g.set_defaults(func=cmd_gather)
+    args = ap.parse_args(argv)
+    return args.func(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
