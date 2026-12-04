@@ -1,0 +1,81 @@
+"""Per-topic memory: what was already sent, and when the last run happened."""
+from __future__ import annotations
+
+import json
+import re
+import unicodedata
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+
+DEFAULT_WINDOW = timedelta(hours=24)
+MAX_WINDOW = timedelta(hours=72)
+TRACKING = ("utm_", "fbclid", "gclid", "mc_cid", "mc_eid", "ocid", "cmpid")
+
+
+def load_state(path: Path) -> dict:
+    path = Path(path)
+    if not path.exists():
+        return {"last_run": None, "seen": []}
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def save_state(path: Path, state: dict) -> None:
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def normalize_url(url: str) -> str:
+    if not (url or "").strip():
+        return ""  # summary-only items have no link; never match them by URL
+    parts = urlsplit(url.strip())
+    host = parts.netloc.lower()
+    if host.startswith("www."):
+        host = host[4:]
+    query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
+             if not k.lower().startswith(TRACKING)]
+    path = parts.path.rstrip("/")
+    return urlunsplit((parts.scheme.lower() or "https", host, path, urlencode(query), ""))
+
+
+def fingerprint(title: str) -> str:
+    text = unicodedata.normalize("NFKD", title or "").encode("ascii", "ignore").decode().lower()
+    words = {w for w in re.split(r"[^a-z0-9]+", text) if len(w) >= 3}
+    return " ".join(sorted(words))
+
+
+def _parse(ts: str) -> datetime:
+    dt = datetime.fromisoformat(ts.replace("Z", "+00:00"))
+    return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+
+
+def window_start(state: dict, now: datetime) -> datetime:
+    last = state.get("last_run")
+    if not last:
+        return now - DEFAULT_WINDOW
+    return max(_parse(last), now - MAX_WINDOW)
+
+
+def is_seen(state: dict, item: dict) -> bool:
+    url = normalize_url(item.get("url", ""))
+    fp = fingerprint(item.get("title", ""))
+    for e in state.get("seen", []):
+        if (url and e.get("url") == url) or (fp and e.get("fp") == fp):
+            return True
+    return False
+
+
+def record(state: dict, items: list[dict], now: datetime) -> None:
+    for it in items:
+        state.setdefault("seen", []).append({
+            "url": normalize_url(it.get("url") or ""),
+            "fp": fingerprint(it.get("title", "")),
+            "at": now.isoformat(),
+        })
+    state["last_run"] = now.isoformat()
+
+
+def prune(state: dict, now: datetime, days: int = 30) -> None:
+    cutoff = now - timedelta(days=days)
+    state["seen"] = [e for e in state.get("seen", []) if _parse(e["at"]) >= cutoff]
