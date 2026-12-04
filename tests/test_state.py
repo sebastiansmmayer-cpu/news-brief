@@ -67,3 +67,11 @@ def test_summary_only_items_do_not_match_by_url():
     st = {"last_run": None, "seen": []}
     record(st, [{"url": None, "title": "First paywalled story about tariffs"}], NOW)
     assert not is_seen(st, {"url": None, "title": "Second different story about batteries"})
+
+
+def test_record_also_remembers_original_feed_title_and_url():
+    st = {"last_run": None, "seen": []}
+    record(st, [{"url": "https://free.com/x", "title": "Rewritten English headline",
+                 "orig_url": "https://news.google.com/rss/articles/ABC", "orig_title": "BMW kündigt Werk an"}], NOW)
+    assert is_seen(st, {"url": "https://news.google.com/rss/articles/ABC", "title": "zzz other"})
+    assert is_seen(st, {"url": "https://x.com/q", "title": "BMW kündigt Werk an"})

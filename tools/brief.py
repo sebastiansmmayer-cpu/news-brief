@@ -1,6 +1,7 @@
 """news-brief CLI.
 
   python tools/brief.py gather <slug> [--extra extra.json]   -> compact candidate lines on stdout
+  python tools/brief.py show <id> [<id> ...]                -> original fields for picked ids
   python tools/brief.py publish <slug> <picks.json> [--no-send]
 """
 from __future__ import annotations
@@ -39,6 +40,15 @@ def cmd_gather(args) -> int:
     return 0
 
 
+def cmd_show(args) -> int:
+    data = json.loads(GATHER_OUT.read_text(encoding="utf-8"))
+    for i in args.ids:
+        it = data[str(i)]
+        print(json.dumps({"id": it["id"], "orig_title": it["title"], "orig_url": it["url"],
+                          "source": it["source"], "published": it["published"]}, ensure_ascii=False))
+    return 0
+
+
 def cmd_publish(args) -> int:
     r = publish(args.slug, Path(args.picks), datetime.now(timezone.utc), ROOT, send=not args.no_send)
     print(json.dumps(r))
@@ -52,6 +62,9 @@ def main(argv=None) -> int:
     g.add_argument("slug")
     g.add_argument("--extra")
     g.set_defaults(func=cmd_gather)
+    sh = sub.add_parser("show")
+    sh.add_argument("ids", nargs="+")
+    sh.set_defaults(func=cmd_show)
     p = sub.add_parser("publish")
     p.add_argument("slug")
     p.add_argument("picks")

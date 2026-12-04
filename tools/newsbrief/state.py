@@ -68,11 +68,13 @@ def is_seen(state: dict, item: dict) -> bool:
 
 def record(state: dict, items: list[dict], now: datetime) -> None:
     for it in items:
-        state.setdefault("seen", []).append({
-            "url": normalize_url(it.get("url") or ""),
-            "fp": fingerprint(it.get("title", "")),
-            "at": now.isoformat(),
-        })
+        # the published (rewritten) version and the original feed version both count as seen
+        for url_key, title_key in (("url", "title"), ("orig_url", "orig_title")):
+            url, title = it.get(url_key) or "", it.get(title_key) or ""
+            if url_key == "orig_url" and not (url or title):
+                continue
+            state.setdefault("seen", []).append({
+                "url": normalize_url(url), "fp": fingerprint(title), "at": now.isoformat()})
     state["last_run"] = now.isoformat()
 
 

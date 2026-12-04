@@ -1,0 +1,28 @@
+---
+name: news-brief
+description: Produce today's news briefing for one topic in this repo (topics/<slug>.md), publish it to GitHub Pages and push a phone notification. Use for "/news-brief <slug>" or "run the <topic> brief".
+---
+
+# news-brief
+
+Argument: a topic slug (a file in `topics/`). If none is given, list the slugs and stop.
+Run from the repo root. Use `python3`, or `python` if `python3` is missing.
+
+## Budget (hard rules; this runs daily, so tokens matter)
+- Never WebFetch a feed. Python reads feeds; you read only the compact lines it prints.
+- At most 2 gap-filling WebSearches, and at most 8 WebFetch calls per run. No subagents.
+- Don't re-read files you wrote. Don't read `gather.tmp.json`; use `brief.py show` instead.
+- Keep summaries short: 3 sentences for deep picks, 1–2 for the rest.
+
+## Steps
+1. Read only the body (the text after the second `+++`) of `topics/<slug>.md`. That text is the reader's interests. Note `max_items` and `deep_items` from the frontmatter.
+2. Run `python3 tools/brief.py gather <slug>`. Each line on stdout is `id|source|date|title|snippet|flags`. Flags: `C<n>` = covered by n outlets (a strong importance signal); `PW` = paywalled; `GN` = Google News redirect link (no usable URL).
+3. Only if fewer than `max_items` lines look relevant: run at most 2 WebSearches built from the interests. Write the results to `extra.tmp.json` as `[{"title","url","source","published"}]` (ISO dates) and re-run `gather <slug> --extra extra.tmp.json`.
+4. Pick up to `max_items` ids that matter most for the interests. Prefer `C<n>` stories and real news over opinion. Never pad: on a slow day, pick fewer, even 0. Mark the top `deep_items` as **deep**.
+5. Run `python3 tools/brief.py show <id> <id> ...` for your picks. It prints `orig_title`, `orig_url`, `source` and `published` per id.
+6. **Links:** a pick flagged `PW` or `GN` needs a free link. Run one WebSearch for the headline, passing the paywall domains as `blocked_domains` (ft.com, wsj.com, bloomberg.com, nytimes.com, washingtonpost.com, businessinsider.com, economist.com, theinformation.com, handelsblatt.com). Take a result from a reputable outlet, and prefer the original publisher or a wire service over aggregators. If none, set `url` to null ("summary only"). The search answer already summarizes the story: **use it as the detail source for that pick**; don't fetch the page as well.
+7. **Deep picks not covered by step 6** (they have a direct link): WebFetch once with the prompt "In ≤120 words: the key facts, numbers and why it matters. Last line: PAYWALL yes/no." If PAYWALL yes, run step 6 for that pick. Other picks are summarized from their snippet only.
+8. Write `picks.tmp.json`: `{"tldr": [2–3 short bullets], "items": [{"title","url","source","published","summary","orig_title","orig_url"}]}`. Copy `orig_title`/`orig_url`/`published` from step 5 unchanged; they're how tomorrow's run recognizes the story. Write everything else in English, factual and with no hype; translate German headlines. Clean up `source` (for example "TechCrunch", not the feed's long name). Most important first. Deep picks get 3 sentences, the rest 1–2. Never state what no source said.
+9. Run `python3 tools/brief.py publish <slug> picks.tmp.json`. It prints `{"page_url","count","ntfy_status"}`.
+10. Run `git add docs state && git commit -m "brief: <slug> <YYYY-MM-DD>"`. Then `git push` if a remote exists.
+11. Delete `*.tmp.json`. Reply in one line: the page URL, the item count and the ntfy status.
