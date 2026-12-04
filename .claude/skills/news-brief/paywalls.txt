@@ -1,0 +1,26 @@
+# Known paywalled sites. One per line: a domain (covers subdomains) or domain/path-prefix.
+# A story from these may be summarized, but its link is replaced by a free source or dropped.
+ft.com
+wsj.com
+bloomberg.com
+economist.com
+nytimes.com
+washingtonpost.com
+theinformation.com
+businessinsider.com
+barrons.com
+theathletic.com
+hbr.org
+reuters.com/plus
+handelsblatt.com
+faz.net/aktuell/wirtschaft
+sueddeutsche.de
+zeit.de/zplus
+spiegel.de/plus
+welt.de/plus
+wiwo.de
+manager-magazin.de
+automobilwoche.de
+autonews.com
+heise.de/select
+golem.de/plus
