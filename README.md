@@ -11,7 +11,7 @@ The cloud scheduled tasks run the same command every morning.
 2. Edit `name`, `keywords`, `feeds`, `exclude`, and the text below the second `+++` (what you care about, what to skip).
    - Google News feed: `https://news.google.com/rss/search?q=<query>+when:1d&hl=en-US&gl=US&ceid=US:en`
    - Bing News feed: `https://www.bing.com/news/search?format=rss&setmkt=en-US&setlang=en&q=<query>` (keep queries simple)
-3. Give it its own `ntfy_topic`: `newsbrief-<slug>-` plus the output of `python -c "import secrets;print(secrets.token_hex(6))"`.
+3. Give it its own notification channel (see "Phone notifications").
 4. Try it with `python tools/brief.py gather <slug>` and check that the lines look relevant. Then add a cloud schedule for it.
 
 ## Settings per topic
@@ -23,11 +23,19 @@ The cloud scheduled tasks run the same command every morning.
 | `exclude` | [] | whole words that drop a headline |
 
 ## Phone notifications
-Install the **ntfy** app (Android/iOS), tap +, and subscribe to each topic's `ntfy_topic` value on the server `ntfy.sh`.
-Treat the names like passwords: anyone who knows a name can read its notifications.
+Each topic pushes to a secret ntfy channel name. Anyone who knows the name can read **and send** to it, so the names are never stored in this public repo:
+- **Locally:** `ntfy.local.toml` (git-ignored), one line per topic: `bmw = "newsbrief-bmw-<random>"`. Make a random part with `python -c "import secrets;print(secrets.token_hex(8))"`.
+- **Cloud schedule:** an environment variable per topic, `NEWSBRIEF_NTFY_<SLUG>` (for example `NEWSBRIEF_NTFY_BMW`), with the same value.
+
+On the phone, install the **ntfy** app, tap +, and subscribe to each channel name on `ntfy.sh`.
+The ping is only sent after the briefing has been pushed to GitHub.
 
 ## Paywalls
 `.claude/skills/news-brief/paywalls.txt` lists paywalled sites. Stories from them are summarized, but linked only through a free outlet covering the same story, or shown as "summary only".
+
+## Setup checklist
+- Put your GitHub Pages address in `site.toml` (`base_url`).
+- Python 3.11 or newer (for `tomllib`).
 
 ## Tests
 `python -m pip install -r requirements-dev.txt && python -m pytest`

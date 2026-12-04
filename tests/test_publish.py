@@ -2,7 +2,8 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-from newsbrief.publish import publish
+from newsbrief import publish as pub
+from newsbrief.publish import notify, publish
 
 REAL = Path(__file__).resolve().parent.parent
 NOW = datetime(2026, 12, 4, 23, 30, tzinfo=timezone.utc)  # already 5 Dec in Berlin
@@ -27,19 +28,45 @@ def setup_root(tmp_path):
 
 def test_publish_writes_files_and_state(tmp_path):
     p = setup_root(tmp_path)
-    r = publish("bmw", p, NOW, tmp_path, send=False)
+    r = publish("bmw", p, NOW, tmp_path)
     d = tmp_path / "docs"
     assert (d / "bmw" / "2026-12-05.html").exists()
     assert (d / "bmw" / "index.html").read_text(encoding="utf-8") == (d / "bmw" / "2026-12-05.html").read_text(encoding="utf-8")
     assert (d / "bmw" / "archive.html").exists() and (d / ".nojekyll").exists()
     st = json.loads((tmp_path / "state" / "bmw.json").read_text(encoding="utf-8"))
     assert len(st["seen"]) == 2 and st["last_run"]
-    assert r == {"page_url": "https://u.github.io/news-brief/bmw/", "count": 2, "ntfy_status": None}
+    assert r == {"page_url": "https://u.github.io/news-brief/bmw/", "count": 2}
 
 
 def test_publish_home_lists_all_topics(tmp_path):
     p = setup_root(tmp_path)
-    publish("bmw", p, NOW, tmp_path, send=False)
-    publish("ai", p, NOW, tmp_path, send=False)
+    publish("bmw", p, NOW, tmp_path)
     home = (tmp_path / "docs" / "index.html").read_text(encoding="utf-8")
     assert 'href="bmw/"' in home and 'href="ai/"' in home
+
+
+def test_home_is_stable_across_runs(tmp_path):
+    p = setup_root(tmp_path)
+    publish("bmw", p, NOW, tmp_path)
+    first = (tmp_path / "docs" / "index.html").read_text(encoding="utf-8")
+    publish("ai", p, NOW, tmp_path)
+    assert (tmp_path / "docs" / "index.html").read_text(encoding="utf-8") == first  # no push conflicts between topics
+
+
+def test_notify_uses_local_topic_and_page_url(tmp_path, monkeypatch):
+    p = setup_root(tmp_path)
+    (tmp_path / "ntfy.local.toml").write_text('bmw = "newsbrief-bmw-0123456789ab"\n', encoding="utf-8")
+    monkeypatch.delenv("NEWSBRIEF_NTFY_BMW", raising=False)
+    sent = {}
+    monkeypatch.setattr(pub, "send_ntfy", lambda payload: sent.update(payload) or 200)
+    assert notify("bmw", p, tmp_path) == 200
+    assert sent["topic"] == "newsbrief-bmw-0123456789ab"
+    assert sent["click"] == "https://u.github.io/news-brief/bmw/"
+
+
+def test_notify_without_topic_skips(tmp_path, monkeypatch, capsys):
+    p = setup_root(tmp_path)
+    monkeypatch.delenv("NEWSBRIEF_NTFY_BMW", raising=False)
+    monkeypatch.setattr(pub, "send_ntfy", lambda payload: 1 / 0)
+    assert notify("bmw", p, tmp_path) is None
+    assert "no ntfy topic" in capsys.readouterr().err

@@ -60,5 +60,10 @@ def test_render_rejects_javascript_urls():
 def test_archive_and_home():
     a = render_topic_archive(T, ["2026-12-04", "2026-12-03"])
     assert 'href="2026-12-04.html"' in a and a.index("2026-12-04") < a.index("2026-12-03")
-    h = render_home([{"slug": "bmw", "name": "BMW", "latest_date": "2026-12-04", "count": 7}])
-    assert 'href="bmw/"' in h and "7 items" in h and 'content="noindex' in h
+    h = render_home([{"slug": "bmw", "name": "BMW"}, {"slug": "ai", "name": "AI"}])
+    assert 'href="bmw/"' in h and 'href="ai/"' in h and 'content="noindex' in h
+
+
+def test_render_never_links_google_news():
+    h = page([item(url="https://news.google.com/rss/articles/CBMiABC?oc=5")])
+    assert "news.google.com" not in h and "summary only" in h

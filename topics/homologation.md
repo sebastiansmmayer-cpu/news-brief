@@ -16,7 +16,6 @@ languages = ["en", "de"]
 max_items = 8
 max_candidates = 30
 deep_items = 3
-ntfy_topic = "newsbrief-homologation-a1129354579e"
 +++
 What I care about: new or changed vehicle regulations and type-approval rules (UNECE WP.29 regulations and
 GTRs, EU type-approval incl. GSR2, Euro 7, cybersecurity R155/R156, ADAS/automated driving rules, China GB

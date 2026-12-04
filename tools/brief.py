@@ -2,7 +2,8 @@
 
   python tools/brief.py gather <slug> [--extra extra.json]   -> compact candidate lines on stdout
   python tools/brief.py show <id> [<id> ...]                -> original fields for picked ids
-  python tools/brief.py publish <slug> <picks.json> [--no-send]
+  python tools/brief.py publish <slug> <picks.json>         -> writes docs/ + state/
+  python tools/brief.py notify <slug> <picks.json>          -> phone push (run after git push)
 """
 from __future__ import annotations
 
@@ -19,7 +20,7 @@ from newsbrief.feeds import fetch_feeds  # noqa: E402
 from newsbrief.paywall import load_paywalls  # noqa: E402
 from newsbrief.prepare import prepare, to_compact  # noqa: E402
 from newsbrief.state import load_state  # noqa: E402
-from newsbrief.publish import publish  # noqa: E402
+from newsbrief.publish import notify, publish  # noqa: E402
 from newsbrief.topic import load_topic  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -50,8 +51,12 @@ def cmd_show(args) -> int:
 
 
 def cmd_publish(args) -> int:
-    r = publish(args.slug, Path(args.picks), datetime.now(timezone.utc), ROOT, send=not args.no_send)
-    print(json.dumps(r))
+    print(json.dumps(publish(args.slug, Path(args.picks), datetime.now(timezone.utc), ROOT)))
+    return 0
+
+
+def cmd_notify(args) -> int:
+    print(json.dumps({"ntfy_status": notify(args.slug, Path(args.picks), ROOT)}))
     return 0
 
 
@@ -68,8 +73,11 @@ def main(argv=None) -> int:
     p = sub.add_parser("publish")
     p.add_argument("slug")
     p.add_argument("picks")
-    p.add_argument("--no-send", action="store_true")
     p.set_defaults(func=cmd_publish)
+    n = sub.add_parser("notify")
+    n.add_argument("slug")
+    n.add_argument("picks")
+    n.set_defaults(func=cmd_notify)
     args = ap.parse_args(argv)
     return args.func(args)
 

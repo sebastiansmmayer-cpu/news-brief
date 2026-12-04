@@ -11,8 +11,8 @@ def test_window_first_run():
 
 
 def test_window_uses_last_run():
-    st = {"last_run": (NOW - timedelta(hours=6)).isoformat(), "seen": []}
-    assert window_start(st, NOW) == NOW - timedelta(hours=6)
+    st = {"last_run": (NOW - timedelta(hours=24)).isoformat(), "seen": []}
+    assert window_start(st, NOW) == NOW - timedelta(hours=30)  # 6h overlap for late-indexed articles
 
 
 def test_window_capped_at_72h():
@@ -24,7 +24,7 @@ def test_seen_by_normalized_url():
     st = {"last_run": None, "seen": []}
     record(st, [{"url": "https://www.x.com/a/?utm_source=t#frag", "title": "Something else entirely"}], NOW)
     assert is_seen(st, {"url": "https://x.com/a", "title": "Unrelated headline here"})
-    assert normalize_url("https://WWW.X.com/a/?utm_medium=a&id=5&fbclid=z") == "https://x.com/a?id=5"
+    assert normalize_url("https://WWW.X.com/a/?utm_medium=a&id=5&fbclid=z") == "//x.com/a?id=5"
 
 
 def test_seen_by_title_fingerprint():
@@ -75,3 +75,15 @@ def test_record_also_remembers_original_feed_title_and_url():
                  "orig_url": "https://news.google.com/rss/articles/ABC", "orig_title": "BMW kündigt Werk an"}], NOW)
     assert is_seen(st, {"url": "https://news.google.com/rss/articles/ABC", "title": "zzz other"})
     assert is_seen(st, {"url": "https://x.com/q", "title": "BMW kündigt Werk an"})
+
+
+def test_seen_by_near_identical_title():
+    st = {"last_run": None, "seen": []}
+    record(st, [{"url": "https://a.com/1", "title": "OpenAI releases GPT-6 model"}], NOW)
+    assert is_seen(st, {"url": "https://b.com/2", "title": "OpenAI releases its GPT-6 model"})
+
+
+def test_seen_ignores_scheme():
+    st = {"last_run": None, "seen": []}
+    record(st, [{"url": "https://x.com/a", "title": "Something"}], NOW)
+    assert is_seen(st, {"url": "http://x.com/a", "title": "Totally different words"})

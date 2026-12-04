@@ -14,7 +14,6 @@ languages = ["en", "de"]
 max_items = 8
 max_candidates = 30
 deep_items = 3
-ntfy_topic = "newsbrief-bmw-03e07b2a2f0e"
 +++
 What I care about: BMW Group strategy, management changes, earnings and sales figures, production and plants,
 Neue Klasse and EV/battery news, software and autonomous driving, regulation and homologation topics affecting BMW,

@@ -15,7 +15,6 @@ languages = ["en"]
 max_items = 8
 max_candidates = 30
 deep_items = 3
-ntfy_topic = "newsbrief-ai-627b16e0cd41"
 +++
 What I care about: major model releases and capabilities, moves by the big AI labs and big tech
 (OpenAI, Anthropic, Google, Meta, Microsoft, Nvidia, Apple, Amazon, Mistral, Chinese labs),

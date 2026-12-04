@@ -19,9 +19,12 @@ main{{max-width:680px;margin:0 auto;padding:28px 20px 60px}}a{{color:#1f5fbf}}li
 
 
 def _safe_url(url: str | None) -> str | None:
-    if url and url.strip().lower().startswith(("http://", "https://")):
-        return url.strip()
-    return None
+    url = (url or "").strip()
+    if not url.lower().startswith(("http://", "https://")):
+        return None
+    if "news.google.com" in url.lower().split("/")[2]:
+        return None  # redirect link, never a real article URL
+    return url
 
 
 def _date(ts: str) -> str:
@@ -68,8 +71,7 @@ def render_topic_archive(topic: Topic, dates: list[str]) -> str:
 
 
 def render_home(entries: list[dict]) -> str:
-    rows = "".join(
-        f'<li><a href="{escape(e["slug"])}/">{escape(e["name"])}</a> '
-        f'<span class="m">· {escape(e["latest_date"])} · {int(e["count"])} items</span></li>'
-        for e in sorted(entries, key=lambda e: e["latest_date"], reverse=True))
+    # static (topic list only) so concurrent topic runs never conflict on this file
+    rows = "".join(f'<li><a href="{escape(e["slug"])}/">{escape(e["name"])}</a></li>'
+                   for e in sorted(entries, key=lambda e: e["name"].lower()))
     return PAGE.format(title="News briefs", body=f"<ul>{rows}</ul>")

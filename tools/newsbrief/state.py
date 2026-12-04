@@ -9,6 +9,8 @@ from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 DEFAULT_WINDOW = timedelta(hours=24)
+OVERLAP = timedelta(hours=6)  # feeds list some articles hours after their pubDate; dedup handles repeats
+SIMILAR = 0.5  # Jaccard overlap of title words that counts as the same story
 MAX_WINDOW = timedelta(hours=72)
 TRACKING = ("utm_", "fbclid", "gclid", "mc_cid", "mc_eid", "ocid", "cmpid")
 
@@ -36,7 +38,7 @@ def normalize_url(url: str) -> str:
     query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
              if not k.lower().startswith(TRACKING)]
     path = parts.path.rstrip("/")
-    return urlunsplit((parts.scheme.lower() or "https", host, path, urlencode(query), ""))
+    return urlunsplit(("", host, path, urlencode(query), ""))  # scheme dropped: http and https match
 
 
 def fingerprint(title: str) -> str:
@@ -54,14 +56,17 @@ def window_start(state: dict, now: datetime) -> datetime:
     last = state.get("last_run")
     if not last:
         return now - DEFAULT_WINDOW
-    return max(_parse(last), now - MAX_WINDOW)
+    return max(_parse(last) - OVERLAP, now - MAX_WINDOW)
 
 
 def is_seen(state: dict, item: dict) -> bool:
     url = normalize_url(item.get("url", ""))
-    fp = fingerprint(item.get("title", ""))
+    words = set(fingerprint(item.get("title", "")).split())
     for e in state.get("seen", []):
-        if (url and e.get("url") == url) or (fp and e.get("fp") == fp):
+        if url and e.get("url") == url:
+            return True
+        seen_words = set(e.get("fp", "").split())
+        if words and seen_words and len(words & seen_words) / len(words | seen_words) >= SIMILAR:
             return True
     return False
 

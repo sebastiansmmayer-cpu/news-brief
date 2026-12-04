@@ -1,11 +1,12 @@
 """Load topic files: TOML frontmatter between +++ lines, then free-text guidance."""
 from __future__ import annotations
 
+import os
 import tomllib
 from dataclasses import dataclass, field
 from pathlib import Path
 
-REQUIRED = ("name", "keywords", "feeds", "ntfy_topic")
+REQUIRED = ("name", "keywords", "feeds")
 
 
 @dataclass
@@ -14,7 +15,7 @@ class Topic:
     name: str
     keywords: list[str]
     feeds: list[str]
-    ntfy_topic: str
+    ntfy_topic: str = ""  # never stored in topic files (public repo); see ntfy_topic_for
     guidance: str = ""
     exclude: list[str] = field(default_factory=list)
     languages: list[str] = field(default_factory=lambda: ["en"])
@@ -39,3 +40,14 @@ def load_topic(path: Path) -> Topic:
 
 def load_site(path: Path) -> dict:
     return tomllib.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def ntfy_topic_for(slug: str, local_file: Path) -> str | None:
+    """Secret ntfy topic: env NEWSBRIEF_NTFY_<SLUG> (cloud), else git-ignored ntfy.local.toml (local)."""
+    env = os.environ.get(f"NEWSBRIEF_NTFY_{slug.upper().replace('-', '_')}")
+    if env:
+        return env.strip()
+    local_file = Path(local_file)
+    if local_file.exists():
+        return tomllib.loads(local_file.read_text(encoding="utf-8")).get(slug)
+    return None

@@ -2,3 +2,4 @@ __pycache__/
 .pytest_cache/
 *.tmp.json
 .superpowers/
+ntfy.local.toml
