@@ -1,0 +1,64 @@
+from pathlib import Path
+
+from newsbrief.render import render_brief, render_home, render_topic_archive
+from newsbrief.topic import Topic
+
+ROOT = Path(__file__).resolve().parent.parent
+TPL = (ROOT / ".claude" / "skills" / "news-brief" / "template.html").read_text(encoding="utf-8")
+T = Topic(slug="bmw", name="BMW", keywords=[], feeds=[], ntfy_topic="x" * 16)
+
+
+def item(**kw):
+    d = {"title": "BMW opens plant", "url": "https://a.com/1", "source": "Reuters",
+         "published": "2026-12-04T06:00:00+00:00", "summary": "It opened."}
+    d.update(kw)
+    return d
+
+
+def page(items, tldr=("One",)):
+    return render_brief(T, {"tldr": list(tldr), "items": items}, "2026-12-04", TPL)
+
+
+def test_render_has_noindex():
+    assert '<meta name="robots" content="noindex' in page([item()])
+
+
+def test_render_escapes_html():
+    h = page([item(title="<script>x</script>", summary="a & <b>b</b>")], tldr=["<i>t</i>"])
+    assert "<script>x" not in h and "&lt;script&gt;x&lt;/script&gt;" in h
+    assert "<b>b</b>" not in h and "<i>t</i>" not in h
+
+
+def test_render_umlauts():
+    h = page([item(title="Zulassung für Fahrzeuge")])
+    assert "Zulassung für Fahrzeuge" in h
+    assert '<meta charset="utf-8">' in h
+
+
+def test_render_summary_only_has_no_link():
+    h = page([item(url=None)])
+    section = h.split('class="items"', 1)[1]
+    assert "<a " not in section.split("</ol>")[0]
+    assert "summary only" in h
+
+
+def test_render_quiet_day():
+    h = page([], tldr=[])
+    assert "Quiet day" in h
+
+
+def test_render_links_open_new_tab_noopener():
+    h = page([item()])
+    assert 'href="https://a.com/1" target="_blank" rel="noopener noreferrer"' in h
+
+
+def test_render_rejects_javascript_urls():
+    h = page([item(url="javascript:alert(1)")])
+    assert "javascript:" not in h
+
+
+def test_archive_and_home():
+    a = render_topic_archive(T, ["2026-12-04", "2026-12-03"])
+    assert 'href="2026-12-04.html"' in a and a.index("2026-12-04") < a.index("2026-12-03")
+    h = render_home([{"slug": "bmw", "name": "BMW", "latest_date": "2026-12-04", "count": 7}])
+    assert 'href="bmw/"' in h and "7 items" in h and 'content="noindex' in h
