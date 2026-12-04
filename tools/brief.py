@@ -18,6 +18,7 @@ from newsbrief.feeds import fetch_feeds  # noqa: E402
 from newsbrief.paywall import load_paywalls  # noqa: E402
 from newsbrief.prepare import prepare, to_compact  # noqa: E402
 from newsbrief.state import load_state  # noqa: E402
+from newsbrief.publish import publish  # noqa: E402
 from newsbrief.topic import load_topic  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -38,6 +39,12 @@ def cmd_gather(args) -> int:
     return 0
 
 
+def cmd_publish(args) -> int:
+    r = publish(args.slug, Path(args.picks), datetime.now(timezone.utc), ROOT, send=not args.no_send)
+    print(json.dumps(r))
+    return 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="brief")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -45,6 +52,11 @@ def main(argv=None) -> int:
     g.add_argument("slug")
     g.add_argument("--extra")
     g.set_defaults(func=cmd_gather)
+    p = sub.add_parser("publish")
+    p.add_argument("slug")
+    p.add_argument("picks")
+    p.add_argument("--no-send", action="store_true")
+    p.set_defaults(func=cmd_publish)
     args = ap.parse_args(argv)
     return args.func(args)
 
