@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-04T21:59:00.276093+00:00",
+ "last_run": "2026-12-06T12:41:06.263611+00:00",
  "seen": [
   {
    "url": "//deccanherald.com/business/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-report-4242681",
@@ -40,6 +40,36 @@
    "url": "//cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
    "fp": "criminal grows huang jensen nothing says scrutiny senate testimony trump",
    "at": "2026-12-04T21:59:00.276093+00:00"
+  },
+  {
+   "url": "//techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+   "fp": "and anthropic are cryptography found immediate models openai say their threat weaknesses",
+   "at": "2026-12-06T12:41:06.263611+00:00"
+  },
+  {
+   "url": "//techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+   "fp": "and anthropic arent cryptography immediate newfound openai say threat vulnerabilities",
+   "at": "2026-12-06T12:41:06.263611+00:00"
+  },
+  {
+   "url": "//msn.com/en-us/money/markets/openai-and-anthropic-say-they-are-speeding-up-efforts-to-prevent-cryptography-attacks/ar-AA2iXr2I",
+   "fp": "and anthropic attacks cryptography efforts openai prevent speed",
+   "at": "2026-12-06T12:41:06.263611+00:00"
+  },
+  {
+   "url": "//msn.com/en-us/money/markets/openai-and-anthropic-say-they-are-speeding-up-efforts-to-prevent-cryptography-attacks/ar-AA2iXr2I",
+   "fp": "and anthropic are attacks cryptography efforts openai prevent say speeding they",
+   "at": "2026-12-06T12:41:06.263611+00:00"
+  },
+  {
+   "url": "//lbc.co.uk/article/uk-brakes-ai-domestic-legislation-business-secretary-5Hjdp5F_2",
+   "fp": "against business development laws secretary slow warns",
+   "at": "2026-12-06T12:41:06.263611+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMiW0FVX3lxTFBOai1aT3dCZjBIWVdWY1NaVGNmS3M4TXZ4VnkzMlIwLWRzdVpCVTM0dTUtYXl2bU52dnhsbUxsX294TGc5ZkVlU3Rnb3lDdVlRemI1cExZTkUtbm8?oc=5",
+   "fp": "against business development laws secretary slow warns",
+   "at": "2026-12-06T12:41:06.263611+00:00"
   }
  ],
  "last_date": "2026-12-04",
