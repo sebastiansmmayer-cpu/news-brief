@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-07T07:01:50.455399+00:00",
+ "last_run": "2026-12-08T07:07:38.486544+00:00",
  "seen": [
   {
    "url": "//deccanherald.com/business/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-report-4242681",
@@ -150,6 +150,76 @@
    "url": "//techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
    "fp": "100m after anything app builder coding down its reaching shuts startup valuation vibe year",
    "at": "2026-12-07T07:01:50.455399+00:00"
+  },
+  {
+   "url": "//theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "fp": "across agents and back connect initiative microsoft nvidia openai platforms",
+   "at": "2026-12-08T07:07:38.486544+00:00"
+  },
+  {
+   "url": "//theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "fp": "agents and connect microsoft nvidia openai team",
+   "at": "2026-12-08T07:07:38.486544+00:00"
+  },
+  {
+   "url": "//thenextweb.com/news/meta-muse-ai-agent-eu-launch",
+   "fp": "across agent its launches meta muse the",
+   "at": "2026-12-08T07:07:38.486544+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA?oc=5",
+   "fp": "agent launches meta muse",
+   "at": "2026-12-08T07:07:38.486544+00:00"
+  },
+  {
+   "url": "//msn.com/en-us/news/other/anthropic-ceo-backs-ai-pause-on-one-condition/ar-AA2j1GF9",
+   "fp": "anthropic backs ceo condition one pause",
+   "at": "2026-12-08T07:07:38.486544+00:00"
+  },
+  {
+   "url": "//msn.com/en-us/news/other/anthropic-ceo-backs-ai-pause-on-one-condition/ar-AA2j1GF9",
+   "fp": "anthropic backs ceo condition one pause",
+   "at": "2026-12-08T07:07:38.486544+00:00"
+  },
+  {
+   "url": "//techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+   "fp": "after chatgpt chats dismiss judge lawsuits openai refuses school seal seeks shooting",
+   "at": "2026-12-08T07:07:38.486544+00:00"
+  },
+  {
+   "url": "//techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+   "fp": "bid chatgpt conversations dismiss judge lawsuits openai rejects school seal seeks shooting",
+   "at": "2026-12-08T07:07:38.486544+00:00"
+  },
+  {
+   "url": "//investing.com/news/stock-market-news/new-york-times-sues-musksspacexsi-for-copyright-infringement-over-ai-training-5072553",
+   "fp": "grok new over spacex sues times training unit york",
+   "at": "2026-12-08T07:07:38.486544+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMihgFBVV95cUxOSWh0Tjc2a2tXRWpJN2ZyTTl0ZXdKVVV3MFk3cDBqa0ZqWXZNV1RITlRVcVlXVzR0M1N3M0JaTG9oM0NYdzR5bFRqREh5Qk5kMzZGOC1qR0ZaZ0ZETDdVQkROWjZtVVRBZzZNQmxLT2dzX19tNlRkdDdRNkJrOGF1VEl4d0lIQQ?oc=5",
+   "fp": "copyright for infringement new spacexs sues the times unit york",
+   "at": "2026-12-08T07:07:38.486544+00:00"
+  },
+  {
+   "url": "//officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem",
+   "fp": "alpoge anthropic claude conjecture disproved openai poincare reports result says similar smooth the with",
+   "at": "2026-12-08T07:07:38.486544+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMi7wFBVV95cUxPNktyWXpSQmxWRlpYek9VVTJWSWxaNEF2ZXpLTGZmeHBCSXg3YkRFd3g5N0FKY3VTY1hwSnY2TUU4RXRocjZ5X2h5THZSazBIbjg2ZzZsM19RNTkzWDhLeEh4MUZzSnhKZF9HaXFKNDZmYjc5clR3QmpObTMwY2NGVC1BeThsUmVmNHdMZnBlZmZSQkJxQzJ5OGZROEN0bmoybTJ5THlFSEN6MzM5b0l5ekd0ZXZSYnBNWkVyRE1HWHZGYWJfRi0xXzlyMDAzMlBOdTRDSjYwc2YtdzdtZWpDY0d0VUgybU1zWkRHUjVpQQ?oc=5",
+   "fp": "alpoge anthropic claude conjecture disproves levent openai poincare reaches result says similar smooth the with",
+   "at": "2026-12-08T07:07:38.486544+00:00"
+  },
+  {
+   "url": "//cbsnews.com/sanfrancisco/news/ai-artificial-intelligence-california-speed-limits-guardrails",
+   "fp": "bills california improving introduce lawmakers self slow",
+   "at": "2026-12-08T07:07:38.486544+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMi2AFBVV95cUxQd2pmcnhZUjh5TWxfMnkyU1dFcS0weVhtSS1qSnNJUGszSE1xcC0xY2U4UzVYbWNST1NQc054TkZKT2lLYzNBcWxnTWkzdzVTcFVwOHVJS2RyeGtYaEJTNnRqSkRFY3B1MEVQeWJjYldqSkw0a3F3MVlIVkcwS09RNUdOVkd2c3pFNUdoX0I4YzBkVkp6c0FpM1NPeXJhOWROM2VIckhDQVhPSmFKQUpQQWFoU21rQ2pqRFZGb0Z1RTdRUFRzV0gzdGs3SWNXeXRGLWp1ejZNejTSAd4BQVVfeXFMTlBHZHZDN1JIalUxSnN1LWFRd3ZhNWY4VTNYSVNVcUtITnhUVHZ3RzY0VEdfYmljZDVLZWZIV1JwUnBQQlppc2NKc2l1czJuS0R4WTFjTHVSeXFwTWJSN1dPSldySjRUTl96aUR2ZnpRNThSQUFYbWtiVWk0NGQ0Z3pPVmowclBWYWRGMlJQQVZUWTVJYkU4US1hSFhvaGZiRkxoTGxIa3J5WFNuVUt5N08xM3VYUlkxUl9YdjhTcUtVdndHX3RLOTJWSm5lbkhDVklHM0dnR0lrZ210TUdn?oc=5",
+   "fp": "aim artificial bill california development guardrails improving intelligence lawmakers self slow strengthen",
+   "at": "2026-12-08T07:07:38.486544+00:00"
   }
  ],
  "last_date": "2026-12-04",
