@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crypto brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Wednesday, 9 December · Evening</div>
+  <h1>Crypto brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>SEC proposes letting broker-dealers custody crypto alongside securities.</span></li><li class="top"><span class="n">2</span><span>Fed hiked to 4.00%–4.25%; bitcoin dipped below $50,000.</span></li><li class="top"><span class="n">3</span><span>Quantum-hack fears drove a sell-off; a Google report eased them.</span></li><li class="top"><span class="n">4</span><span>GameStop sold all its bitcoin, about 3,858 BTC, at roughly a 20% loss.</span></li><li class="top"><span class="n">5</span><span>France bill proposes five years in prison for privacy coin use.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">BeInCrypto · 8 Dec</span></div><h3>SEC proposes rules letting brokers custody crypto alongside securities</h3><p>The SEC proposed on Dec 8 to amend broker-dealer capital, customer-protection and recordkeeping rules and add Rule 15c3-6 for non-security crypto. Client crypto would be held by the broker or an approved custodian, with a 2% capital haircut for payment stablecoins. Non-security crypto would stay outside SIPA protection, which the SEC acknowledges is weaker cover.</p><a class="read" href="https://ledgerinsights.com/sec-proposes-rules-for-brokers-to-hold-crypto-alongside-securities" target="_blank" rel="noopener noreferrer">Read at BeInCrypto</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">PrimeXBT · 9 Dec</span></div><h3>Bitcoin dips below $50,000 after Fed hikes to 4.00%–4.25%</h3><p>The Fed raised rates 25 bps on Dec 9 in a 12-0 vote and signaled more hikes in 2027. Bitcoin touched about $49,589 after the announcement, having peaked near $50,990 beforehand, and over $471M of leveraged positions were liquidated. Bitcoin is still down over 60% from its $126,294 all-time high.</p><a class="read" href="https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points" target="_blank" rel="noopener noreferrer">Read at PrimeXBT</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Bitcoin</span><span class="meta">CNBC on MSN · 9 Dec</span></div><h3>Crypto stocks rally as Google quantum report eases fears, bitcoin reclaims $50,000</h3><p>Google researchers published a report that appears to have tempered concerns about Bitcoin&#x27;s vulnerability to quantum computing. Crypto stocks rallied and bitcoin recovered $50,000 after a quantum-driven sell-off. Bitcoin later slipped under that level again after the Fed decision.</p><a class="read" href="https://www.msn.com/en-us/money/markets/crypto-stocks-rally-as-google-report-eases-quantum-computing-fears-bitcoin-reclaims-50000/ar-AA2jcLdV" target="_blank" rel="noopener noreferrer">Read at CNBC on MSN</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">ETFs &amp; institutions</span><span class="meta">Yahoo Finance · 9 Dec</span></div><h3>GameStop sells all its Bitcoin at about a 20% loss</h3><p>GameStop sold roughly 3,858 BTC worth $328.7 million in the period ended Oct. 31, per an SEC filing. The sale came at about a 20% loss, as crypto slumped on fears of AI-powered hacks.</p><a class="read" href="https://finance.yahoo.com/markets/crypto/articles/gamestop-dumps-bitcoin-20-loss-192854559.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Finance</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Hacks &amp; security</span><span class="meta">AOL · 9 Dec</span></div><h3>80+ crypto firms commit to post-quantum security</h3><p>The Blockchain Association and 83 crypto and blockchain companies issued a joint letter on Wednesday committing to develop post-quantum security measures. It comes as quantum fears weigh on prices.</p><a class="read" href="https://www.aol.com/articles/more-80-crypto-firms-jointly-193513000.html" target="_blank" rel="noopener noreferrer">Read at AOL</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">DeFi &amp; tech</span><span class="meta">Decrypt · 9 Dec</span></div><h3>Solana forms 60-member quantum defense group with Coinbase, Mastercard, Stripe</h3><p>The Solana Foundation gathered 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography. Mainnet deadlines are set for 2027.</p><a class="read" href="https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad" target="_blank" rel="noopener noreferrer">Read at Decrypt</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">ETFs &amp; institutions</span><span class="meta">AOL · 9 Dec</span></div><h3>Final federal rule opens 401(k)s to private equity and crypto</h3><p>A new federal safe harbor could put private equity and crypto exposure inside retirement plans. The biggest likely beneficiaries barely moved on the news.</p><a class="read" href="https://www.aol.com/articles/private-equity-crypto-coming-401-182248000.html" target="_blank" rel="noopener noreferrer">Read at AOL</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">The Block · 9 Dec</span></div><h3>CFTC chair Selig signals more crypto rules, developer protections</h3><p>CFTC Chair Michael Selig said the agency plans to finalize ongoing rules. It will also put in place a software developer framework.</p><a class="read" href="https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540" target="_blank" rel="noopener noreferrer">Read at The Block</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">Cryptopolitan · 9 Dec</span></div><h3>France bill proposes five years in prison for privacy coin and mixer use</h3><p>Bill No. 3590, filed Dec 8 by deputy Nicolas Sansu and 25 co-signers, would punish use of privacy coins or mixers with up to five years and a €375,000 fine. It would also require declaring self-custody wallets above €50,000. It is only a proposal and must pass both chambers.</p><a class="read" href="https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers" target="_blank" rel="noopener noreferrer">Read at Cryptopolitan</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">The Block · 9 Dec</span></div><h3>SEC staff gives no-action relief to Fiat Chain Foundation token</h3><p>SEC staff said it would not recommend charges over the &#x27;use it or lose it&#x27; Work and Influence token (WIT).</p><a class="read" href="https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681" target="_blank" rel="noopener noreferrer">Read at The Block</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3><a href="https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685" target="_blank" rel="noopener noreferrer">CryptoQuant: bitcoin outlook hinges on quantum-resistance progress</a></h3><p>CryptoQuant says BTC&#x27;s outlook depends largely on how far developers and users move to quantum-resistant cryptography.</p><div class="meta">The Block · 9 Dec</div></li><li><h3><a href="https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027" target="_blank" rel="noopener noreferrer">Ethereum Foundation, Bitmine back decentralization policy group</a></h3><p>The Decentralization Research Center has 2027 backing as US and European regulators debate decentralization criteria for DeFi.</p><div class="meta">Cointelegraph.com News · 9 Dec</div></li><li><h3><a href="https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants" target="_blank" rel="noopener noreferrer">Wall Street already has the customers crypto wants</a></h3><p>A proposed SEC rule could lower the cost for brokerages managing trillions in client assets to offer crypto.</p><div class="meta">Cointelegraph.com News · 9 Dec</div></li><li><h3>Michael Burry calls bitcoin&#x27;s price &#x27;laughable&#x27; after quantum-driven drop</h3><p>Burry said Charlie Munger was right to call bitcoin &#x27;rat poison&#x27; after the plunge on quantum fears.</p><div class="meta">Insider · 9 Dec · summary only</div></li><li><h3>Texas has lost half of its $10 million Bitcoin investment</h3><p>Local report says the state&#x27;s $10M bitcoin investment has lost about half its value.</p><div class="meta">KEYE · 9 Dec · summary only</div></li><li><h3>Abu Dhabi opens crypto ETF market to Grayscale</h3><p>A German-language report says Abu Dhabi is opening its market for crypto ETFs to Grayscale.</p><div class="meta">Yahoo! Finanzen Deutschland · 9 Dec · summary only</div></li><li><h3>Bitcoin ETFs see $632M inflows</h3><p>German-language report: spot bitcoin ETFs saw $632M in inflows, possibly tied to the tax calendar.</p><div class="meta">Yahoo! Finanzen Deutschland · 9 Dec · summary only</div></li><li><h3>Bitcoin falls to lowest level since early 2024</h3><p>ETF Database reports bitcoin hit its lowest level since early 2024.</p><div class="meta">ETF Database · 9 Dec · summary only</div></li><li><h3>Bitcoin regains ground as corporate sales weigh on crypto</h3><p>Yahoo Finance reports bitcoin recovering while corporate selling weighs on the sector.</p><div class="meta">Yahoo Finance · 9 Dec · summary only</div></li><li><h3>UAE presses ahead on crypto as AI threat rattles industry</h3><p>Al-Monitor reports the UAE continuing its crypto push despite the AI-hack fears hitting the industry.</p><div class="meta">Al-Monitor · 9 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
