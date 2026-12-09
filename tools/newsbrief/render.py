@@ -65,7 +65,8 @@ def render_brief(topic: Topic, picks: dict, date: str, template: str) -> str:
 
 
 def render_topic_archive(topic: Topic, dates: list[str]) -> str:
-    rows = "".join(f'<li><a href="{escape(d)}.html">{escape(d)}</a></li>' for d in sorted(dates, reverse=True))
+    rows = "".join(f'<li><a href="{escape(d)}.html">{escape(d.replace("-evening", " · evening"))}</a></li>'
+                   for d in sorted(dates, reverse=True))
     return PAGE.format(title=escape(f"{topic.name} · archive"),
                        body=f'<ul>{rows}</ul><p><a href="../">All topics</a></p>')
 

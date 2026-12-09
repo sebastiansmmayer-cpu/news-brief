@@ -24,17 +24,20 @@ def publish(slug: str, picks_path: Path, now: datetime, root: Path) -> dict:
     topic = load_topic(root / "topics" / f"{slug}.md")
     picks = json.loads(Path(picks_path).read_text(encoding="utf-8"))
     items = picks.get("items", [])
-    date = now.astimezone(TZ).strftime("%Y-%m-%d")
+    local = now.astimezone(TZ)
+    date = local.strftime("%Y-%m-%d")
+    evening = local.hour >= 14  # the 20:00 run gets its own page so the 08:00 one stays
+    stem = f"{date}-evening" if evening else date
     template = (root / ".claude" / "skills" / "news-brief" / "template.html").read_text(encoding="utf-8")
 
     docs = root / "docs"
     tdir = docs / slug
     tdir.mkdir(parents=True, exist_ok=True)
     (docs / ".nojekyll").touch()
-    page = render_brief(topic, picks, date, template)
-    (tdir / f"{date}.html").write_text(page, encoding="utf-8")
+    page = render_brief(topic, picks, f"{date} · evening" if evening else date, template)
+    (tdir / f"{stem}.html").write_text(page, encoding="utf-8")
     (tdir / "index.html").write_text(page, encoding="utf-8")
-    dates = [p.stem for p in tdir.glob("????-??-??.html")]
+    dates = [p.stem for p in tdir.glob("????-??-??*.html")]
     (tdir / "archive.html").write_text(render_topic_archive(topic, dates), encoding="utf-8")
     entries = [{"slug": tf.stem, "name": load_topic(tf).name} for tf in sorted((root / "topics").glob("*.md"))]
     (docs / "index.html").write_text(render_home(entries), encoding="utf-8")

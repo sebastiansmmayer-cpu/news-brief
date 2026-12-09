@@ -70,3 +70,20 @@ def test_notify_without_topic_skips(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(pub, "send_ntfy", lambda payload: 1 / 0)
     assert notify("bmw", p, tmp_path) is None
     assert "no ntfy topic" in capsys.readouterr().err
+
+
+EVENING = datetime(2026, 12, 5, 19, 0, tzinfo=timezone.utc)  # 20:00 in Berlin
+
+
+def test_evening_run_keeps_morning_page(tmp_path):
+    p = setup_root(tmp_path)
+    publish("bmw", p, datetime(2026, 12, 5, 7, 0, tzinfo=timezone.utc), tmp_path)
+    morning = (tmp_path / "docs" / "bmw" / "2026-12-05.html").read_text(encoding="utf-8")
+    publish("bmw", p, EVENING, tmp_path)
+    d = tmp_path / "docs" / "bmw"
+    assert (d / "2026-12-05.html").read_text(encoding="utf-8") == morning
+    evening = (d / "2026-12-05-evening.html").read_text(encoding="utf-8")
+    assert (d / "index.html").read_text(encoding="utf-8") == evening
+    assert "2026-12-05 · evening" in evening
+    archive = (d / "archive.html").read_text(encoding="utf-8")
+    assert archive.index("2026-12-05-evening.html") < archive.index('"2026-12-05.html"')

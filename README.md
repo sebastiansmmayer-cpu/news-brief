@@ -4,7 +4,7 @@ A daily news briefing per topic. Feeds are read by a small Python helper, and Cl
 
 ## Run it
 In Claude Code, in this folder: `/news-brief ai` (or `bmw`, `homologation`).
-The cloud scheduled tasks run the same command every morning.
+The cloud scheduled task runs `/news-brief ai` at 08:00 and 20:00 Munich time. The evening page is saved as `<date>-evening.html`, so the morning page stays in the archive.
 
 ## Add a topic
 1. Copy a file in `topics/`, for example `topics/bmw.md` to `topics/tesla.md`. The file name is the command argument.
