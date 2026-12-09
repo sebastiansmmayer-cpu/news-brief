@@ -12,6 +12,7 @@ feeds = [
 ]
 exclude = ["stock to buy", "stocks", "price prediction", "sponsored", "Motley Fool"]
 languages = ["en"]
+labels = ["Models", "Policy", "Safety & law", "Chips & trade", "Money & deals", "Industry", "Research", "Automotive"]
 max_items = 10
 min_items = 5
 more_items = 10

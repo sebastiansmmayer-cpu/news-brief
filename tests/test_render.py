@@ -75,7 +75,7 @@ def full(items, more=(), tldr=("One",)):
 
 def test_render_label_chip_known_and_unknown():
     h = full([item(label="Chips & trade"), item(label="<weird>")])
-    assert 'class="chip lbl-chips"' in h and "Chips &amp; trade" in h
+    assert 'class="chip lbl-4"' in h and "Chips &amp; trade" in h
     assert 'class="chip lbl-other"' in h and "&lt;weird&gt;" in h
 
 
@@ -103,3 +103,25 @@ def test_render_no_more_section_when_empty():
 
 def test_render_date_label_shown():
     assert "Wednesday, 9 December · Morning" in full([item()])
+
+
+AUTO = Topic(slug="automotive", name="Automotive", keywords=[], feeds=[], sections=["Worldwide", "Europe"],
+             labels=["EVs & batteries", "Tariffs & trade"])
+
+
+def test_render_topic_labels_color_by_position():
+    h = render_brief(AUTO, {"tldr": [], "items": [item(label="Tariffs & trade", section="Europe")]}, "d", TPL)
+    assert 'class="chip lbl-2"' in h
+
+
+def test_render_sections_in_topic_order():
+    items = [item(title="EU story", section="Europe"), item(title="US story", section="Worldwide"),
+             item(title="Stray", section="Mars")]
+    more = [item(title="Side EU", section="Europe")]
+    h = render_brief(AUTO, {"tldr": ["a"], "items": items, "more": more}, "d", TPL)
+    assert h.index(">Worldwide</h2>") < h.index("US story") < h.index(">Europe</h2>") < h.index("EU story") < h.index("Stray")
+    assert "Europe · " in h.split('class="more"', 1)[1]
+
+
+def test_render_no_section_headers_without_sections():
+    assert 'class="section-h"' not in full([item(section="Europe")])

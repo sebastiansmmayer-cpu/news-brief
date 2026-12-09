@@ -38,11 +38,15 @@ def _date(ts: str) -> str:
         return ""
 
 
-LABELS = {  # label text -> css class; anything else gets the neutral chip
-    "models": "lbl-models", "policy": "lbl-policy", "safety & law": "lbl-safety",
-    "chips & trade": "lbl-chips", "money & deals": "lbl-money", "industry": "lbl-industry",
-    "research": "lbl-research", "automotive": "lbl-auto",
-}
+DEFAULT_LABELS = ["Models", "Policy", "Safety & law", "Chips & trade", "Money & deals", "Industry",
+                  "Research", "Automotive"]  # used when a topic lists no labels of its own
+
+
+def _label_class(topic: Topic, label: str) -> str:
+    """Colour by the label's position in the topic's label list (lbl-1..lbl-9); unknown -> neutral."""
+    names = [x.lower() for x in (topic.labels or DEFAULT_LABELS)]
+    i = names.index(label.lower()) if label.lower() in names else -1
+    return f"lbl-{i + 1}" if 0 <= i < 9 else "lbl-other"
 
 
 MON = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
@@ -60,11 +64,11 @@ def _meta(it: dict) -> str:
     return " · ".join(x for x in (escape(it.get("source", "")), _short_date(it.get("published", ""))) if x)
 
 
-def _item(it: dict) -> str:
+def _item(topic: Topic, it: dict) -> str:
     title = escape(it.get("title", ""))
     url = _safe_url(it.get("url"))
     label = (it.get("label") or "").strip()
-    chip = (f'<span class="chip {LABELS.get(label.lower(), "lbl-other")}">{escape(label)}</span>' if label else "<span></span>")
+    chip = (f'<span class="chip {_label_class(topic, label)}">{escape(label)}</span>' if label else "<span></span>")
     if url:
         foot = (f'<a class="read" href="{escape(url)}" target="_blank" rel="noopener noreferrer">'
                 f'Read at {escape(it.get("source", "") or "source")}</a>')
@@ -74,12 +78,13 @@ def _item(it: dict) -> str:
             f'<h3>{title}</h3><p>{escape(it.get("summary", ""))}</p>{foot}</li>')
 
 
-def _more(it: dict) -> str:
+def _more(it: dict, show_section: bool = False) -> str:
     title = escape(it.get("title", ""))
     url = _safe_url(it.get("url"))
     head = f'<a href="{escape(url)}" target="_blank" rel="noopener noreferrer">{title}</a>' if url else title
     return (f'<li><h3>{head}</h3><p>{escape(it.get("summary", ""))}</p>'
-            f'<div class="meta">{_meta(it)}{"" if url else " · summary only"}</div></li>')
+            f'<div class="meta">{escape(it.get("section", "")) + " · " if show_section and it.get("section") else ""}'
+            f'{_meta(it)}{"" if url else " · summary only"}</div></li>')
 
 
 def render_brief(topic: Topic, picks: dict, date: str, template: str) -> str:
@@ -89,13 +94,25 @@ def render_brief(topic: Topic, picks: dict, date: str, template: str) -> str:
     tldr_html = ('<section class="tldr"><h2>Top ' + str(len(tldr)) + '</h2><ol>'
                  + "".join(f'<li class="top"><span class="n">{n}</span><span>{escape(t)}</span></li>'
                            for n, t in enumerate(tldr, 1)) + "</ol></section>") if tldr else ""
-    if items:
-        items_html = '<ol class="items">' + "".join(_item(i) for i in items) + "</ol>"
-    else:
+    if not items:
         items_html = '<ol class="items"></ol><p class="quiet">Quiet day: nothing new and relevant since the last briefing.</p>'
+    elif topic.sections:
+        known = {x.lower(): x for x in topic.sections}
+        groups: dict[str, list] = {x: [] for x in topic.sections}
+        stray = []
+        for i in items:
+            name = known.get((i.get("section") or "").strip().lower())
+            (groups[name] if name else stray).append(i)
+        if stray:
+            groups["Other"] = stray
+        items_html = "".join(f'<h2 class="section-h">{escape(name)}</h2><ol class="items">'
+                             + "".join(_item(topic, i) for i in its) + "</ol>"
+                             for name, its in groups.items() if its)
+    else:
+        items_html = '<ol class="items">' + "".join(_item(topic, i) for i in items) + "</ol>"
     if more:
         items_html += ('<section class="more"><h2>More news</h2><ul>'
-                       + "".join(_more(i) for i in more) + "</ul></section>")
+                       + "".join(_more(i, bool(topic.sections)) for i in more) + "</ul></section>")
     return (template
             .replace("{{TITLE}}", escape(f"{topic.name} brief"))
             .replace("{{DATE}}", escape(date))

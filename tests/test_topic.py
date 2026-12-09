@@ -54,3 +54,9 @@ def test_starter_topics_load():
         t = load_topic(f)
         assert 1 <= t.max_items <= 10
         assert t.feeds
+
+
+def test_automotive_topic_has_sections_and_labels():
+    t = load_topic(ROOT / "topics" / "automotive.md")
+    assert t.sections == ["Worldwide", "Europe"]
+    assert 4 <= len(t.labels) <= 9

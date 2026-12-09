@@ -24,6 +24,8 @@ class Topic:
     more_items: int = 10
     max_candidates: int = 30
     deep_items: int = 3
+    sections: list[str] = field(default_factory=list)  # e.g. ["Worldwide", "Europe"]; empty = one list
+    labels: list[str] = field(default_factory=list)  # story labels; colour = position in this list
 
 
 def load_topic(path: Path) -> Topic:
