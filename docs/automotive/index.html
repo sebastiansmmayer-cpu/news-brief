@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Wednesday, 9 December · Evening</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Volkswagen books €3.5bn for faster German job cuts with €50,000 exit bonuses.</span></li><li class="top"><span class="n">2</span><span>Germany signals EU approval of Tesla&#x27;s supervised driving; vote due 15 December.</span></li><li class="top"><span class="n">3</span><span>Tesla and SpaceX end merger talks over valuation; Tesla falls about 12%.</span></li><li class="top"><span class="n">4</span><span>Indonesia opens CATL-backed battery cell plant; Rivian hands-free driving unlocks $250M from Uber.</span></li><li class="top"><span class="n">5</span><span>Ford to end Cologne vehicle production in 2028; Stellantis eyes Marelli Italian assets.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">EVs &amp; batteries</span><span class="meta">Xinhua · 9 Dec</span></div><h3>Indonesia opens CATL-backed battery cell plant in West Java</h3><p>President Prabowo inaugurated the EV battery cell plant in Karawang, built by a consortium of Indonesian state firms and CATL, and broke ground on battery material projects including a North Maluku cathode plant. Reports cite a $670m investment and 6.9 GWh initial capacity; sources differ on whether 15 GWh is a near-term target or a later expansion. Total investment in the two new projects is $2.34bn, due by 2028.</p><a class="read" href="https://english.news.cn/20261209/31b5b6e8833f4acba857e231b39b854b/c.html" target="_blank" rel="noopener noreferrer">Read at Xinhua</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Autonomous</span><span class="meta">TechCrunch · 9 Dec</span></div><h3>Rivian&#x27;s hands-free driving feature unlocks $250M from Uber</h3><p>Rivian unveiled &#x27;Point to Point&#x27;, a hands-free assist that navigates to a typed address; reaching this milestone unlocks $250M from Uber, part of up to $1.25B through 2031. Early-access customers get it next week, but the broad rollout has slipped to mid-2027. Rivian also showed a robotaxi based on the R2 for Uber&#x27;s network in 2028.</p><a class="read" href="https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">TechCrunch · 9 Dec</span></div><h3>Tesla and SpaceX call off merger talks over valuation</h3><p>Both companies said in SEC filings on 7 December that their special committees could not agree on terms, including valuation. Tesla shares fell about 12% at the open. Neither filing rules out a future approach, and the two remain partners on the Terafab chip project.</p><a class="read" href="https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">Lawyer Monthly · 9 Dec</span></div><h3>Court strikes Tesla-only rule, Lucid wins Pennsylvania dealer licence</h3><p>Pennsylvania&#x27;s Commonwealth Court ruled on 2 December that the 2014 EV direct-sales exception, which only Tesla could meet, is unconstitutional, and ordered the state to license Lucid. The general ban on manufacturer-owned dealers and the five-store cap stay. The state board can seek Supreme Court review by early January.</p><a class="read" href="https://lawyer-monthly.com/2026/12/pennsylvania-tesla-lucid-dealership-ruling/" target="_blank" rel="noopener noreferrer">Read at Lawyer Monthly</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">EVs &amp; batteries</span><span class="meta">CarbonCredits.com · 9 Dec</span></div><h3>BYD&#x27;s proposed $2bn Brazil battery plant and its lithium supply chain</h3><p>CarbonCredits.com discusses whether BYD&#x27;s proposed $2 billion battery plant in Brazil could strengthen its lithium supply chain. Summary from the headline only.</p><div class="nolink">No free link, summary only</div></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Volkswagen Group · 9 Dec</span></div><h3>Volkswagen books €3.5bn for faster job cuts, offers €50,000 &#x27;sprint&#x27; exit bonus</h3><p>Volkswagen expects about €3.5bn in restructuring costs in 2026 and is offering non-production staff up to €50,000 extra for signing a voluntary termination by 28 Feb 2027 (€25,000 afterwards; programme ends 30 June 2027). The near-term target is about 7,500 exits plus partial-retirement offers to some 8,000 staff, roughly 15,000 positions mainly at VW AG and Audi in Germany. VW has not said how many will take the offer.</p><a class="read" href="https://www.volkswagen-group.com/en/press-releases/volkswagen-ag-continues-its-workforce-restructuring-voluntary-termination-agreements-with-an-additional-sprint-bonus-20908" target="_blank" rel="noopener noreferrer">Read at Volkswagen Group</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Autonomous</span><span class="meta">MarketScreener (Reuters) · 9 Dec</span></div><h3>Germany signals likely EU approval for Tesla&#x27;s supervised self-driving</h3><p>German transport minister Steffen Bilger sees a good chance of EU agreement on Tesla&#x27;s system within days, after Germany had objected to the &#x27;Full Self-Driving&#x27; name and speed excess. EU states are expected to vote on 15 December and need a qualified majority. A rejection would invalidate national approvals already granted, such as the Netherlands&#x27;.</p><a class="read" href="https://www.marketscreener.com/news/germany-expects-eu-agreement-on-tesla-assisted-driving-tech-in-coming-days-ce7850dbd880f626" target="_blank" rel="noopener noreferrer">Read at MarketScreener (Reuters)</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">MarketScreener (Reuters) · 9 Dec</span></div><h3>Stellantis in talks to take back some Italian assets from Marelli</h3><p>Per union FIM Cisl, Stellantis is discussing buying Marelli&#x27;s Italian suspension unit (about 190 workers) and taking on around 800 workers from the Venaria lighting plant that Marelli plans to close by end-2027. Marelli has been in US Chapter 11 since June 2025. The union expects a deal next year.</p><a class="read" href="https://www.marketscreener.com/news/stellantis-in-talks-to-buy-back-some-italian-assets-from-parts-maker-marelli-union-says-ce7850dbdb8aff25" target="_blank" rel="noopener noreferrer">Read at MarketScreener (Reuters)</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">WELT · 9 Dec</span></div><h3>Ford to end vehicle production at its Cologne plant</h3><p>Ford plans to end vehicle production at its Cologne Niehl plant in June 2028, affecting about 2,300 jobs, with up to $2.2bn in pretax charges. The plant currently builds the electric Explorer and Capri. WELT&#x27;s headline ties the end to an electric-vehicle problem; no free source was found detailing that.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">WirtschaftsWoche · 9 Dec</span></div><h3>Which German regions lose auto jobs and why</h3><p>WirtschaftsWoche looks at which regions are losing jobs in the structural change of the car industry. The article is paywalled, so this is a summary of the headline only.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>New lawsuits have been filed over the Ford exhaust recall</h3><p>New lawsuits have been filed over the Ford exhaust recall.</p><div class="meta">Worldwide · The Olympian · 9 Dec · summary only</div></li><li><h3>Renault, Nissan, Jeep and Citroën cars are to become more expensive from January 2027</h3><p>Renault, Nissan, Jeep and Citroën cars are to become more expensive from January 2027.</p><div class="meta">Worldwide · Overdrive · 9 Dec · summary only</div></li><li><h3>Porsche&#x27;s North American CEO says the brand will not abandon entry-level cars</h3><p>Porsche&#x27;s North American CEO says the brand will not abandon entry-level cars.</p><div class="meta">Europe · Road &amp; Track · 9 Dec · summary only</div></li><li><h3>InsideEVs reports a Toyota warning that &#x27;unless things change, we will not survive&#x27;</h3><p>InsideEVs reports a Toyota warning that &#x27;unless things change, we will not survive&#x27;.</p><div class="meta">Worldwide · InsideEVs · 9 Dec · summary only</div></li><li><h3>A Hyundai hydrogen EV reportedly drove 912 miles straight, beating Toyota&#x27;s record</h3><p>A Hyundai hydrogen EV reportedly drove 912 miles straight, beating Toyota&#x27;s record.</p><div class="meta">Worldwide · Electrek · 9 Dec · summary only</div></li><li><h3>Global carmakers are tapping China&#x27;s rapid manufacturing upgrade</h3><p>Global carmakers are tapping China&#x27;s rapid manufacturing upgrade.</p><div class="meta">Worldwide · The Star · 8 Dec · summary only</div></li><li><h3>Tesla FSD v15 with &#x27;Reality View&#x27; begins a wide US rollout</h3><p>Tesla FSD v15 with &#x27;Reality View&#x27; begins a wide US rollout.</p><div class="meta">Worldwide · Teslarati · 9 Dec · summary only</div></li><li><h3>Tesla&#x27;s self-driving cars reportedly had several crashes right after debuting in China</h3><p>Tesla&#x27;s self-driving cars reportedly had several crashes right after debuting in China.</p><div class="meta">Worldwide · Futurism · 9 Dec · summary only</div></li><li><h3>Tesla says its lithium refinery now makes battery-grade lithium, which could pressure Albemarle</h3><p>Tesla says its lithium refinery now makes battery-grade lithium, which could pressure Albemarle.</p><div class="meta">Worldwide · TIKR.com · 9 Dec · summary only</div></li><li><h3>qz.com recalls that earlier chip shortages stalled car production before AI-driven demand</h3><p>qz.com recalls that earlier chip shortages stalled car production before AI-driven demand.</p><div class="meta">Worldwide · qz.com · 9 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
