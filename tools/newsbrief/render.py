@@ -78,7 +78,7 @@ def _more(it: dict) -> str:
     title = escape(it.get("title", ""))
     url = _safe_url(it.get("url"))
     head = f'<a href="{escape(url)}" target="_blank" rel="noopener noreferrer">{title}</a>' if url else title
-    return (f'<li><h4>{head}</h4><p>{escape(it.get("summary", ""))}</p>'
+    return (f'<li><h3>{head}</h3><p>{escape(it.get("summary", ""))}</p>'
             f'<div class="meta">{_meta(it)}{"" if url else " · summary only"}</div></li>')
 
 
