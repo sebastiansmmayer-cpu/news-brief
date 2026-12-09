@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Health brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Wednesday, 9 December · Evening</div>
+  <h1>Health brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Salty teen snacks tied to 32% higher bowel disease risk.</span></li><li class="top"><span class="n">2</span><span>Some ultra-processed foods linked to faster epigenetic aging.</span></li><li class="top"><span class="n">3</span><span>Low vitamin D tied to ~23 minutes less sleep in older adults.</span></li><li class="top"><span class="n">4</span><span>Garmin users&#x27; strength sessions rose 26% in 2026.</span></li><li class="top"><span class="n">5</span><span>78.5% of top nutrition influencer posts rated misinformation.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">ScienceDaily · 9 Dec</span></div><h3>Salty snacks in the teen years linked to 32% higher bowel disease risk</h3><p>A pooled analysis of three Scandinavian cohorts (111,999 people, 653 IBD cases, 12–17 years of follow-up) found frequent salty snack intake in adolescence tied to a 32% higher risk of inflammatory bowel disease and 51% for ulcerative colitis. High childhood fish intake was linked to 35% lower Crohn&#x27;s risk, and fruit to 34% lower Crohn&#x27;s risk but a 54% higher ulcerative colitis risk. It is observational, so it shows association only; fiber and omega-3s may partly explain it.</p><a class="read" href="https://www.sciencedaily.com/releases/2026/12/261208005144.htm" target="_blank" rel="noopener noreferrer">Read at ScienceDaily</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Longevity</span><span class="meta">Medical Xpress / Virginia Tech · 9 Dec</span></div><h3>Some ultra-processed foods linked to faster biological aging</h3><p>A Virginia Tech study of 1,769 middle-aged and older adults found ultra-processed animal products, savory snacks and sugary drinks associated with faster epigenetic aging, with animal products the strongest link. Ultra-processed yogurt was associated with slower aging, which is unexplained. It is observational and preliminary, so not all ultra-processed foods may be alike.</p><a class="read" href="https://medicalxpress.com/news/2026-12-links-ultraprocessed-foods-faster-aging.html" target="_blank" rel="noopener noreferrer">Read at Medical Xpress / Virginia Tech</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Supplements</span><span class="meta">Johns Hopkins (via coverage) · 9 Dec</span></div><h3>Low vitamin D linked to about 23 minutes less sleep in older adults</h3><p>In 460 adults averaging about 71 from the Baltimore Longitudinal Study of Aging, those with low vitamin D slept roughly 23 minutes less per night (wrist sensors, blood tests). The association looked strongest in Black participants. It is cross-sectional, so it cannot show that supplementing would improve sleep; trials are needed.</p><a class="read" href="https://thisnewsroom.com/vitamin-d-sleep-study-older-adults-23-minutes/" target="_blank" rel="noopener noreferrer">Read at Johns Hopkins (via coverage)</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Training &amp; muscle</span><span class="meta">endurance.biz · 9 Dec</span></div><h3>Garmin report: strength training up 26% per user in 2026</h3><p>Garmin&#x27;s 2026 Connect report shows strength sessions per user up 26%, the fifth straight year of 20%+ growth. Strava reports strength activities up 50% and now its third most popular activity. This is wearable-owner usage data, not the general population.</p><a class="read" href="https://endurance.biz/2026/featured-news/2026-garmin-connect-data-report-strength-training-grows-again/" target="_blank" rel="noopener noreferrer">Read at endurance.biz</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">Global Agriculture · 9 Dec</span></div><h3>Study: 78.5% of top nutrition influencers&#x27; posts rated misinformation</h3><p>A University of Canberra analysis in JMIR Formative Research rated 785 of 1,000 posts from 100 top Instagram and TikTok nutrition influencers as misinformation. Only 24 influencers had verifiable nutrition qualifications, and about three in four sold supplements. Misleading posts leaned on fear, absolutist claims and product promotion.</p><a class="read" href="https://www.global-agriculture.com/food-nutrition-wellness/nearly-8-in-10-nutrition-posts-by-top-influencers-rated-misinformation-study-finds/" target="_blank" rel="noopener noreferrer">Read at Global Agriculture</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Fish consumption linked to lower anxiety and depression risk</h3><p>Report on research tying higher fish intake to lower anxiety and depression risk; details not in the snippet.</p><div class="meta">The Brighter Side of News · 9 Dec · summary only</div></li><li><h3>28-year Swedish study reopens moderate drinking debate</h3><p>A long-running Swedish study revisits whether moderate alcohol intake carries any benefit or risk.</p><div class="meta">Global Agriculture · 9 Dec · summary only</div></li><li><h3>Mushroom supplement labels don&#x27;t match contents in study</h3><p>A study of 11 mushroom supplements found labeling discrepancies, with 7 made from grain rather than mushroom; relevant to supplement quality.</p><div class="meta">Wisevoter · 9 Dec · summary only</div></li><li><h3>Which popular exercise offers a bigger cardiovascular payoff</h3><p>Article on a popular exercise that may deliver a larger cardiovascular benefit than expected.</p><div class="meta">MindBodyGreen · 9 Dec · summary only</div></li><li><h3>Brief mental exercises before warm-up speed up runners in mile trial</h3><p>A study found short mental exercises before warm-up made runners faster in a mile time trial.</p><div class="meta">Wisevoter · 9 Dec · summary only</div></li><li><h3>Strength training is Strava&#x27;s No. 3 sport</h3><p>Strength training now ranks third on Strava, and Apple, Google and Garmin are adapting their wearables for it.</p><div class="meta">ZDNET · 9 Dec · summary only</div></li><li><h3>Longevity beauty set to center health and results</h3><p>Industry piece saying skincare is shifting toward longevity and measurable results as attitudes to aging change.</p><div class="meta">Personal Care Insights · 9 Dec · summary only</div></li><li><h3>ClassPass: Pilates leads as strength training gains ground</h3><p>ClassPass booking data shows Pilates still on top while strength training grows.</p><div class="meta">Athletech News · 9 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
