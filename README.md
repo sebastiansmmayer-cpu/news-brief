@@ -3,11 +3,11 @@
 A daily news briefing per topic. Feeds are read by a small Python helper, and Claude picks and summarizes the stories. Each briefing is published to GitHub Pages and announced on your phone via [ntfy](https://ntfy.sh).
 
 ## Run it
-In Claude Code, in this folder: `/news-brief ai` (or `bmw`, `homologation`).
-The cloud scheduled task runs `/news-brief ai` at 08:00 and 20:00 Munich time. The evening page is saved as `<date>-evening.html`, so the morning page stays in the archive.
+In Claude Code, in this folder: `/news-brief ai` (or `automotive`, `crypto`, `ai-startups`).
+Each topic has its own cloud scheduled task, running at 08:00 and 20:00 Munich time. The evening page is saved as `<date>-evening.html`, so the morning page stays in the archive.
 
 ## Add a topic
-1. Copy a file in `topics/`, for example `topics/bmw.md` to `topics/tesla.md`. The file name is the command argument.
+1. Copy a file in `topics/`, for example `topics/crypto.md` to `topics/tesla.md`. The file name is the command argument.
 2. Edit `name`, `keywords`, `feeds`, `exclude`, and the text below the second `+++` (what you care about, what to skip).
    - Google News feed: `https://news.google.com/rss/search?q=<query>+when:1d&hl=en-US&gl=US&ceid=US:en`
    - Bing News feed: `https://www.bing.com/news/search?format=rss&setmkt=en-US&setlang=en&q=<query>` (keep queries simple)
@@ -26,8 +26,8 @@ The cloud scheduled task runs `/news-brief ai` at 08:00 and 20:00 Munich time. T
 
 ## Phone notifications
 Each topic pushes to a secret ntfy channel name. Anyone who knows the name can read **and send** to it, so the names are never stored in this public repo:
-- **Locally:** `ntfy.local.toml` (git-ignored), one line per topic: `bmw = "newsbrief-bmw-<random>"`. Make a random part with `python -c "import secrets;print(secrets.token_hex(8))"`.
-- **Cloud schedule:** an environment variable per topic, `NEWSBRIEF_NTFY_<SLUG>` (for example `NEWSBRIEF_NTFY_BMW`), with the same value.
+- **Locally:** `ntfy.local.toml` (git-ignored), one line per topic: `crypto = "newsbrief-crypto-<random>"`. Make a random part with `python -c "import secrets;print(secrets.token_hex(8))"`.
+- **Cloud schedule:** an environment variable per topic, `NEWSBRIEF_NTFY_<SLUG>` (for example `NEWSBRIEF_NTFY_CRYPTO`; a dash becomes `_`), with the same value.
 
 On the phone, install the **ntfy** app, tap +, and subscribe to each channel name on `ntfy.sh`.
 The ping is only sent after the briefing has been pushed to GitHub.
