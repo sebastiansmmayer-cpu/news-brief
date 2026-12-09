@@ -12,8 +12,10 @@ feeds = [
 ]
 exclude = ["stock to buy", "stocks", "price prediction", "sponsored", "Motley Fool"]
 languages = ["en"]
-max_items = 8
-max_candidates = 30
+max_items = 10
+min_items = 5
+more_items = 10
+max_candidates = 40
 deep_items = 3
 +++
 What I care about: major model releases and capabilities, moves by the big AI labs and big tech

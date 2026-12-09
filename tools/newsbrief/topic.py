@@ -20,6 +20,8 @@ class Topic:
     exclude: list[str] = field(default_factory=list)
     languages: list[str] = field(default_factory=lambda: ["en"])
     max_items: int = 10
+    min_items: int = 5
+    more_items: int = 10
     max_candidates: int = 30
     deep_items: int = 3
 

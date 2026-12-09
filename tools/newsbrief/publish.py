@@ -13,6 +13,14 @@ from .state import load_state, prune, record, save_state
 from .topic import load_site, load_topic, ntfy_topic_for
 
 TZ = ZoneInfo("Europe/Berlin")
+DAYS = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
+MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August",
+          "September", "October", "November", "December")
+
+
+def date_label(local: datetime, evening: bool) -> str:
+    """'Wednesday, 9 December · Morning' (locale-independent)."""
+    return f"{DAYS[local.weekday()]}, {local.day} {MONTHS[local.month - 1]} · {'Evening' if evening else 'Morning'}"
 
 
 def page_url_for(slug: str, root: Path) -> str:
@@ -34,7 +42,7 @@ def publish(slug: str, picks_path: Path, now: datetime, root: Path) -> dict:
     tdir = docs / slug
     tdir.mkdir(parents=True, exist_ok=True)
     (docs / ".nojekyll").touch()
-    page = render_brief(topic, picks, f"{date} · evening" if evening else date, template)
+    page = render_brief(topic, picks, date_label(local, evening), template)
     (tdir / f"{stem}.html").write_text(page, encoding="utf-8")
     (tdir / "index.html").write_text(page, encoding="utf-8")
     dates = [p.stem for p in tdir.glob("????-??-??*.html")]
@@ -44,7 +52,7 @@ def publish(slug: str, picks_path: Path, now: datetime, root: Path) -> dict:
 
     state_path = root / "state" / f"{slug}.json"
     state = load_state(state_path)
-    record(state, items, now)
+    record(state, items + (picks.get("more") or []), now)
     prune(state, now)
     save_state(state_path, state)
     return {"page_url": page_url_for(slug, root), "count": len(items)}

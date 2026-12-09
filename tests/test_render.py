@@ -67,3 +67,39 @@ def test_archive_and_home():
 def test_render_never_links_google_news():
     h = page([item(url="https://news.google.com/rss/articles/CBMiABC?oc=5")])
     assert "news.google.com" not in h and "summary only" in h
+
+
+def full(items, more=(), tldr=("One",)):
+    return render_brief(T, {"tldr": list(tldr), "items": items, "more": list(more)}, "Wednesday, 9 December · Morning", TPL)
+
+
+def test_render_label_chip_known_and_unknown():
+    h = full([item(label="Chips & trade"), item(label="<weird>")])
+    assert 'class="chip lbl-chips"' in h and "Chips &amp; trade" in h
+    assert 'class="chip lbl-other"' in h and "&lt;weird&gt;" in h
+
+
+def test_render_read_button_and_summary_only():
+    h = full([item(source="AP"), item(url=None, source="FT")])
+    assert '>Read at AP</a>' in h
+    assert "summary only" in h
+
+
+def test_render_top5_heading_counts_bullets():
+    h = full([item()], tldr=["a", "b", "c", "d", "e"])
+    assert "Top 5" in h and h.count('<li class="top">') == 5
+
+
+def test_render_more_news_section():
+    h = full([item()], more=[item(title="Extra one", url="https://b.com/2"), item(title="Extra two", url=None)])
+    sec = h.split('class="more"', 1)[1]
+    assert "More news" in h and "Extra one" in sec and "Extra two" in sec
+    assert 'href="https://b.com/2"' in sec
+
+
+def test_render_no_more_section_when_empty():
+    assert 'class="more"' not in full([item()])
+
+
+def test_render_date_label_shown():
+    assert "Wednesday, 9 December · Morning" in full([item()])

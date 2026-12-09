@@ -17,7 +17,9 @@ The cloud scheduled task runs `/news-brief ai` at 08:00 and 20:00 Munich time. T
 ## Settings per topic
 | key | default | what it does |
 |---|---|---|
-| `max_items` | 10 | most stories in a briefing |
+| `min_items` | 5 | fewest main stories (filled up on slow days) |
+| `max_items` | 10 | most main stories in a briefing |
+| `more_items` | 10 | extra headlines with a short summary at the bottom ("More news") |
 | `deep_items` | 3 | stories that get read in full (more detail, more tokens) |
 | `max_candidates` | 30 | headlines Claude looks at (more = more tokens) |
 | `exclude` | [] | whole words that drop a headline |

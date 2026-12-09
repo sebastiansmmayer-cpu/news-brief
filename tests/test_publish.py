@@ -84,6 +84,18 @@ def test_evening_run_keeps_morning_page(tmp_path):
     assert (d / "2026-12-05.html").read_text(encoding="utf-8") == morning
     evening = (d / "2026-12-05-evening.html").read_text(encoding="utf-8")
     assert (d / "index.html").read_text(encoding="utf-8") == evening
-    assert "2026-12-05 · evening" in evening
+    assert "Saturday, 5 December · Evening" in evening
     archive = (d / "archive.html").read_text(encoding="utf-8")
     assert archive.index("2026-12-05-evening.html") < archive.index('"2026-12-05.html"')
+
+
+def test_publish_records_more_items_and_date_label(tmp_path):
+    p = setup_root(tmp_path)
+    data = json.loads(p.read_text(encoding="utf-8"))
+    data["more"] = [{"title": "Side story", "url": "https://c.com/3", "source": "C", "published": "2026-12-05T06:00:00+00:00", "summary": "s"}]
+    p.write_text(json.dumps(data), encoding="utf-8")
+    r = publish("bmw", p, datetime(2026, 12, 9, 7, 0, tzinfo=timezone.utc), tmp_path)
+    st = json.loads((tmp_path / "state" / "bmw.json").read_text(encoding="utf-8"))
+    assert len(st["seen"]) == 3 and r["count"] == 2
+    page = (tmp_path / "docs" / "bmw" / "2026-12-09.html").read_text(encoding="utf-8")
+    assert "Wednesday, 9 December · Morning" in page

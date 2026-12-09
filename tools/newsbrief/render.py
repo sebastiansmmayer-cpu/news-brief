@@ -11,9 +11,13 @@ PAGE = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>{title}</title>
-<style>body{{margin:0;font:17px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#fbfaf7;color:#1d1d1b}}
-main{{max-width:680px;margin:0 auto;padding:28px 20px 60px}}a{{color:#1f5fbf}}li{{padding:6px 0}}.m{{color:#6b6a64}}
-@media (prefers-color-scheme:dark){{body{{background:#151514;color:#ecebe6}}a{{color:#7fb0ff}}.m{{color:#9a988f}}}}</style>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>body{{margin:0;font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:#f1f3f6;color:#111827}}
+main{{max-width:640px;margin:0 auto;padding:22px 14px 48px}}h1{{font:700 1.8rem/1.15 "Space Grotesk",system-ui,sans-serif;margin:4px 6px 16px}}
+ul{{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}}
+li a{{display:flex;align-items:center;min-height:48px;padding:0 18px;border-radius:12px;background:#fff;color:inherit;font-weight:600;text-decoration:none}}
+p a{{color:#2563eb;font-weight:600}}p{{margin:18px 6px}}
+@media (prefers-color-scheme:dark){{body{{background:#0f1115;color:#eef0f3}}li a{{background:#1a1d23}}p a{{color:#6b9bff}}}}</style>
 </head><body><main><h1>{title}</h1>{body}</main></body></html>
 """
 
@@ -34,34 +38,70 @@ def _date(ts: str) -> str:
         return ""
 
 
+LABELS = {  # label text -> css class; anything else gets the neutral chip
+    "models": "lbl-models", "policy": "lbl-policy", "safety & law": "lbl-safety",
+    "chips & trade": "lbl-chips", "money & deals": "lbl-money", "industry": "lbl-industry",
+    "research": "lbl-research", "automotive": "lbl-auto",
+}
+
+
+MON = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+
+
+def _short_date(ts: str) -> str:
+    try:
+        d = datetime.fromisoformat((ts or "").replace("Z", "+00:00"))
+    except ValueError:
+        return ""
+    return f"{d.day} {MON[d.month - 1]}"
+
+
+def _meta(it: dict) -> str:
+    return " · ".join(x for x in (escape(it.get("source", "")), _short_date(it.get("published", ""))) if x)
+
+
 def _item(it: dict) -> str:
     title = escape(it.get("title", ""))
     url = _safe_url(it.get("url"))
+    label = (it.get("label") or "").strip()
+    chip = (f'<span class="chip {LABELS.get(label.lower(), "lbl-other")}">{escape(label)}</span>' if label else "<span></span>")
     if url:
-        head = f'<a href="{escape(url)}" target="_blank" rel="noopener noreferrer">{title}</a>'
-        tag = ""
+        foot = (f'<a class="read" href="{escape(url)}" target="_blank" rel="noopener noreferrer">'
+                f'Read at {escape(it.get("source", "") or "source")}</a>')
     else:
-        head, tag = title, '<span class="tag">summary only</span>'
-    meta = " · ".join(x for x in (escape(it.get("source", "")), _date(it.get("published", ""))) if x)
-    return (f'<li><h3>{head}</h3><div class="meta">{meta}{tag}</div>'
-            f'<p>{escape(it.get("summary", ""))}</p></li>')
+        foot = '<div class="nolink">No free link, summary only</div>'
+    return (f'<li class="card"><div class="top-row">{chip}<span class="meta">{_meta(it)}</span></div>'
+            f'<h3>{title}</h3><p>{escape(it.get("summary", ""))}</p>{foot}</li>')
+
+
+def _more(it: dict) -> str:
+    title = escape(it.get("title", ""))
+    url = _safe_url(it.get("url"))
+    head = f'<a href="{escape(url)}" target="_blank" rel="noopener noreferrer">{title}</a>' if url else title
+    return (f'<li><h4>{head}</h4><p>{escape(it.get("summary", ""))}</p>'
+            f'<div class="meta">{_meta(it)}{"" if url else " · summary only"}</div></li>')
 
 
 def render_brief(topic: Topic, picks: dict, date: str, template: str) -> str:
     items = picks.get("items", [])
+    more = picks.get("more", []) or []
     tldr = [t for t in picks.get("tldr", []) if t]
-    tldr_html = ('<section class="tldr"><h2>In short</h2><ul>'
-                 + "".join(f"<li>{escape(t)}</li>" for t in tldr) + "</ul></section>") if tldr else ""
+    tldr_html = ('<section class="tldr"><h2>Top ' + str(len(tldr)) + '</h2><ol>'
+                 + "".join(f'<li class="top"><span class="n">{n}</span><span>{escape(t)}</span></li>'
+                           for n, t in enumerate(tldr, 1)) + "</ol></section>") if tldr else ""
     if items:
         items_html = '<ol class="items">' + "".join(_item(i) for i in items) + "</ol>"
     else:
         items_html = '<ol class="items"></ol><p class="quiet">Quiet day: nothing new and relevant since the last briefing.</p>'
+    if more:
+        items_html += ('<section class="more"><h2>More news</h2><ul>'
+                       + "".join(_more(i) for i in more) + "</ul></section>")
     return (template
             .replace("{{TITLE}}", escape(f"{topic.name} brief"))
             .replace("{{DATE}}", escape(date))
             .replace("{{TLDR}}", tldr_html)
             .replace("{{ITEMS}}", items_html)
-            .replace("{{ARCHIVE_LINK}}", '<a href="archive.html">Earlier briefings</a> · <a href="../">All topics</a>'))
+            .replace("{{ARCHIVE_LINK}}", '<a href="archive.html">Earlier briefings</a><a href="../">All topics</a>'))
 
 
 def render_topic_archive(topic: Topic, dates: list[str]) -> str:
