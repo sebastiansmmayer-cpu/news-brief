@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-09T07:07:47.934968+00:00",
+ "last_run": "2026-12-09T19:26:34.441767+00:00",
  "seen": [
   {
    "url": "//deccanherald.com/business/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-report-4242681",
@@ -270,6 +270,126 @@
    "url": "//msn.com/en-us/news/other/anthropic-ceo-broadly-happy-with-california-s-proposed-ai-regulations/ar-AA2j9DXx",
    "fp": "anthropic broadly californias ceo happy proposed regulations with",
    "at": "2026-12-09T07:07:47.934968+00:00"
+  },
+  {
+   "url": "//gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+   "fp": "agents curbs into investigation meta opens over rival whatsapp",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMiqAFBVV95cUxORm9BTF80OTJ0bmVDNk9jS0xUUXJzR3NEbFdDckV4YU9EYzZoaVREMC05eHVzMGpKOS1wSURQaS1UQXBTZkhtcXFDb0d6czdWT0VMVk9MT0FNLVNYN01lOUFXdGhSOUlLX1YwWWVOWWg5Y0p2MUotbloxUDNwaVJHdm5FRlFDcmxDTR6cklVMG5HS0x3TEo2YzNoV2VDYWZEZ2IxeU8tdGXSAa4BQVVfeXFMTVRjdk1xaE8wYkdWcGJWZXMzeUhqeGh2amVfUS1fVjdjaWVPUzZ6YTdmdzBOTXhibGk3NS0ybW9kTUp0Rlp2bm56RURabFNmYnZQenNzM3o3ZWw1MUZsUUl5RU1GVFFjLXJwMFZNaG9CLWc5dTAwa3kwcl9RVU9MeFlHT0VjeUdKMTVNNV85dnhwZ1prN0JXcTgtdE16T01TcWZVYW5qbU1wRXR6cDFR?oc=5",
+   "fp": "agents faces for into investigation meta party restrictions third whatsapp",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy",
+   "fp": "anthropic bars breaking claude encryption from into research used widely",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//baltimoresun.com/2026/12/09/anthropic-tightens-claude-rules-to-prevent-breaking-real-world-encryption",
+   "fp": "anthropic breaking claude encryption prevent real rules tightens world",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates",
+   "fp": "agent and anthropic can enterprise gemini google models now openai use",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMieEFVX3lxTFBRYms2MVV1dGdxMmNpV2dGa3lQZXlPSXVFV055WURTUjVJeXlUR3hIdEp1VktsQklpRjZWeFpBYUtjVkUyUFdwRDhkVVVXZzdJTDdFMWp5WGJIeElpMGEwaFo0cy1UNFE1T1lmazhtTVZ5RTBlOHFUSw?oc=5",
+   "fp": "agent allows anthropic enterprise exclusive gemini google models openai tap",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//eletric-vehicles.com/rivian/rivian-to-bring-anthropics-claude-starbucks-orders-to-its-ai-assistant",
+   "fp": "and assistant bring claude its openai ordering rivian starbucks voice",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMiqwFBVV95cUxPTGlIRDhOTHJyTzVDT2dwbHFaYXVuZVRxRUkxcno3TDItQVlMdE9FeE9FMkVxUk0zX2o3dk91YjBScE5KUFhBdHFoaGppaU8xcEFXd25lWG1jOFlNbFY0Rk1Zb241ZUFteGNaeEVPVWZ1UVdhNEItUUVCaTQxendpOGRZSUw3MU9jY0xJMV9PMk5yS3piMFp6NmstcndFUmZkTDRDTVBtN3FoQmM?oc=5",
+   "fp": "anthropics assistant bring claude its orders rivian starbucks",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//nltimes.nl/2026/12/09/dutch-minister-us-ultimate-attempt-block-match-act-restrictions-asml",
+   "fp": "act against asml dutch limits lobbies match minister washington",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMixAFBVV95cUxNUFdaRHVkakc3T0dRRnVkRFpYTlF1ZzJvM3dCR2RicncxN1NPOF9McVB0N1E5em5UaGR1NnpESWhYYTdQaWV0TjdscFV4VElXRmpMUVo5RDNvM2JEaVpOZ05JQmg0MG1SajZycHc1NnZ2N2JqdGdoYTJoR2RZb2F2cjZFS29jQXpFbEw4bXo4RllLc2luWnBpTkx6X2tPNmdtRkI3d3RaU0IySVZBY3RSdVBHRTNEc2RQaW56enFsN0tFeFU0?oc=5",
+   "fp": "battles china chip machines netherlands over selling",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
+   "fp": "agent and comes facebook messenger meta muse",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
+   "fp": "agent comes google its launches messenger metas minis muse",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//openai.com/index/mazda-openai-automotive-design-astra",
+   "fp": "agents and car design mazda openai test",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMib0FVX3lxTE9BVVN5MFNJMHVscndtV1JyYXVXZDZvdHZGczFoRmNMSGV3UzhwbEk2Z2hCeUlPOTZGMFZiV3FxOWlsMGZqMzlGaU1HTmVTcnI0SlVSbVltWU1UUG0zVlZkYUNMUzZpWGRtNG1OMnRQTQ?oc=5",
+   "fp": "and are astra automotive design how mazda openai rethinking with",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
+   "fp": "artifacts claude colleagues explore for gets page",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
+   "fp": "artifacts claudes colleagues created explore find let new page will you your",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "",
+   "fp": "365 anthropic claude default enables microsoft tools write",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMilwFBVV95cUxQQTRrNlE4a3B5d2tNZ2I3NzF0R3JuRndOTE9veGVsNXZCc0ZfeVFwX01NUFJhQUx4bVJDbUNiYUxXeFE0Ni1vWDZ5UFlqUzZyR2Z0R1Z2MjlFQ3pBQUw3Y21yWlE0UE1aZ0lwN3RIckxhOG42ZHVJX3VoYU50bmlHN2c4Y1NTc05ZU2hHLTZpcTVhNlFwWk93?oc=5",
+   "fp": "365 anthropic claudes default enabling microsoft starts tools write",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
+   "fp": "again app apple chatgpt downloaded free iphone most the",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
+   "fp": "again app apples chatgpt downloaded free iphone most once the",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "",
+   "fp": "deal displacement floats hoffman job new over reid",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMimgFBVV95cUxNYm4zTzVXLU5qcTk4ZENKaEQ1ZjVQR0QtRE42WkxmMVRRcFpzZ1VzN2MwQVJwb0w1RFFWUFFTekYwTmZ1RmJRTnhNRGhqLW41OUJYdjdhX0tZcXhYNFgtTDJVQnZZbF9uR1dyTTdEdDdFQkh0Y1BURHpVVzZ2ZkRyN2VpQ3Y1c1NqV2xJYkxncUI1bUNFSTdsNmR3?oc=5",
+   "fp": "artificial deal displacement floats help hoffman intelligence job new reid threatens widespread",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "",
+   "fp": "cancer deepmind fellow funds google research",
+   "at": "2026-12-09T19:26:34.441767+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMijAFBVV95cUxPUTZXVzl6eVVlQnFXX0RSWE83Z0Q5bjVFVHI1VzNjYkdzWjBBaWNZUjBfOU1JQWhIT1BCQmcyQklteEJqNENJSzRVTGlUWTdlN3hHaEM4UGRuNXNfZFFiUHJJVld0bWE3MUd6aV8weHRJZ2daQTdFdWdjUEZtdFQ5OXo4c3pTZFhWWDhOOA?oc=5",
+   "fp": "cancer data deepmind fellow funds google join research uks",
+   "at": "2026-12-09T19:26:34.441767+00:00"
   }
  ],
  "last_date": "2026-12-04",

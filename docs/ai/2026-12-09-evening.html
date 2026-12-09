@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-models   { color:#1e40af; background:#dbeafe; }
+  .lbl-policy   { color:#166534; background:#dcfce7; }
+  .lbl-safety   { color:#9a3412; background:#ffedd5; }
+  .lbl-chips    { color:#3730a3; background:#e0e7ff; }
+  .lbl-money    { color:#854d0e; background:#fef3c7; }
+  .lbl-industry { color:#155e75; background:#cffafe; }
+  .lbl-research { color:#6b21a8; background:#f3e8ff; }
+  .lbl-auto     { color:#9f1239; background:#ffe4e6; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-models{color:#93c5fd} .lbl-policy{color:#86efac} .lbl-safety{color:#fdba74} .lbl-chips{color:#a5b4fc}
+    .lbl-money{color:#fcd34d} .lbl-industry{color:#67e8f9} .lbl-research{color:#d8b4fe} .lbl-auto{color:#fda4af} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h4 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h4 a { text-decoration: none; }
+  .more h4 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Wednesday, 9 December · Evening</div>
+  <h1>AI brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>UK CMA opens abuse-of-dominance probe into Meta&#x27;s WhatsApp curbs on rival AI agents.</span></li><li class="top"><span class="n">2</span><span>Anthropic bars Claude from research into breaking widely used cryptography.</span></li><li class="top"><span class="n">3</span><span>Google&#x27;s Gemini enterprise agent can now use Anthropic and OpenAI models.</span></li><li class="top"><span class="n">4</span><span>Rivian plans Claude, OpenAI voice and Starbucks ordering in its in-car assistant.</span></li><li class="top"><span class="n">5</span><span>Dutch minister lobbies Washington against MATCH Act limits on ASML&#x27;s China sales.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-policy">Policy</span><span class="meta">UK CMA (GOV.UK) · 9 Dec</span></div><h3>UK opens investigation into Meta over WhatsApp curbs on rival AI agents</h3><p>The UK Competition and Markets Authority opened a formal abuse-of-dominance probe under the Competition Act 1998. It suspects Meta is blocking third-party AI agents from reaching users on WhatsApp, including withdrawing earlier access, while its own agent Muse is readily available. The CMA says it is minded to impose interim measures restoring earlier terms; Meta says Muse does not use the WhatsApp Business API and is unrelated, and the EU ordered similar access in June.</p><a class="read" href="https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp" target="_blank" rel="noopener noreferrer">Read at UK CMA (GOV.UK)</a></li><li class="card"><div class="top-row"><span class="chip lbl-safety">Safety &amp; law</span><span class="meta">The Next Web · 9 Dec</span></div><h3>Anthropic bars Claude from research into breaking widely used encryption</h3><p>Anthropic updated its usage policy to forbid using Claude to find new ways to break widely used cryptography, including today&#x27;s algorithms, post-quantum replacements and secure-communication protocols. Adding encryption to apps and finding bugs in crypto code stay allowed, but the limits also apply to vetted security researchers. The move follows a joint Anthropic–OpenAI statement that unreleased models found weaknesses in some internet cryptography, which they reported to the US government.</p><a class="read" href="https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy" target="_blank" rel="noopener noreferrer">Read at The Next Web</a></li><li class="card"><div class="top-row"><span class="chip lbl-industry">Industry</span><span class="meta">The Decoder · 9 Dec</span></div><h3>Google&#x27;s Gemini enterprise agent can now use OpenAI and Anthropic models</h3><p>Axios reports Google&#x27;s Gemini enterprise agent can pick from Google, Anthropic and OpenAI models per task. Claude Opus 5.5 and Sonnet 5.5 are available on admin opt-in now; OpenAI models are due in preview next week. It is a notable concession by Google, as the agent connects to Microsoft 365, Salesforce and Slack.</p><a class="read" href="https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/" target="_blank" rel="noopener noreferrer">Read at The Decoder</a></li><li class="card"><div class="top-row"><span class="chip lbl-auto">Automotive</span><span class="meta">Electric Vehicles · 9 Dec</span></div><h3>Rivian to bring Claude, OpenAI voice and Starbucks ordering to its assistant</h3><p>At its Autonomy &amp; AI Day Rivian said its in-car assistant will add Claude for errands and productivity, OpenAI&#x27;s GPT-Live for conversational voice, and route-timed Starbucks orders. Starbucks is expected early next year and OpenAI voice in 2027; no Claude date was given. Rivian calls the assistant model-agnostic.</p><a class="read" href="https://eletric-vehicles.com/rivian/rivian-to-bring-anthropics-claude-starbucks-orders-to-its-ai-assistant/" target="_blank" rel="noopener noreferrer">Read at Electric Vehicles</a></li><li class="card"><div class="top-row"><span class="chip lbl-chips">Chips &amp; trade</span><span class="meta">NL Times · 9 Dec</span></div><h3>Dutch minister lobbies Washington against MATCH Act limits on ASML</h3><p>Trade Minister Sjoerd Sjoerdsma is in Washington for a last-ditch bid to stop the MATCH Act, which would restrict ASML&#x27;s China sales and servicing and give allies 150 days to match US curbs. The bill may ride on the FY2027 defense bill in mid-December. China is about 20% of ASML revenue, and analysts see billions of euros at risk.</p><a class="read" href="https://nltimes.nl/2026/12/09/dutch-minister-us-ultimate-attempt-block-match-act-restrictions-asml" target="_blank" rel="noopener noreferrer">Read at NL Times</a></li><li class="card"><div class="top-row"><span class="chip lbl-industry">Industry</span><span class="meta">TechCrunch · 9 Dec</span></div><h3>Meta&#x27;s Muse agent comes to Messenger and Facebook</h3><p>Meta&#x27;s Muse is now in Messenger and on Facebook, after Instagram DMs and WhatsApp. Meta says it has over 10 million users, with shopping the top use, and it is aiming for a tenfold cost-efficiency gain within a year. It lands the same day Google launched its agent &#x27;minis&#x27;.</p><a class="read" href="https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-auto">Automotive</span><span class="meta">OpenAI · 9 Dec</span></div><h3>OpenAI and Mazda test AI agents on car design</h3><p>OpenAI&#x27;s Astra agent, via Codex, explored crash-can and aerodynamic designs for Mazda; a crash can absorbed nearly twice the simulated energy of its starting blank. One nose-panel fix cut local airflow loss 12.8% but raised whole-car drag in a higher-fidelity simulation. Mazda has announced no production timeline.</p><a class="read" href="https://openai.com/index/mazda-openai-automotive-design-astra/" target="_blank" rel="noopener noreferrer">Read at OpenAI</a></li><li class="card"><div class="top-row"><span class="chip lbl-models">Models</span><span class="meta">TechCrunch · 9 Dec</span></div><h3>Claude gets an explore page for colleagues&#x27; artifacts</h3><p>Anthropic added an explore page to find artifacts made by colleagues, plus a curated page of public artifacts.</p><a class="read" href="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li></ol><section class="more"><h2>More news</h2><ul><li><h4>Anthropic enables Claude&#x27;s Microsoft 365 write tools by default</h4><p>Claude&#x27;s Microsoft 365 write tools are now on by default. It widens what the assistant can change in enterprise accounts.</p><div class="meta">Unite.AI · 9 Dec · summary only</div></li><li><h4><a href="https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/" target="_blank" rel="noopener noreferrer">ChatGPT is again Apple&#x27;s most downloaded free iPhone app in the US</a></h4><p>ChatGPT tops the US App Store free chart again, followed by Google Gemini, TikTok and WhatsApp.</p><div class="meta">TechCrunch · 9 Dec</div></li><li><h4>Reid Hoffman floats an &#x27;AI New Deal&#x27; over job displacement</h4><p>Reid Hoffman proposes an &#x27;AI New Deal&#x27; as AI threatens widespread job displacement. Could shape the policy debate on workers.</p><div class="meta">Benzinga · 9 Dec · summary only</div></li><li><h4>Google DeepMind funds an AI fellow at Cancer Research UK</h4><p>Google DeepMind is funding an AI fellow to join up Cancer Research UK&#x27;s data.</p><div class="meta">The Next Web · 9 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
