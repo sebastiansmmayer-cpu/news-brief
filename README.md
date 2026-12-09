@@ -3,7 +3,7 @@
 A daily news briefing per topic. Feeds are read by a small Python helper, and Claude picks and summarizes the stories. Each briefing is published to GitHub Pages and announced on your phone via [ntfy](https://ntfy.sh).
 
 ## Run it
-In Claude Code, in this folder: `/news-brief ai` (or `automotive`, `crypto`, `ai-startups`).
+In Claude Code, in this folder: `/news-brief ai` (or `automotive`, `crypto`, `ai-startups`, `health`).
 Each topic has its own cloud scheduled task, running at 08:00 and 20:00 Munich time. The evening page is saved as `<date>-evening.html`, so the morning page stays in the archive.
 
 ## Add a topic
