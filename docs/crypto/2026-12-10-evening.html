@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crypto brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Thursday, 10 December · Evening</div>
+  <h1>Crypto brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Bitcoin fell 6% to about $47,700 after hot CPI.</span></li><li class="top"><span class="n">2</span><span>Fed hiked to 4%–4.25% and signaled two more hikes in 2027.</span></li><li class="top"><span class="n">3</span><span>Google paper: 13 networked quantum computers could crack a key in 21 seconds.</span></li><li class="top"><span class="n">4</span><span>Coinbase aims to make stored Bitcoin quantum-resistant by Jan 19.</span></li><li class="top"><span class="n">5</span><span>Ethereum devs prioritize quantum-safe consensus over other upgrades.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">Decrypt · 10 Dec</span></div><h3>Bitcoin drops 6% to about $47,700 after hot inflation print</h3><p>Bitcoin fell 6.24% to $47,660 on Thursday and the crypto market lost about $67 billion in value. November CPI rose 3.7% year over year (core 2.9%), a day after the Fed raised rates 25 bp to 4%–4.25% and signaled two more hikes in 2027. Crypto is tracking equities lower (S&amp;P 500 down as much as 2%), and Bitcoin trades below its 50- and 200-day averages with RSI near 31.</p><a class="read" href="https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation" target="_blank" rel="noopener noreferrer">Read at Decrypt</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">DeFi &amp; tech</span><span class="meta">Golem.de · 10 Dec</span></div><h3>Google paper: 13 networked quantum computers could recover a Bitcoin key in 21 seconds</h3><p>A Google Quantum AI and KTH paper (arXiv, Dec 8) estimates that 13 quantum-connected machines, or 37 linked conventionally, could derive a private key in about 21 seconds, down from roughly 292 seconds for one machine. It is a theoretical resource estimate with no such hardware existing today, and most experts expect none before the 2030s. The Bitcoin Security Consortium says nothing changes for Bitcoin now.</p><a class="read" href="https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html" target="_blank" rel="noopener noreferrer">Read at Golem.de</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Exchanges &amp; companies</span><span class="meta">Yahoo Finance · 10 Dec</span></div><h3>Coinbase targets Jan. 19 to make all stored Bitcoin quantum-resistant</h3><p>Coinbase began upgrading its Bitcoin wallets on Dec 4 and expects the migration to finish around Jan 19, 2027, moving coins to single-use wallets that keep public keys hidden until spent. It aims for 85% of assets covered by end of February and near 100% by end of 2027; staked assets are not yet scheduled. Coinbase says no customer action is needed and that there is no immediate quantum risk.</p><a class="read" href="https://finance.yahoo.com/markets/crypto/articles/coinbase-sets-jan-19-bitcoin-174524660.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Finance</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">Decrypt · 10 Dec</span></div><h3>Lummis&#x27; last crypto bill targets quantum-fork risk for Bitcoin ETFs</h3><p>Retiring Senator Cynthia Lummis wants to prevent a single asset manager from deciding which coins ETF holders keep if a quantum-driven fork splits Bitcoin. She is nearly out of time to move the bill.</p><a class="read" href="https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat" target="_blank" rel="noopener noreferrer">Read at Decrypt</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">DeFi &amp; tech</span><span class="meta">The Block · 10 Dec</span></div><h3>Ethereum drops non-critical upgrades to speed quantum-safe consensus</h3><p>Vitalik Buterin said core devs will remove non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design.</p><a class="read" href="https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252" target="_blank" rel="noopener noreferrer">Read at The Block</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">ETFs &amp; institutions</span><span class="meta">Bitcoin News · 10 Dec</span></div><h3>Société Générale&#x27;s SG-FORGE named Bitcoin custodian for two 21shares ETPs</h3><p>SG-FORGE, MiCA-authorized since Oct 2025, will custody bitcoin for the 21shares Bitcoin ETP (ABTC) and Bitcoin Core ETP (CBTC) in Europe. 21shares says the aim is to diversify custody; the amount of BTC involved was not disclosed.</p><a class="read" href="https://crypto.news/societe-generale-expands-crypto-business-with-21shares-bitcoin-custody-deal/" target="_blank" rel="noopener noreferrer">Read at Bitcoin News</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">The Block · 10 Dec</span></div><h3>Bitcoin long liquidations near $10B in Q4, second-highest on record</h3><p>Long liquidations have more than tripled from the prior quarter, with three weeks still left in Q4.</p><a class="read" href="https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274" target="_blank" rel="noopener noreferrer">Read at The Block</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">ETFs &amp; institutions</span><span class="meta">Cointelegraph · 10 Dec</span></div><h3>Nasdaq plans tokenized stock trading venue for 2027</h3><p>The proposed venue would let listed companies control whether and how their shares are tokenized while preserving shareholder rights.</p><a class="read" href="https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">Punch Newspapers · 10 Dec</span></div><h3>Nigeria&#x27;s SEC fully registers crypto exchange Quidax</h3><p>Quidax says it is Nigeria&#x27;s first fully registered digital assets exchange after moving from provisional approval. The &#x27;first&#x27; claim is disputed, as Luno and Blockchain.com&#x27;s Nigerian unit also appear on the SEC register.</p><a class="read" href="https://www.vanguardngr.com/2026/12/sec-grants-quidax-full-licence-as-nigerias-first-crypto-exchange/" target="_blank" rel="noopener noreferrer">Read at Punch Newspapers</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">Crypto News · 10 Dec</span></div><h3>Lummis: CLARITY Act can still guide SEC and CFTC rulemaking</h3><p>At the Blockchain Association summit on Dec 9, Lummis said agencies can use the stalled bill for token classification and disclosure rules. SEC Chair Paul Atkins has said the agency is ready to write rules if Congress doesn&#x27;t act.</p><a class="read" href="https://crypto.news/lummis-clarity-act-us-crypto-regulatory-blueprint/" target="_blank" rel="noopener noreferrer">Read at Crypto News</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3><a href="https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc" target="_blank" rel="noopener noreferrer">Dormant 2011-era miner moves 568 BTC (~$27M)</a></h3><p>An early miner&#x27;s wallet sent 568 BTC to a new address after 15 years, as dormant coins stir amid quantum worries.</p><div class="meta">Decrypt · 10 Dec</div></li><li><h3><a href="https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener noreferrer">Ethereum Foundation schedules first Kernel funding review</a></h3><p>The Kernel maps what keeps Ethereum running, what it costs and what funders should pay for first; first review is Q2 2027.</p><div class="meta">Cointelegraph · 10 Dec</div></li><li><h3><a href="https://www.msn.com/en-us/money/economy/bitcoin-holders-see-first-paper-losses-in-nearly-4-years/ar-AA2jhfHB" target="_blank" rel="noopener noreferrer">Bitcoin holders show first paper losses in nearly 4 years</a></h3><p>On-chain data shows Bitcoin below investors&#x27; average cost basis. One analyst says a key bottom signal hasn&#x27;t appeared yet.</p><div class="meta">TheStreet · 10 Dec</div></li><li><h3>Analyst: Bitcoin bottom &#x27;very close&#x27; but $60K is the real test</h3><p>A market-analysis piece on where Bitcoin may bottom, with $60K flagged as the key level to reclaim.</p><div class="meta">Yahoo Finance UK · 10 Dec · summary only</div></li><li><h3>Coinbase falls 8% as Bitcoin slides; Gundlach says it &#x27;would go to zero&#x27;</h3><p>Coinbase shares dropped about 8% as Bitcoin fell again, with investor Jeffrey Gundlach making a bearish call on bitcoin.</p><div class="meta">Yahoo Finance · 10 Dec · summary only</div></li><li><h3>CoinDesk looks inside Trump-linked World Liberty Financial</h3><p>An investigation into how World Liberty sells tokens and borrows against them.</p><div class="meta">CoinDesk · 10 Dec · summary only</div></li><li><h3>Robinhood shares tumble as Fed hikes weigh on crypto</h3><p>Robinhood stock fell as the rate hike pressured crypto assets.</p><div class="meta">Benzinga · 10 Dec · summary only</div></li><li><h3>Bitwise CIO: crypto can reach new highs once chains finish quantum upgrades</h3><p>Matt Hougan argues quantum readiness is the key condition for a return to all-time highs.</p><div class="meta">Bitcoin Magazine · 10 Dec · summary only</div></li><li><h3>Metaplanet and Strategy struggle in the crypto slump</h3><p>A German report says Bitcoin-treasury companies are under pressure as prices fall.</p><div class="meta">finanzen.ch · 10 Dec · summary only</div></li><li><h3>Spot Bitcoin ETFs take in $809M over three days despite price drop</h3><p>ETF inflows continued for three days even as BTC fell after the Fed decision.</p><div class="meta">TradingView · 10 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
