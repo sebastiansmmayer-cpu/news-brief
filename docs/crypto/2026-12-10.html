@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crypto brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Thursday, 10 December · Morning</div>
+  <h1>Crypto brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Fed hiked to 4.00%–4.25%; Bitcoin dipped below $50,000 then recovered.</span></li><li class="top"><span class="n">2</span><span>Over $471M of leveraged crypto positions were liquidated after the hike.</span></li><li class="top"><span class="n">3</span><span>Lummis&#x27;s HOLD Act would require ETFs to keep forked coins 180 days.</span></li><li class="top"><span class="n">4</span><span>CryptoQuant: Bitcoin&#x27;s quantum upgrade may take all of 2027 or longer.</span></li><li class="top"><span class="n">5</span><span>Trump Media reportedly covered a $25M margin call on a bitcoin-backed loan.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">Yahoo Finance Australia · 10 Dec</span></div><h3>Bitcoin dips below $50,000 after Fed hikes rates to 4.00%–4.25%</h3><p>The Fed raised its target range by a quarter point to 4.00%–4.25% in a unanimous vote, and officials project two or three more hikes in 2027. Bitcoin fell from about $50,990 to a low near $49,589 within minutes, then recovered to about $50,177 on Dec 10. More than $471 million in leveraged crypto positions were liquidated, including $318 million of shorts.</p><a class="read" href="https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike" target="_blank" rel="noopener noreferrer">Read at Yahoo Finance Australia</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">CoinDesk · 10 Dec</span></div><h3>Lummis bill would bar bitcoin ETFs from dropping coins after a quantum fork</h3><p>Sen. Cynthia Lummis introduced the HOLD Act, which would require single-asset crypto ETFs to keep forked coins for at least 180 days. Funds would have to publish their criteria for choosing between competing networks and notify the SEC of material splits. The backdrop is a possible contested fork over quantum-resistant upgrades; Lummis retires in January, so the bill needs to pass soon or be reintroduced.</p><a class="read" href="https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork" target="_blank" rel="noopener noreferrer">Read at CoinDesk</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Bitcoin</span><span class="meta">The Block · 10 Dec</span></div><h3>Bitcoin&#x27;s quantum upgrade could take all of 2027 or longer; 83 firms join post-quantum push</h3><p>CryptoQuant says Bitcoin&#x27;s move to quantum-resistant signatures could run through 2027 or longer; about 6.86 million BTC (34.1% of supply) sits in addresses with exposed public keys. Separately, 83 crypto firms including Coinbase, Ripple and PayPal signed a post-quantum security pledge. The newsletter also reports GameStop sold about 3,858 BTC for $328.7 million, exiting its bitcoin treasury below its purchase price.</p><a class="read" href="https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114" target="_blank" rel="noopener noreferrer">Read at The Block</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">The Block · 10 Dec</span></div><h3>SEC division to prioritize framework for self-custodial wallets</h3><p>SEC Trading and Markets Division official Jamie Selway said the division will prioritize a framework that distinguishes self-custodial wallets from brokerage activity.</p><a class="read" href="https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156" target="_blank" rel="noopener noreferrer">Read at The Block</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">Cointelegraph.com News · 10 Dec</span></div><h3>Hong Kong passes crypto tax break for funds and family offices</h3><p>Hong Kong passed legislation expanding a crypto tax break aimed at funds and family offices. It comes as the city&#x27;s single-family office sector has grown 25% in two years to an estimated 3,384 firms.</p><a class="read" href="https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener noreferrer">Read at Cointelegraph.com News</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">ETFs &amp; institutions</span><span class="meta">Mashable · 10 Dec</span></div><h3>Trump Media reportedly covers $25M margin call on bitcoin-backed loan</h3><p>Reuters reported Trump Media sent $25 million to Blockchain.com to meet a margin call on its $200 million bitcoin-backed loan. The company has not publicly confirmed it, and the report rests on one anonymous source. Shareholders vote Dec 14 on the planned TAE Technologies merger.</p><a class="read" href="https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan" target="_blank" rel="noopener noreferrer">Read at Mashable</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">DeFi &amp; tech</span><span class="meta">The Defiant · 10 Dec</span></div><h3>Ethereum Foundation publishes leanSPHINCS post-quantum signature spec</h3><p>The Ethereum Foundation published leanSPHINCS, a stateless hash-based post-quantum signature spec written in Lean 4 with formal proofs. It does not change mainnet rules; it is for wallet and client developers to test ahead of the Hegotá upgrade. Reported signature sizes differ by source (about 5,646 vs 7,740 bytes).</p><a class="read" href="https://thedefiant.io/news/infrastructure/ethereum-foundation-publishes-post-quantum-signing-spec" target="_blank" rel="noopener noreferrer">Read at The Defiant</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">Yahoo Finance · 10 Dec</span></div><h3>Bitcoin long positions near record highs as price tests $50,000</h3><p>Long positions on Bitcoin approached record highs as the price cracked $50,000. Crowded longs raise the risk of liquidations on a reversal.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Why iShares Ethereum Trust ETF Was a Winner on Wednesday</h3><p>iShares Ethereum Trust ETF was a standout performer on Wednesday.</p><div class="meta">Yahoo Finance · 10 Dec · summary only</div></li><li><h3>These Altcoins Buck the Market Downturn as Bitcoin Sheds 21% in a Week</h3><p>Some altcoins held up as Bitcoin shed 21% over the week.</p><div class="meta">Cryptonews.net · 10 Dec · summary only</div></li><li><h3>While Crypto ETFs Bleed, One Fund Just Absorbed 1.66% of Its Asset&#x27;s Market Cap</h3><p>While crypto ETFs saw outflows, one fund absorbed 1.66% of its underlying asset&#x27;s market cap.</p><div class="meta">Yahoo Finance · 10 Dec · summary only</div></li><li><h3>Datavault Sues Biconomy Over $53M Bitcoin Freeze</h3><p>Datavault is suing Biconomy over a $53 million Bitcoin freeze.</p><div class="meta">Law360 · 10 Dec · summary only</div></li><li><h3>BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed</h3><p>Google Research says a Bitcoin-breaking quantum attack would need 13 machines not yet built; crypto stocks jumped.</p><div class="meta">Yahoo Finance · 10 Dec · summary only</div></li><li><h3>Coinbase Global (COIN) Drawn Into Industry Push For Post Quantum Crypto Security</h3><p>Coinbase is part of the industry push for post-quantum crypto security.</p><div class="meta">Yahoo Finance · 10 Dec · summary only</div></li><li><h3>Why is Ethereum price going up today and can ETH reclaim $1,600?</h3><p>Ethereum rose as traders asked whether ETH can reclaim $1,600.</p><div class="meta">Crypto News · 10 Dec · summary only</div></li><li><h3>Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000</h3><p>Trump said the Fed is killing the economy after the rate hike, while Bitcoin held near $50,000.</p><div class="meta">Yahoo Finance · 10 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
