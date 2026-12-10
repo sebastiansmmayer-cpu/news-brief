@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Thursday, 10 December · Evening</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>US House passes ban on Chinese-linked vehicles; Senate path unclear.</span></li><li class="top"><span class="n">2</span><span>Mercedes secures all German plants with a €7bn investment package.</span></li><li class="top"><span class="n">3</span><span>Ford ends Cologne vehicle production in 2028; 2,300 jobs affected.</span></li><li class="top"><span class="n">4</span><span>VW board delays Audi&#x27;s $4bn US plant decision until before Christmas.</span></li><li class="top"><span class="n">5</span><span>Tesla launches driverless Cybercab rides in Miami.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">CNBC · 10 Dec</span></div><h3>US House passes ban on Chinese-made and Chinese-linked vehicles</h3><p>The House passed the Connected Vehicle Security Act by voice vote on Dec. 9. It would bar importing, making or selling vehicles from China, Russia, Iran and North Korea or firms of concern from 2027, with software limits from model year 2027 and hardware limits from 2030. It also covers carmakers with more than 20% Chinese ownership; the Senate path is unclear, with Sen. Rand Paul threatening to block it.</p><a class="read" href="https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html" target="_blank" rel="noopener noreferrer">Read at CNBC</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Autonomous</span><span class="meta">Yahoo Autos · 10 Dec</span></div><h3>Tesla starts driverless Cybercab rides in Miami</h3><p>Tesla began public Cybercab rides in Miami on Dec. 10, its first Cybercab city outside Texas. The two-seater has no steering wheel or pedals and uses a camera-only system. Fleet size and fares are unconfirmed, and NHTSA has an open audit query on Tesla&#x27;s certification of the vehicle.</p><a class="read" href="https://autos.yahoo.com/ev-and-future-tech/articles/tesla-cybercabs-rolling-miami-thursday-232218818.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Autos</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">Rio Times · 10 Dec</span></div><h3>Mexico&#x27;s carmakers now seek the 15% US tariff rate rather than removal</h3><p>AMIA says it no longer expects the US to scrap the 25% Section 232 tariff and wants the 15% rate Japan, Korea and the EU pay. No deal is confirmed; an interim deal is hoped for around the G20 in Miami. Mexico exports about 3.4 million vehicles a year, roughly 2.7 million to the US.</p><a class="read" href="https://www.riotimesonline.com/mexico-carmakers-seek-15-percent-us-tariff" target="_blank" rel="noopener noreferrer">Read at Rio Times</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">electrive.com · 10 Dec</span></div><h3>Honda names 49-year-old Mahito Shikama as next CEO</h3><p>Shikama succeeds Toshihiro Mibe in April 2027 as Honda&#x27;s youngest CEO in over 50 years. Honda posted its first annual operating loss since listing, 414 billion yen, on US EV write-downs above $12 billion. Shikama prioritises hybrids and halving development cost and time.</p><a class="read" href="https://www.electrive.com/2026/12/10/honda-appoints-youngest-ceo-in-over-50-years/" target="_blank" rel="noopener noreferrer">Read at electrive.com</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">EVs &amp; batteries</span><span class="meta">TechCrunch · 10 Dec</span></div><h3>Tesla Supercharging veterans&#x27; startup Hubber raises $20M</h3><p>London-based Hubber is building members-only PowerHubs with ultra-rapid charging bays of up to 600 kW. It targets EVs, robotaxis and AI data centers.</p><a class="read" href="https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">city-news.de · 10 Dec</span></div><h3>Mercedes boards approve package securing all German plants</h3><p>Mercedes&#x27; works council and management approved a future package that keeps all German plants open and commits over €7 billion of investment there. Weekly hours rise temporarily from 35 to 37.5 without pay compensation, with rules running to 2031 at the latest. Board members waive 20% of their 2026 bonus and board pay stays flat in 2027.</p><a class="read" href="https://www.city-news.de/gremien-fuer-mercedes-zukunftspaket-deutsche-standorte-gesichert/260406/" target="_blank" rel="noopener noreferrer">Read at city-news.de</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Automotive News · 10 Dec</span></div><h3>VW board postpones decision on Audi&#x27;s US plant</h3><p>VW&#x27;s supervisory board deferred the decision on a roughly $4 billion Audi plant in Georgia after intensive talks on Dec. 10, with a final vote promised before Christmas. Audi&#x27;s own board approved it earlier, but labor representatives want stronger domestic job protections. A separate dispute concerns which site gets the next Q4 e-tron successor.</p><a class="read" href="https://www.autonews.com/volkswagen/audi/ane-audi-us-plant-delayed-by-vw-board-1210/" target="_blank" rel="noopener noreferrer">Read at Automotive News</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Yahoo Finance · 10 Dec</span></div><h3>Ford to end vehicle production in Cologne in 2028</h3><p>Ford will stop assembly in Cologne in June 2028, affecting about 2,300 jobs, with charges of up to $2.2 billion. It cites high labor and energy costs, EU emissions rules and Chinese competition. The Explorer and Capri built there sold below hopes.</p><a class="read" href="https://finance.yahoo.com/economy/policy/articles/ford-close-german-car-plant-235327925.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Finance</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">Reuters · 10 Dec</span></div><h3>Ford Otosan CEO: Turkey could retaliate over EU &#x27;Made in Europe&#x27; rules</h3><p>Güven Özyurt said Turkey would consider import-side measures if the EU&#x27;s planned rules, which exclude Turkey, make exports harder. Turkey is the EU&#x27;s third-largest vehicle export market. He cited an ACEA study that only 29% of electrified vehicles built in Europe would meet the criteria.</p><a class="read" href="https://live.euronext.com/en/financial-news/ford-otosan-ceo-says-turkey-could-consider-retaliation-over-eus-made-europe-rules" target="_blank" rel="noopener noreferrer">Read at Reuters</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">EVs &amp; batteries</span><span class="meta">electrive.com · 10 Dec</span></div><h3>BMW details Gen6 battery development</h3><p>BMW released new details on its sixth-generation in-house round cells, which reach up to 765 Wh/l volumetric energy density.</p><a class="read" href="https://www.electrive.com/2026/12/10/bmw-shares-insights-into-gen6-battery-development/" target="_blank" rel="noopener noreferrer">Read at electrive.com</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>ZF expects stronger 2026 order intake after BMW and other automaker deals</h3><p>ZF expects higher order intake this year after wins including BMW.</p><div class="meta">Europe · Traders Union · 10 Dec · summary only</div></li><li><h3>Germany&#x27;s transport minister sees good chance of EU approval for Tesla FSD within days</h3><p>Germany&#x27;s transport minister says EU approval of Tesla&#x27;s FSD could come within days.</p><div class="meta">Europe · TIKR.com · 10 Dec · summary only</div></li><li><h3>Austria prepares support package for its auto industry</h3><p>Austria&#x27;s economy minister Hanke calls uncertainty over the combustion-engine phase-out poison for investment.</p><div class="meta">Europe · Leadersnet · 10 Dec · summary only</div></li><li><h3>Study: fewer than half of European suppliers see opportunities in e-mobility</h3><p>A study finds under half of European suppliers see opportunity in EVs, with results clearly behind expectations.</p><div class="meta">Europe · n-tv.de · 10 Dec · summary only</div></li><li><h3>BYD launches its &#x27;Defender clone&#x27; in the UK at a lower price</h3><p>BYD brings its rugged SUV to the UK at a cheaper price than expected.</p><div class="meta">Europe · Electrek · 10 Dec · summary only</div></li><li><h3>Turkey&#x27;s Tofaş signs $750 million SUV deal with Stellantis</h3><p>Tofaş will manufacture an SUV for Stellantis in a deal worth $750 million.</p><div class="meta">Europe · Daily Sabah · 10 Dec · summary only</div></li><li><h3>Tesla and Matthews end dispute over dry battery electrode technology</h3><p>Tesla and Matthews International settled their dry-electrode dispute; Matthews shares rose about 20%.</p><div class="meta">Worldwide · Yahoo Finance · 10 Dec · summary only</div></li><li><h3>Indonesia opens $670M CATL battery plant</h3><p>The 6.9 GWh CATL EV battery plant opened in Indonesia.</p><div class="meta">Worldwide · shattered.io · 10 Dec · summary only</div></li><li><h3>Geely says E5 SUV will be its first model in Canada</h3><p>Geely will launch the E5 SUV as its first Canadian model.</p><div class="meta">Worldwide · CBC · 10 Dec · summary only</div></li><li><h3><a href="https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/" target="_blank" rel="noopener noreferrer">Eve Energy unveils 100C battery cell</a></h3><p>Eve Energy&#x27;s cell enables charge and discharge rates over 100C, aimed at motorsport.</p><div class="meta">Worldwide · electrive.com · 10 Dec</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
