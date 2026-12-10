@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI startups brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Thursday, 10 December · Evening</div>
+  <h1>AI startups brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>DeepSeek plans an IPO filing by February at a roughly $250 billion valuation.</span></li><li class="top"><span class="n">2</span><span>Rogo raised $400M at a $3.75B valuation, passing $100M ARR.</span></li><li class="top"><span class="n">3</span><span>Runlayer raised a $90M Series B led by ICONIQ for enterprise AI agent control.</span></li><li class="top"><span class="n">4</span><span>Black Forest Labs bought Zurich robotics startup mimic in its first acquisition.</span></li><li class="top"><span class="n">5</span><span>Magic turned down a $10B valuation, cut a third of staff and pivots to AI alignment.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-4">Valuation &amp; IPO</span><span class="meta">Asianet Newsable · 10 Dec</span></div><h3>DeepSeek weighs IPO at about $250 billion valuation</h3><p>DeepSeek, the Chinese AI lab known for low-cost open models, plans to file for an IPO by early February. It is reportedly targeting a valuation of about $250 billion, roughly triple its current market worth. The plan comes despite US chip export restrictions; the figures come from people familiar with the matter.</p><a class="read" href="https://www.msn.com/en-in/news/other/chinese-ai-startup-deepseek-targets-250-billion-valuation-for-ipo/ar-AA2jhqJV" target="_blank" rel="noopener noreferrer">Read at Asianet Newsable</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Valuation &amp; IPO</span><span class="meta">Dealroom · 10 Dec</span></div><h3>Rogo raises $400M at $3.75B valuation for AI used by Wall Street banks</h3><p>Rogo builds AI agents for investment banks and financial institutions. Its $400M Series E was co-led by Bessemer and General Catalyst, nearly doubling its April valuation of $2B. The company says it has passed $100M in ARR, up almost sixfold since January, and serves over 500 institutions.</p><a class="read" href="https://dealroom.co/news/180843-rogo-raises-400m-series-e-at-3-75b-as-ai-revenue-tops-100m/" target="_blank" rel="noopener noreferrer">Read at Dealroom</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">The Next Web · 10 Dec</span></div><h3>Runlayer raises $90M Series B led by ICONIQ</h3><p>Runlayer sells software to monitor and control enterprise AI agents, including 18,000+ MCP connectors. The $90M Series B, led by ICONIQ with Satya Nadella among angels, is its third round in 12 months and brings total funding to $132M. A reported $850M valuation comes from a single source; ARR passed $10M in October.</p><a class="read" href="https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella" target="_blank" rel="noopener noreferrer">Read at The Next Web</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">M&amp;A</span><span class="meta">The Decoder · 10 Dec</span></div><h3>Black Forest Labs acquires robotics startup mimic</h3><p>Black Forest Labs, the German maker of FLUX image and video models, bought Zurich robot-learning startup mimic robotics in its first acquisition; the price was not disclosed. More than 60 people join a new BFL Robotics division led by mimic&#x27;s CEO. The two already built FLUX-mimic, which the company says is deployed with Audi on assembly tasks.</p><a class="read" href="https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/" target="_blank" rel="noopener noreferrer">Read at The Decoder</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Trouble &amp; shutdowns</span><span class="meta">The Next Web · 10 Dec</span></div><h3>Magic turns down $10B valuation, cuts a third of staff to pivot to AI safety</h3><p>AI coding startup Magic declined a venture offer at a $10B valuation and laid off about a third of staff. It is renaming itself Longrun, will rent out its GPU cluster to fund alignment research, and is exploring a nonprofit spin. Reported total funding differs by source ($515M to $768M).</p><a class="read" href="https://thenextweb.com/news/magic-alignment-longrun-10bn-valuation-layoffs-steinberger" target="_blank" rel="noopener noreferrer">Read at The Next Web</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">Vertical AI</span><span class="meta">Fortune · 10 Dec</span></div><h3>Tacit Labs raises $48M Series A led by a16z and Sequoia</h3><p>Tacit Labs works with frontier models from OpenAI and Anthropic to improve their drug-development abilities, with scientists teaching the models. Founded about a year ago by Anne Marie Droste and Nicole Fitzgerald, it raised $48M from a16z and Sequoia; no valuation was disclosed. Its first output was the LifeSciBench benchmark.</p><a class="read" href="https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/" target="_blank" rel="noopener noreferrer">Read at Fortune</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Trouble &amp; shutdowns</span><span class="meta">Futurism · 10 Dec</span></div><h3>AI startup reaches $100M valuation, then shuts down</h3><p>Futurism reports on an AI startup that reached a $100M valuation and then closed completely. The piece uses it to argue that few real businesses have been built on top of current AI tools.</p><a class="read" href="https://www.msn.com/en-us/news/other/ai-startup-achieves-100-million-valuation-then-crumbles-into-dust-going-out-of-business-completely/ar-AA2jhoT1" target="_blank" rel="noopener noreferrer">Read at Futurism</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Oolka raises $45M Series B for personal finance AI agent</h3><p>Oolka builds a personal finance AI agent and raised a $45M Series B, the largest of a busy fintech-AI funding day in India.</p><div class="meta">FinTech Futures · 10 Dec · summary only</div></li><li><h3>Model ML raises $250M at $1.5B valuation</h3><p>Finance AI startup Model ML says it raised $250M at a $1.5B valuation, another sign of investor appetite for AI in finance.</p><div class="meta">Digg · 10 Dec · summary only</div></li><li><h3>Conduct raises $100M Series B at $1.35B valuation</h3><p>Conduct raised a $100M Series B at a $1.35B valuation, with the money going toward adding staff.</p><div class="meta">Unite.AI · 10 Dec · summary only</div></li><li><h3>ZoomInfo acquires Lavender for AI agent reply intelligence</h3><p>ZoomInfo acquired Lavender, adding reply intelligence to its AI agents.</p><div class="meta">Unite.AI · 10 Dec · summary only</div></li><li><h3>Formal raises $35M Series A for AI agent security</h3><p>Formal raised a $35M Series A to enforce least-privilege security for AI agents.</p><div class="meta">FF News · 10 Dec · summary only</div></li><li><h3>Karta raises $50M Series B for borderless credit card and AI concierge</h3><p>Karta raised a $50M Series B to expand its borderless credit card and AI concierge for international clients.</p><div class="meta">Financial IT · 10 Dec · summary only</div></li><li><h3>MINML lands £7m seed round</h3><p>Cambridge graduates&#x27; AI startup MINML raised a £7m seed round; another outlet reports it is shifting into critical mineral ownership.</p><div class="meta">BusinessCloud · 10 Dec · summary only</div></li><li><h3><a href="https://sifted.eu/articles/uk-startups-inherent-and-callosum-team-up-on-ai-led-research/" target="_blank" rel="noopener noreferrer">UK startups Inherent and Callosum team up on AI-led research</a></h3><p>UK startups Inherent and Callosum are partnering on AI-led research.</p><div class="meta">Sifted · 10 Dec</div></li><li><h3><a href="https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/" target="_blank" rel="noopener noreferrer">Instinct brings its AI agent to Google Messages via RCS</a></h3><p>Instinct&#x27;s AI assistant is now reachable through Google Messages via RCS under a Google partnership, with no new app to download.</p><div class="meta">TechCrunch · 10 Dec</div></li><li><h3><a href="https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/" target="_blank" rel="noopener noreferrer">Sunflower&#x27;s AI email app raises $4.2M seed</a></h3><p>Sunflower&#x27;s AI email app personalizes the inbox, reduces clutter and helps users reply in their own voice. It has $4.2M in seed funding.</p><div class="meta">TechCrunch · 10 Dec</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
