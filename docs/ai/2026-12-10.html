@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Thursday, 10 December · Morning</div>
+  <h1>AI brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Nvidia&#x27;s 10-Q warns controls are unreliable and flags export-fine risk.</span></li><li class="top"><span class="n">2</span><span>Nscale paused construction of Anthropic&#x27;s roughly $45B West Virginia data center.</span></li><li class="top"><span class="n">3</span><span>Hawley introduced the first Republican one-year data center moratorium bill.</span></li><li class="top"><span class="n">4</span><span>OpenAI added ChatGPT interventions for conversations involving risk of violence.</span></li><li class="top"><span class="n">5</span><span>Google rolled out its Gemini work agent globally.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-4">Chips &amp; trade</span><span class="meta">TechCrunch · 10 Dec</span></div><h3>Nvidia&#x27;s 10-Q lists 11 risk factors, up from three</h3><p>Nvidia&#x27;s delayed 10-Q says internal financial controls &quot;should no longer be relied upon&quot;, though no restatement has occurred, and flags possible material export-compliance fines tied to Taiwan sales. It says neocloud partners struggle to raise funds, and Nvidia had accrued $118 billion in guarantees by November. China H200 sales brought $2.4 billion in revenue but came with a $0.4 billion inventory charge and an unrecoverable 25% tariff.</p><a class="read" href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Money &amp; deals</span><span class="meta">CoinDesk · 9 Dec</span></div><h3>Nscale pauses work on Anthropic&#x27;s $45B West Virginia data center</h3><p>Nscale paused most construction at its Monarch campus in West Virginia while it seeks financing, which it expects in Q1 2027. Reports say it still needs at least $30 billion, and Anthropic can terminate late-delivered tranches of the roughly $45 billion contract. The pause follows an IPO delay and the cancelled $1.65 billion Anyscale acquisition; talks with Nvidia on a credit backstop are reported.</p><a class="read" href="https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower" target="_blank" rel="noopener noreferrer">Read at CoinDesk</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy</span><span class="meta">TechCrunch · 9 Dec</span></div><h3>Hawley introduces first Republican data center moratorium bill</h3><p>Sen. Josh Hawley&#x27;s Moratorium on AI Data Centers Act would pause data center construction for one year unless builders cover utility costs, disclose incentives, allow community input, bar NDAs and pay 150% of market value for land taken by eminent domain. A UMass Amherst poll found only about one in nine Americans back local data centers. It signals growing bipartisan skepticism of AI infrastructure.</p><a class="read" href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">The Verge · 9 Dec</span></div><h3>OpenAI adds ChatGPT interventions for conversations involving risk of violence</h3><p>OpenAI detailed new safeguards that intervene when conversations show persistent and concerning interest in violence, including automated in-chat responses.</p><a class="read" href="https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations" target="_blank" rel="noopener noreferrer">Read at The Verge</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Models</span><span class="meta">The Verge · 9 Dec</span></div><h3>Google rolls out Gemini agent for work globally</h3><p>The work-focused agent can complete tasks inside Google Workspace and connected services such as Slack. It is rolling out globally.</p><a class="read" href="https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" target="_blank" rel="noopener noreferrer">Read at The Verge</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Industry</span><span class="meta">Business Today · 9 Dec</span></div><h3>Reports speculate Altman could step down as OpenAI CEO, Brockman in line</h3><p>A Business Today report says Greg Brockman has moved into a powerful position overseeing several business and technology divisions and speculates he could be the next CEO. The piece is speculative and no source in the snippet confirms a departure.</p><a class="read" href="https://www.businesstoday.in/technology/news/story/is-sam-altman-preparing-to-step-down-as-openai-ceo-know-who-is-in-line-to-lead-the-ai-business-572299-2026-12-10" target="_blank" rel="noopener noreferrer">Read at Business Today</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Industry</span><span class="meta">TechCrunch · 9 Dec</span></div><h3>Nvidia cuts CEO Jensen Huang&#x27;s salary to $1</h3><p>In an 8-K filed after Wednesday&#x27;s close, Nvidia said Huang&#x27;s salary will be $1 through the end of the fiscal year.</p><a class="read" href="https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Money &amp; deals</span><span class="meta">TechCrunch · 9 Dec</span></div><h3>AI drug discovery startup Valkai valued at $1.5B in Series B</h3><p>Valkai, run by 29-year-old Vignesh Rajendran, announced a Series B with checks from Sequoia, Index and a16z, valuing the nearly two-year-old company at $1.5 billion.</p><a class="read" href="https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3><a href="https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/" target="_blank" rel="noopener noreferrer">AI&#x27;s Jevons paradox may be losing steam</a></h3><p>Research from Citadel Securities and Ramp suggests the Jevons-paradox argument used to justify AI infrastructure spending is showing cracks.</p><div class="meta">TechCrunch · 9 Dec</div></li><li><h3>OpenAI: 30 million queries use about a shower&#x27;s worth of water</h3><p>OpenAI published a study with new estimates of ChatGPT&#x27;s water and energy impact; ChatGPT queries use about as much data-center water as a single shower per 30 million.</p><div class="meta">Bloomberg · 9 Dec · summary only</div></li><li><h3><a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" target="_blank" rel="noopener noreferrer">Google launches Gemini minis, small work assistants</a></h3><p>Google introduced assistants like Dots and Muse meant to help with work tasks.</p><div class="meta">TechCrunch · 9 Dec</div></li><li><h3><a href="https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/" target="_blank" rel="noopener noreferrer">World Mechanics launches with $30M to study AI behind robots</a></h3><p>The startup plans to examine neural networks to understand how generative AI models the physical world.</p><div class="meta">TechCrunch · 9 Dec</div></li><li><h3><a href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/" target="_blank" rel="noopener noreferrer">Fig founder raises $41M for business vibe coding</a></h3><p>Hercules, backed by General Catalyst and a16z, aims to let businesses replace off-the-shelf software with AI-generated custom apps.</p><div class="meta">TechCrunch · 9 Dec</div></li><li><h3><a href="https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/" target="_blank" rel="noopener noreferrer">Chamath Palihapitiya bets on Arizona as next AI data center hub</a></h3><p>He and Anita Verma-Lallian are putting hundreds of millions into Arizona AI infrastructure.</p><div class="meta">TechCrunch · 9 Dec</div></li><li><h3><a href="https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/" target="_blank" rel="noopener noreferrer">AgentPhone raises $4.5M to give AI agents phone numbers</a></h3><p>The YC-backed startup lets agents sign up for numbers and message across platforms.</p><div class="meta">TechCrunch · 9 Dec</div></li><li><h3><a href="https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/" target="_blank" rel="noopener noreferrer">Nothing&#x27;s Carl Pei: challenger, not leader, in AI wearables</a></h3><p>Pei said Nothing is not yet AI-native in its processes and wants to move faster.</p><div class="meta">TechCrunch · 10 Dec</div></li><li><h3><a href="https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/" target="_blank" rel="noopener noreferrer">Ex-X product chief launches bot-trust startup Foil</a></h3><p>Foil aims to help companies tell good bots from bad as agents spread.</p><div class="meta">TechCrunch · 9 Dec</div></li><li><h3><a href="https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/" target="_blank" rel="noopener noreferrer">Review: Amazon&#x27;s Bee Eclipse always-on AI device raises privacy worries</a></h3><p>A TechCrunch reviewer says the device recorded conversations, including others&#x27;, over four days.</p><div class="meta">TechCrunch · 9 Dec</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
