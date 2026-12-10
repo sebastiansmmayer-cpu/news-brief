@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Health brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Thursday, 10 December · Evening</div>
+  <h1>Health brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Gray-market retatrutide users report unexpected symptoms like increased appetite, per a Reddit analysis.</span></li><li class="top"><span class="n">2</span><span>Creatine plus resistance training modestly improves chair-rise ability in older adults, per a meta-analysis.</span></li><li class="top"><span class="n">3</span><span>Harvard cohort data link about 90–120 minutes weekly of strength training to lower mortality, with a plateau beyond.</span></li><li class="top"><span class="n">4</span><span>Ultra-processed food at age three is linked to behavioral difficulties by age five.</span></li><li class="top"><span class="n">5</span><span>Light-treated spirulina can produce active vitamin B12 at levels comparable to beef.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-9">Health policy</span><span class="meta">ScienceDaily · 10 Dec</span></div><h3>Gray-market retatrutide users report unexpected side effects</h3><p>University of Pennsylvania researchers used AI to analyze about 150,000 Reddit posts from roughly 40,000 users (JAMA Network Open). About 14,000 said they took unapproved retatrutide, and 7,823 described symptoms beyond expected effects; increased appetite was most common, along with sleep disturbances, elevated heart rate and muscle changes. Evidence is self-reported and cannot prove causation, since gray-market products vary and some users combine peptides.</p><a class="read" href="https://www.sciencedaily.com/releases/2026/12/261209060250.htm" target="_blank" rel="noopener noreferrer">Read at ScienceDaily</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Supplements</span><span class="meta">News-Medical · 10 Dec</span></div><h3>Creatine may help older adults rise from a chair, but only alongside training</h3><p>A Frontiers in Nutrition meta-analysis of middle-aged and older adults found a moderate improvement in repeated chair-rise ability with creatine versus placebo. The evidence base is small and variable, and gains were seen alongside resistance training. Effects on walking, balance and falls were inconsistent, and people with kidney problems should be cautious.</p><a class="read" href="https://www.news-medical.net/news/20261210/Rising-from-a-chair-gets-harder-with-age-Could-creatine-help.aspx" target="_blank" rel="noopener noreferrer">Read at News-Medical</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Longevity</span><span class="meta">Harvard Health · 10 Dec</span></div><h3>Harvard data point to a strength-training sweet spot for longevity</h3><p>A Harvard analysis of about 147,000 adults followed up to 30 years linked roughly 90–120 minutes of weekly strength training to a 13% lower risk of death; benefits plateaued beyond about two hours. The study is observational, so it shows association, not cause. A 2022 study tied lifting to a 9–22% lower mortality risk, with the best results when combined with aerobic exercise.</p><a class="read" href="https://www.health.harvard.edu/heart-health/adding-weight-lifting-to-workouts-may-boost-longevity" target="_blank" rel="noopener noreferrer">Read at Harvard Health</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">ScienceDaily · 10 Dec</span></div><h3>Ultra-processed foods at age three linked to behavior problems at five</h3><p>Children who ate more ultra-processed foods at age three were more likely to show anxiety, aggression and hyperactivity by age five. This is an observational link, so it does not prove cause.</p><a class="read" href="https://www.sciencedaily.com/releases/2026/12/261208005155.htm" target="_blank" rel="noopener noreferrer">Read at ScienceDaily</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">ScienceDaily · 10 Dec</span></div><h3>Light-treated spirulina can supply active vitamin B12</h3><p>By manipulating light conditions, scientists turned spirulina into a source of biologically active vitamin B12 comparable to beef. It could help address B12 deficiency, though it is an early-stage lab result.</p><a class="read" href="https://www.sciencedaily.com/releases/2026/12/261209014632.htm" target="_blank" rel="noopener noreferrer">Read at ScienceDaily</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sleep &amp; recovery</span><span class="meta">ScienceDaily · 10 Dec</span></div><h3>Our obsession with perfect sleep may be keeping us awake</h3><p>A review of 3,000 years of sleep history finds bizarre remedies and myths that challenge assumptions about how humans should sleep. It suggests anxiety about perfect sleep can itself worsen it.</p><a class="read" href="https://www.sciencedaily.com/releases/2026/12/261209235634.htm" target="_blank" rel="noopener noreferrer">Read at ScienceDaily</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>83% of TikTok peptide videos lack safety warnings</h3><p>A study found most TikTok videos on peptides carry no safety warnings, relevant to anyone following supplement and skincare trends.</p><div class="meta">Professional Beauty · 10 Dec · summary only</div></li><li><h3>Green tea compound EGCG produces exercise-like muscle changes in rats</h3><p>A rat study found EGCG caused exercise-like muscle changes. Animal data only, so human relevance is unproven.</p><div class="meta">Wisevoter · 10 Dec · summary only</div></li><li><h3>Resistance training raises dietary restraint in adults with overweight</h3><p>A small study found resistance training increased dietary restraint in adults with overweight or obesity.</p><div class="meta">Wisevoter · 10 Dec · summary only</div></li><li><h3>Lifting weights does not stunt children&#x27;s growth, scientists say</h3><p>Scientists debunk the myth that weight training stunts growth in children.</p><div class="meta">BGNES · 10 Dec · summary only</div></li><li><h3>Gut bacteria could help match people to fiber supplements</h3><p>Research suggests gut bacteria profiles could help match people to the fiber supplement likely to work for them.</p><div class="meta">Medical Xpress · 10 Dec · summary only</div></li><li><h3>Nearly 1 in 5 young adults experience daily anxiety</h3><p>A new study finds nearly one in five young adults report daily anxiety.</p><div class="meta">MindBodyGreen · 10 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
