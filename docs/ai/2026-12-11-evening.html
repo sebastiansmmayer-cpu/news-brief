@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Friday, 11 December · Evening</div>
+  <h1>AI brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Anthropic rates automated-AI-research risk &#x27;uncertain&#x27; and delays next training.</span></li><li class="top"><span class="n">2</span><span>Anthropic and OpenAI restrict cryptography research after finding math flaws.</span></li><li class="top"><span class="n">3</span><span>OpenAI launches GPT-6.3 Astra with native video and audio.</span></li><li class="top"><span class="n">4</span><span>Microsoft asks Congress for a 2027 law letting government halt risky models.</span></li><li class="top"><span class="n">5</span><span>Microsoft&#x27;s cheap MAI Code 2.1 matches GPT-6.2 Astra on coding index.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">Gizmodo · 11 Dec</span></div><h3>Anthropic raises automated-AI-research risk rating to &#x27;uncertain&#x27; for unreleased Model 7</h3><p>Anthropic moved its catastrophic-risk rating for automated AI research from &#x27;low&#x27; to &#x27;uncertain&#x27;, saying its unreleased Model 7 crosses the &#x27;Automated R&amp;D&#x27; threshold of its Responsible Scaling Policy based on observed progress. It said its mitigations might not reliably detect a rogue internal deployment, and that preventing weight theft by well-resourced attackers is unlikely to be feasible for any frontier lab today. Anthropic moved 100+ staff to alignment and security work and put its next major pretraining run on hold until at least January 2027.</p><a class="read" href="https://gizmodo.com/anthropics-ai-doomsday-clock-just-ticked-a-little-closer-to-midnight-2000851851" target="_blank" rel="noopener noreferrer">Read at Gizmodo</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">PBS NewsHour · 11 Dec</span></div><h3>Anthropic and OpenAI restrict AI use for cryptography research after models find flaws</h3><p>Anthropic and OpenAI said their unreleased models found weaknesses in the mathematics behind widely used cryptography, and Anthropic updated its usage policy to bar Claude from developing new methods to break such encryption. Both firms say the flaws do not affect NIST&#x27;s post-quantum standards. On Dec 11, more than 40 cryptographers published an open letter asking the labs to give researchers controlled access instead.</p><a class="read" href="https://www.pbs.org/newshour/nation/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development" target="_blank" rel="noopener noreferrer">Read at PBS NewsHour</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Models</span><span class="meta">The Verge · 11 Dec</span></div><h3>OpenAI releases GPT-6.3 Astra with native video and audio understanding</h3><p>OpenAI is rolling out GPT-6.3 Astra, a new and more efficient flagship model. The company says it can perceive audio and video natively for the first time, rather than relying on separate tools to convert them. Only the Verge snippet was available, so benchmarks and pricing are not covered here.</p><a class="read" href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" target="_blank" rel="noopener noreferrer">Read at The Verge</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy</span><span class="meta">CNBC · 11 Dec</span></div><h3>Microsoft urges Congress to pass frontier AI safety law in 2027</h3><p>Microsoft president Brad Smith asked Congress for bipartisan AI safety legislation in the first half of 2027. The five-point plan includes mandatory government evaluations of frontier models and authority to halt or delay a release deemed too dangerous. Microsoft would also bar private parties from building AI designed to break encryption.</p><a class="read" href="https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html" target="_blank" rel="noopener noreferrer">Read at CNBC</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Models</span><span class="meta">Benzinga · 11 Dec</span></div><h3>Microsoft&#x27;s MAI Code 2.1 matches a top OpenAI coding model at far lower cost</h3><p>Artificial Analysis scored Microsoft&#x27;s MAI Code 2.1 at 53 on its coding agent index, equal to OpenAI&#x27;s GPT-6.2 Astra, at about $0.52 per task versus $5.12. The low price is promotional and Microsoft has not said when it ends. The model needs many more steps per job and trails OpenAI on hands-on computer tasks.</p><a class="read" href="https://www.benzinga.com/markets/prediction-markets/26/12/64088625/microsoft-openai-ai-coding-price-war" target="_blank" rel="noopener noreferrer">Read at Benzinga</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Industry</span><span class="meta">TechCrunch · 11 Dec</span></div><h3>AI agent startups pushed off WhatsApp as Meta closes it to outside assistants</h3><p>Meta is closing WhatsApp to third-party AI assistants, and agent startup Instinct has launched its own app ahead of its removal. Startups such as Twin are also being pushed off the platform.</p><a class="read" href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Money &amp; deals</span><span class="meta">Yahoo Finance · 11 Dec</span></div><h3>Analyst says OpenAI is missing revenue targets by 20%, a risk for Microsoft</h3><p>Investor Dan Niles says OpenAI is missing its revenue targets by about 20%. OpenAI made up roughly 45% of Microsoft&#x27;s commercial backlog at the end of 2025, and Oracle faces greater financial risk. This is an analyst&#x27;s claim, not a company disclosure.</p><a class="read" href="https://finance.yahoo.com/technology/ai/articles/dan-niles-openai-missing-revenue-133259793.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Finance</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Epoch AI: OpenAI and Anthropic reach $1T run-rate by 2027 only with an unusual surge</h3><p>Epoch AI estimates the two labs could hit a $1 trillion revenue run-rate by 2027 only with a larger-than-usual growth surge.</p><div class="meta">Crypto Briefing · 11 Dec · summary only</div></li><li><h3>Meta Superintelligence Labs introduces PSIVal to test personal AI agents</h3><p>Meta&#x27;s lab introduced a benchmark that tests personal AI agents over simulated months.</p><div class="meta">Crypto Briefing · 11 Dec · summary only</div></li><li><h3>WSJ: Meta executive tasked with making Zuckerberg&#x27;s AI bets pay off</h3><p>The Wall Street Journal reports on the Meta executive responsible for turning the company&#x27;s AI spending into returns.</p><div class="meta">Crypto Briefing · 11 Dec · summary only</div></li><li><h3><a href="https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review" target="_blank" rel="noopener noreferrer">Verge review: Meta&#x27;s Muse Charm is charming but hard to place</a></h3><p>The reviewer found Meta&#x27;s Muse Charm charming after a week of use but could not say who it is for.</p><div class="meta">The Verge · 11 Dec</div></li><li><h3>NYDFS seeks information on consumer-facing AI agents</h3><p>New York&#x27;s financial regulator is requesting information on consumer-facing AI agents.</p><div class="meta">JD Supra · 11 Dec · summary only</div></li><li><h3>TUMO partners with Anthropic to bring Claude to math and reading lessons</h3><p>The Armenian learning center TUMO is bringing Anthropic&#x27;s AI classmate to math and reading lessons.</p><div class="meta">Asbarez · 11 Dec · summary only</div></li><li><h3>California lawmakers prepare to strengthen AI protections</h3><p>California legislators are preparing new measures to strengthen AI protections.</p><div class="meta">Route Fifty · 11 Dec · summary only</div></li><li><h3>Anthropic&#x27;s Brown donates shares to Trump Accounts</h3><p>A midday market roundup notes a share donation to Trump Accounts by an Anthropic figure, alongside Bill Gates warning of cyberattacks.</p><div class="meta">TradingView · 11 Dec · summary only</div></li><li><h3>Beijing&#x27;s AI sector leans on &#x27;Made in China&#x27; label under US restrictions</h3><p>NBC reports that China&#x27;s AI industry is emphasizing domestic origin as US restrictions bite.</p><div class="meta">NBC News · 11 Dec · summary only</div></li><li><h3>Meta stock hits October high despite European scrutiny</h3><p>Meta shares rose to their highest since October despite scrutiny in Europe.</p><div class="meta">Benzinga · 11 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
