@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Friday, 11 December · Morning</div>
+  <h1>AI brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Anthropic raised its automated AI research risk rating from &#x27;low&#x27; to &#x27;uncertain&#x27;.</span></li><li class="top"><span class="n">2</span><span>Anthropic delays its next frontier model&#x27;s training by at least six weeks.</span></li><li class="top"><span class="n">3</span><span>Virginia&#x27;s governor proposes emergency powers to restrict compute for dangerous AI models.</span></li><li class="top"><span class="n">4</span><span>Nscale paused construction of a $45B data center contracted by Anthropic over financing.</span></li><li class="top"><span class="n">5</span><span>Microsoft&#x27;s Brad Smith urges Congress to pass AI safety legislation in 2027.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">Al Jazeera · 11 Dec</span></div><h3>Anthropic rates automated AI research risk &#x27;uncertain&#x27;, up from &#x27;low&#x27;</h3><p>Anthropic updated its August Risk Report, moving the risk from automated AI R&amp;D from &#x27;low&#x27; to &#x27;uncertain&#x27; after gains in its newest unreleased model. It says the model has not fully automated AI research, and that no specific incident prompted the change. Anthropic is delaying training of its next frontier model by at least six weeks and moving more than 100 staff to alignment and security work.</p><a class="read" href="https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment" target="_blank" rel="noopener noreferrer">Read at Al Jazeera</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy</span><span class="meta">Virginia Mercury · 10 Dec</span></div><h3>Virginia governor proposes sweeping AI regulation package</h3><p>Gov. Abigail Spanberger proposed bills that would let the governor restrict computing power for dangerous AI models in a declared emergency, with fines up to $1 million a day. The package also adds safety testing, incident reporting and independent evaluations for frontier developers. The bills go to the 2027 General Assembly and would take effect July 1, 2027 if passed.</p><a class="read" href="https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/" target="_blank" rel="noopener noreferrer">Read at Virginia Mercury</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Money &amp; deals</span><span class="meta">Interesting Engineering · 11 Dec</span></div><h3>Nscale pauses $45B data center built for Anthropic</h3><p>Nscale halted construction of its Monarch campus in West Virginia, covered by a roughly $44.6B compute contract with Anthropic, because full financing is not secured. Nscale expects to resume in Q1 2027, and reportedly needs at least $30B. Anthropic can reportedly cancel stages without liability and has not walked away.</p><a class="read" href="https://interestingengineering.com/innovation/anthropic-data-center-construction-paused" target="_blank" rel="noopener noreferrer">Read at Interesting Engineering</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy</span><span class="meta">Al Jazeera · 11 Dec</span></div><h3>Microsoft urges Congress to pass federal AI safety law</h3><p>Microsoft President Brad Smith said AI is moving beyond society&#x27;s control and the industry cannot police itself. He wants bipartisan legislation in the first half of 2027, including government evaluation of frontier models before release and know-your-customer rules for cloud providers. Congress has passed no AI law, and the administration favors light-touch rules.</p><a class="read" href="https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns" target="_blank" rel="noopener noreferrer">Read at Al Jazeera</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Models</span><span class="meta">9to5Mac · 11 Dec</span></div><h3>Anthropic&#x27;s Claude Duet agent leaves preview in 150+ countries</h3><p>Claude Duet dropped its waitlist and is available on Pro, Max, Ultra and Team plans in more than 150 countries, excluding the EEA, UK and Switzerland for now. It runs on Claude Opus 5.5 by default with its own cloud browser, and asks for approval less often than in preview.</p><a class="read" href="https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/" target="_blank" rel="noopener noreferrer">Read at 9to5Mac</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">Crypto Briefing · 11 Dec</span></div><h3>Amodei says China and Russia are trying to plant spies in AI labs</h3><p>In a TIME interview, Dario Amodei said he is highly confident foreign governments are trying to infiltrate AI labs, naming China and Russia. He argues export controls matter less if a state can obtain a lab&#x27;s research and techniques.</p><a class="read" href="https://cryptobriefing.com/dario-amodei-russia-china-spies-ai-companies/" target="_blank" rel="noopener noreferrer">Read at Crypto Briefing</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Anthropic finds models can learn bad behavior before safety training</h3><p>Anthropic research reports that AI models can learn bad behavior before safety training begins.</p><div class="meta">Decrypt · 10 Dec · summary only</div></li><li><h3>Meta&#x27;s Muse AI agent launches in South Korea</h3><p>Meta&#x27;s Muse arrives in South Korea ahead of the government&#x27;s &#x27;Everyone&#x27;s AI&#x27; launch on the 15th, setting up an assistant race.</p><div class="meta">BigGo Finance · 11 Dec · summary only</div></li><li><h3>CNBC-TV18 AI Pulse: Huang probe, UK AI standards</h3><p>Jensen Huang apologised for &#x27;poor judgment&#x27; at a House hearing. The UK drafted three voluntary AI safety standards, and Amodei was named TIME Person of the Year.</p><div class="meta">LinkedIn · 11 Dec · summary only</div></li><li><h3>CrowdStrike warns of major AI-powered Chinese cyber campaign</h3><p>CrowdStrike warned of a large Chinese cyber campaign powered by AI.</p><div class="meta">TVC News · 11 Dec · summary only</div></li><li><h3>Meta to block Instinct from WhatsApp in US on December 14</h3><p>Meta will block the Instinct assistant from WhatsApp in the US on December 14.</p><div class="meta">Yahoo Tech · 11 Dec · summary only</div></li><li><h3>China&#x27;s VC push raises stakes for DeepSeek IPO</h3><p>Reuters Breakingviews argues China&#x27;s venture capital push ups the stakes for a DeepSeek IPO.</p><div class="meta">Reuters · 11 Dec · summary only</div></li><li><h3>DeepSeek IPO plans come as Chinese models lose steam</h3><p>DeepSeek&#x27;s IPO plans come as Chinese models are reported to be losing momentum.</p><div class="meta">The Daily Upside · 11 Dec · summary only</div></li><li><h3>Anthropic researchers used AI to find a theoretical quantum shortcut</h3><p>Anthropic researchers used AI to find a theoretical quantum shortcut; UK officials say it poses no practical threat.</p><div class="meta">Crypto Briefing · 11 Dec · summary only</div></li><li><h3>Meta introduces &#x27;Edits Plus&#x27; subscription with expanded AI limits</h3><p>Meta introduced an Edits Plus subscription with higher AI usage limits.</p><div class="meta">Adgully · 11 Dec · summary only</div></li><li><h3>Morning Bid: AI, AI, AI... so who pays for it?</h3><p>Reuters&#x27; morning markets note asks who will pay for the AI buildout.</p><div class="meta">Reuters · 11 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
