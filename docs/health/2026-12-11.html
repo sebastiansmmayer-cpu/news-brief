@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Health brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Friday, 11 December · Morning</div>
+  <h1>Health brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>New US guideline adds two weekly strength sessions and drops alcohol as heart-healthy.</span></li><li class="top"><span class="n">2</span><span>Daily peanut butter improved lower-body power in older adults in a 6-month trial.</span></li><li class="top"><span class="n">3</span><span>Two hours weekly of resistance training linked to 27% lower type 2 diabetes risk.</span></li><li class="top"><span class="n">4</span><span>Weekly home cooking tied to about 30% lower dementia risk in Japanese seniors.</span></li><li class="top"><span class="n">5</span><span>One gut bacterium tracked with sleep efficiency in older adults; causation unproven.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-9">Health policy</span><span class="meta">Medical Xpress · 10 Dec</span></div><h3>New ACC/AHA heart disease prevention guideline adds strength training and cuts alcohol</h3><p>The American College of Cardiology and American Heart Association published a new primary prevention guideline on Dec 10, replacing the 2019 version. It now recommends at least two days of resistance training on top of 150 minutes of weekly aerobic activity, no longer frames alcohol as heart-healthy and advises against regular marijuana use. Aspirin stays selective only, and it is the first ACC/AHA guidance covering children and adolescents.</p><a class="read" href="https://medicalxpress.com/news/2026-12-guideline-emphasizes-primary-heart-disease.html" target="_blank" rel="noopener noreferrer">Read at Medical Xpress</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">StudyFinds · 10 Dec</span></div><h3>Daily peanut butter improves lower-body power in older adults</h3><p>A 6-month randomised trial of 120 adults aged 65+ at risk of falls gave one group 43 g of peanut butter daily. They improved sit-to-stand time and muscle power versus usual care, but not gait speed, strength or body composition. They ate about 250 extra kcal daily without gaining weight. It measured function, not falls, so it is supportive evidence rather than proof.</p><a class="read" href="https://studyfinds.com/three-tablespoons-daily-peanut-butter-improved-muscle-power/" target="_blank" rel="noopener noreferrer">Read at StudyFinds</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Training &amp; muscle</span><span class="meta">Parade · 10 Dec</span></div><h3>Resistance training linked to lower type 2 diabetes risk in midlife</h3><p>An endocrinologist stresses strength training for blood sugar in midlife, citing a 2026 JAMA Network Open cohort study. At least 2 hours a week of resistance training was tied to 27% lower type 2 diabetes risk, and 42% lower when kept up through midlife. Data were self-reported and observational, so cause is not proven; muscle acts as the main glucose sink, which is the proposed mechanism.</p><a class="read" href="https://parade.com/health/best-exercise-for-blood-sugar-midlife-according-to-endocrinologist" target="_blank" rel="noopener noreferrer">Read at Parade</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Longevity</span><span class="meta">Medical News Today · 11 Dec</span></div><h3>Cooking from scratch weekly linked to lower dementia risk in older adults</h3><p>A Japanese study of over 10,000 adults aged 65+ followed for six years linked cooking at home at least weekly to roughly 30% lower dementia risk. The headline 67% figure applies only to people with limited cooking skills. It is observational, so it cannot show that cooking itself protects the brain.</p><a class="read" href="https://www.medicalnewstoday.com/articles/cooking-at-least-one-meal-at-home-weekly-may-cut-dementia-risk" target="_blank" rel="noopener noreferrer">Read at Medical News Today</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sleep &amp; recovery</span><span class="meta">CU Anschutz · 10 Dec</span></div><h3>Gut bacterium linked to better sleep in older adults</h3><p>A study in SLEEP found overall gut diversity unrelated to actigraphy-measured sleep in older adults. In exploratory models, higher sleep efficiency tracked with more of one bacterium, Eubacterium sp. CAG:251. It is an association only; causation is unproven and practical advice is not yet possible.</p><a class="read" href="https://news.cuanschutz.edu/medicine/gut-microbiome-and-sleep" target="_blank" rel="noopener noreferrer">Read at CU Anschutz</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Sleep apnoea study finds risks beyond body weight</h3><p>A study reports sleep apnoea risks that go beyond body weight. It is relevant if you track sleep quality while bulking.</p><div class="meta">Mirage News · 10 Dec · summary only</div></li><li><h3>Can magnesium supplements help you lose weight?</h3><p>GoodRx looks at whether magnesium supplements aid weight loss. Likely a cautious explainer on a popular supplement.</p><div class="meta">GoodRx · 10 Dec · summary only</div></li><li><h3>Sugary drinks and cancer risk: does the rest of your diet matter?</h3><p>Examines whether overall diet changes the cancer risk tied to sugary drinks. Relevant for those eating a lot of calories.</p><div class="meta">News-Medical · 10 Dec · summary only</div></li><li><h3>Bananas may reduce flavanol absorption in berry smoothies</h3><p>A study reports bananas can reduce flavanol uptake from berry smoothies. A small nutrition detail for smoothie-based bulking.</p><div class="meta">Qoo10 Gadget · 11 Dec · summary only</div></li><li><h3>Three fitness mistakes that can undercut strength gains after 40</h3><p>A trainer lists three mistakes that limit strength gains after 40. Trainer opinion, not a study.</p><div class="meta">Qoo10 Gadget · 10 Dec · summary only</div></li><li><h3>Metabolomic signatures flag type 2 diabetes risk more sharply than diet scores</h3><p>Blood metabolite profiles predicted type 2 diabetes risk better than diet-quality scores in this study. Shows diet scores are a crude marker.</p><div class="meta">Bioengineer.org · 10 Dec · summary only</div></li><li><h3>Daily experiences and neighbourhood conditions link to mental and cardiometabolic health</h3><p>Researchers found daily experiences and neighbourhood conditions relate differently to mental and cardiometabolic health.</p><div class="meta">Medical Xpress · 10 Dec · summary only</div></li><li><h3>Loneliness and stress strongest social predictors of mental health conditions</h3><p>Loneliness and stress were the strongest social predictors of self-reported mental health conditions. Self-reported data.</p><div class="meta">Bioengineer.org · 10 Dec · summary only</div></li><li><h3>Rough childhood tied to less sense of meaning but not lost drive</h3><p>Psychology research ties a rough childhood to feeling life makes less sense, though not to losing the drive to keep going.</p><div class="meta">PsyPost · 11 Dec · summary only</div></li><li><h3>Antidepressants in pregnancy add little ADHD or autism risk</h3><p>A University of Hong Kong-led study finds little added ADHD or autism risk from antidepressants in pregnancy.</p><div class="meta">HKU · 11 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
