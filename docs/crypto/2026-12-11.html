@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crypto brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Friday, 11 December · Morning</div>
+  <h1>Crypto brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Bitcoin fell nearly 5% to about $46,700 on an AI-driven Asian tech selloff.</span></li><li class="top"><span class="n">2</span><span>A Washington judge ruled Coinbase&#x27;s staking service is not a security.</span></li><li class="top"><span class="n">3</span><span>US regulators are finalizing stablecoin, custody and 401(k) crypto rules before Democrats take Congress.</span></li><li class="top"><span class="n">4</span><span>A triple-leveraged Bitcoin ETF lost 16.5% on its first trading day.</span></li><li class="top"><span class="n">5</span><span>Goldman Sachs withdrew its Bitcoin Premium Income ETF before launch.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">CoinDesk · 11 Dec</span></div><h3>Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks</h3><p>Bitcoin fell nearly 5% to about $46,700 on Friday, with an intraday low near $46,400, extending a second day of losses. An AI-driven selloff in Asian tech stocks spread to crypto, and MSCI&#x27;s Asia-Pacific gauge fell 3%. The drop erased Wednesday&#x27;s push above $50,000, which faded after the Fed raised rates a quarter point and signaled more may come; ZEC fell 7% and ether about 2%.</p><a class="read" href="https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks" target="_blank" rel="noopener noreferrer">Read at CoinDesk</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">The Block · 11 Dec</span></div><h3>Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle</h3><p>A Washington administrative law judge granted Coinbase summary judgment, ruling its staking service is not a security under state law. The ruling dismisses the state&#x27;s charges, including a cease-and-desist request and a $4 million fine. The SEC dropped its federal suit in 2025 and Kentucky, Vermont and South Carolina have also dropped or settled, so the ruling supports exchanges facing similar state probes.</p><a class="read" href="https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684" target="_blank" rel="noopener noreferrer">Read at The Block</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">Cointelegraph · 10 Dec</span></div><h3>US regulators push ahead with crypto rules before Democrats take control</h3><p>The FDIC approved a final rule implementing the GENIUS Act for stablecoin issuers it oversees, with the law taking effect January 18, 2027. The Labor Department finalized a rule easing crypto&#x27;s inclusion in 401(k) plans, and the SEC proposed a 60-day-comment custody framework. Agencies are moving before Democrats take control of Congress in January, while the CLARITY Act remains stalled.</p><a class="read" href="https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">ETFs &amp; institutions</span><span class="meta">Cointelegraph · 11 Dec</span></div><h3>Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading</h3><p>A new triple-leveraged Bitcoin ETF lost 16.5% on its first day of trading. The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors&#x27; exposure to price swings in Bitcoin and Ether.</p><a class="read" href="https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">ETFs &amp; institutions</span><span class="meta">CoinDesk · 11 Dec</span></div><h3>Goldman pulls the plug on its Bitcoin income ETF before it ever launches</h3><p>Goldman Sachs filed to withdraw its Bitcoin Premium Income ETF, registered in April 2026, before launch. The fund would have held spot bitcoin products with a covered-call strategy for monthly income. The withdrawal came days after Goldman closed its NEOS Investments acquisition; Goldman gave no reason.</p><a class="read" href="https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches" target="_blank" rel="noopener noreferrer">Read at CoinDesk</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">The Block · 11 Dec</span></div><h3>Bitcoin long liquidations near $10 billion in Q4; dormant BTC whale moves $28 million after 15 years</h3><p>Bitcoin long liquidations neared $10 billion in Q4, the second-highest on record. A dormant whale also moved $28 million of bitcoin after more than 15 years, apparently into a Fidelity custody account.</p><a class="read" href="https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665" target="_blank" rel="noopener noreferrer">Read at The Block</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">Altcoin Buzz · 11 Dec</span></div><h3>SEC plans framework separating self-custody wallets from brokers</h3><p>On December 9, SEC Trading and Markets Director Jamie Selway said the division will develop recommendations separating self-custody wallet functions from brokerage activity. No binding rule or timeline has been announced; staff relief from April 2026 already covers some wallet interfaces under strict conditions. SIFMA opposes exempting wallet providers that perform broker functions.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Institutions shed Bitcoin and Ethereum amid market slump and quantum fears</h3><p>Institutions are reportedly reducing Bitcoin and Ethereum holdings amid the market slump and quantum-computing fears.</p><div class="meta">FXStreet · 11 Dec · summary only</div></li><li><h3>Bitcoin, Ethereum, XRP, Dogecoin drop heavily as analyst maps worst-case BTC scenario</h3><p>Major coins fell sharply, and an analyst outlined a worst-case scenario for a Bitcoin crash.</p><div class="meta">Benzinga · 11 Dec · summary only</div></li><li><h3>Crypto market today, Dec. 10: Bitcoin falls below $50,000 on sticky inflation and quantum fears</h3><p>Bitcoin fell back below $50,000 as sticky inflation and quantum-computing fears rattled the crypto market.</p><div class="meta">Yahoo Finance · 10 Dec · summary only</div></li><li><h3>Riot falls 5%, MARA down 7% as Bitcoin slips below $50,000 after hawkish Fed</h3><p>Bitcoin miners Riot Platforms (-5%) and MARA (-7%) fell as Bitcoin dropped below $50,000 after a hawkish Fed.</p><div class="meta">Yahoo Finance · 10 Dec · summary only</div></li><li><h3>Coinbase sets 40-day deadline to secure all its Bitcoin against quantum attacks</h3><p>Coinbase has reportedly set itself a 40-day deadline to secure all its Bitcoin holdings against quantum attacks, following a new warning.</p><div class="meta">Yahoo! Finanzen Deutschland · 10 Dec · summary only</div></li><li><h3>GameStop sells all its Bitcoin for $328.7 million in cash</h3><p>GameStop has reportedly sold all of its Bitcoin holdings, raising $328.7 million in cash.</p><div class="meta">Frankfurter Rundschau · 11 Dec · summary only</div></li><li><h3>Ethereum researcher proposes faster alternative to Vitalik Buterin&#x27;s quantum security upgrade</h3><p>An Ethereum researcher has proposed a faster alternative to Vitalik Buterin&#x27;s quantum-security upgrade.</p><div class="meta">Crypto News · 11 Dec · summary only</div></li><li><h3>Ledger Bitcoin wallet flaw could expose over 1,200 BTC, Galaxy warns</h3><p>Galaxy warns that a flaw in a Ledger Bitcoin wallet could expose over 1,200 BTC.</p><div class="meta">Crypto News · 11 Dec · summary only</div></li><li><h3>SBI books $100 million paper loss on XRP treasury firm Evernorth</h3><p>Japan&#x27;s SBI reports a $100 million paper loss on XRP treasury company Evernorth.</p><div class="meta">CoinDesk · 11 Dec · summary only</div></li><li><h3>SEC plans to bring tokenized securities to Wall Street, builds 2-year roadmap</h3><p>The SEC plans to bring tokenized securities to Wall Street and is building a two-year roadmap.</p><div class="meta">AMBCrypto · 11 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
