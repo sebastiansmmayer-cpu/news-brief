@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Saturday, 12 December · Evening</div>
+  <h1>AI brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>OpenAI launched GPT-6.3 Astra with native audio-video input and a multi-hour Persistent mode.</span></li><li class="top"><span class="n">2</span><span>Anthropic reportedly says its unreleased Model 7 crossed its 2x AI-research-speedup threshold.</span></li><li class="top"><span class="n">3</span><span>Ex-OpenAI and Anthropic safety staff back California bills to limit frontier compute.</span></li><li class="top"><span class="n">4</span><span>OpenAI reportedly missed most of its November revenue targets.</span></li><li class="top"><span class="n">5</span><span>OpenAI published water and power figures that critics call incomplete.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Models</span><span class="meta">Fortune · 12 Dec</span></div><h3>OpenAI launches GPT-6.3 Astra with audio-video input and Persistent mode</h3><p>OpenAI released GPT-6.3 Astra on Dec 11 as its new ChatGPT and Codex flagship; it is also in the API at unchanged $8/$40 per million tokens. It is the first OpenAI model to take audio and video directly, and a new Persistent mode lets it work on one task for hours, sometimes over a day. OpenAI claims a lead on Terminal-Bench 4.1 (its own figures) and rated the model &quot;Critical&quot; for cybersecurity risk, as with its predecessor; it follows criticism of GPT-6.2 Astra.</p><a class="read" href="https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/" target="_blank" rel="noopener noreferrer">Read at Fortune</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy</span><span class="meta">TechCrunch · 12 Dec</span></div><h3>Ex-OpenAI and Anthropic safety insiders turn to lawmakers</h3><p>Former Anthropic researcher Gavin Weinberg and ex-OpenAI safety employee Jasmine Wang joined the nonprofit Encode to push for limits on frontier AI. Encode co-sponsors California&#x27;s SB 27, which would let the state cap compute for frontier research, including recursive self-improvement. Weinberg says Claude&#x27;s share of Anthropic&#x27;s R&amp;D rose from about 1% in February to 26% by August; OpenAI disputes claims about its safety culture.</p><a class="read" href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">FourWeekMBA · 12 Dec</span></div><h3>Anthropic reportedly says Model 7 crossed its 2x AI-research threshold</h3><p>Per one secondary report, Anthropic&#x27;s Dec 10 AI R&amp;D Risk Update says its unreleased Model 7 is the first model to cross its threshold for doubling the pace of AI research. The update reportedly raises its automated-research risk rating from &quot;low&quot; to &quot;uncertain&quot; and delays the next frontier pretraining to January 2027. Anthropic&#x27;s own document was not found, and earlier assessments said the threshold had not been crossed, so treat this as unconfirmed.</p><a class="read" href="https://fourweekmba.com/ai-anthropic-says-model-7-crossed-its-2x-ai-research-threshold/" target="_blank" rel="noopener noreferrer">Read at FourWeekMBA</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Money &amp; deals</span><span class="meta">TechCrunch · 12 Dec</span></div><h3>OpenAI reportedly sees major revenue slowdown</h3><p>OpenAI reportedly missed most of its revenue targets in November.</p><a class="read" href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Industry</span><span class="meta">The Verge · 12 Dec</span></div><h3>OpenAI&#x27;s new water and power numbers are missing the big picture</h3><p>OpenAI published a technical report and blog post on its environmental impact. The Verge says it frames usage in sesame seeds and seconds of TV rather than the toll data centers take on communities.</p><a class="read" href="https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures" target="_blank" rel="noopener noreferrer">Read at The Verge</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>OpenAI, Google and Anthropic rely on the same small group of data suppliers</h3><p>A study finds the three labs depend on the same small set of data suppliers.</p><div class="meta">The Decoder · 12 Dec · summary only</div></li><li><h3>Anthropic warns AI research automation risks are getting harder to assess</h3><p>Anthropic says risks from automating AI research are becoming harder to assess.</p><div class="meta">Security Affairs · 12 Dec · summary only</div></li><li><h3>OpenAI posts claimed proofs of Schanuel&#x27;s and abc conjectures</h3><p>OpenAI posted claimed proofs of two major number-theory conjectures; they are unverified.</p><div class="meta">MLQ.ai · 12 Dec · summary only</div></li><li><h3>12 news sites with OpenAI deals block Anthropic&#x27;s crawler, not OpenAI&#x27;s</h3><p>Twelve news sites that have deals with OpenAI turn away Anthropic&#x27;s crawler but not OpenAI&#x27;s.</p><div class="meta">PPC Land · 12 Dec · summary only</div></li><li><h3>Senator Blumenthal introduces S. 5886, Clear Liability for AI Misconduct Act</h3><p>Sen. Richard Blumenthal introduced a bill on liability for AI misconduct.</p><div class="meta">Quiver Quantitative · 12 Dec · summary only</div></li><li><h3>Google&#x27;s SynthID Detector now reads C2PA labels</h3><p>Google&#x27;s SynthID Detector can now read C2PA content labels, with limits.</p><div class="meta">Nacionale · 12 Dec · summary only</div></li><li><h3>OpenAI model reportedly solves 80-year-old planar unit distance problem</h3><p>An OpenAI model reportedly solved the 80-year-old planar unit distance problem.</p><div class="meta">Crypto Briefing · 12 Dec · summary only</div></li><li><h3>CarPlay now has two different Claude apps</h3><p>Claude now has two separate apps on CarPlay, bringing the assistant into cars.</p><div class="meta">9to5Mac · 12 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
