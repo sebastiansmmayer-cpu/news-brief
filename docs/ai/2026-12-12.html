@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Saturday, 12 December · Morning</div>
+  <h1>AI brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Anthropic delays next model&#x27;s pretraining at least six weeks to boost security.</span></li><li class="top"><span class="n">2</span><span>Anthropic joins the Nasdaq-100 on Dec. 21, with up to $12.7B of index buying expected.</span></li><li class="top"><span class="n">3</span><span>OpenAI reportedly targets a first-half 2027 IPO, benchmarking against Anthropic.</span></li><li class="top"><span class="n">4</span><span>OpenAI&#x27;s Jony Ive-designed device reveal slips to 2027 without explanation.</span></li><li class="top"><span class="n">5</span><span>Trump orders federal cyber review, urging agencies to use AI against AI-enabled attacks.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">PBS NewsHour · 11 Dec</span></div><h3>Anthropic delays next model&#x27;s training by at least six weeks for security upgrades</h3><p>Anthropic is pushing the pretraining of its next model from November to January to strengthen security and alignment, and may delay further if progress falls short. CEO Dario Amodei said no incident triggered the move. More than 100 technical staff are shifting to safety and security work, while smaller research runs and post-training of existing models continue.</p><a class="read" href="https://www.pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns" target="_blank" rel="noopener noreferrer">Read at PBS NewsHour</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Money &amp; deals</span><span class="meta">CNBC · 12 Dec</span></div><h3>Anthropic to join Nasdaq-100 on Dec. 21 under fast-entry rule</h3><p>Nasdaq confirmed Anthropic will enter the Nasdaq-100 before the open on Dec. 21 under its Fast Entry rule for new listings. JPMorgan estimates index funds must buy about $12.7B of shares, though other estimates are lower and the small free float limits its index weight. Shares closed at $121.04 on Thursday, above the $111.50 debut open.</p><a class="read" href="https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html" target="_blank" rel="noopener noreferrer">Read at CNBC</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Money &amp; deals</span><span class="meta">MLQ.ai · 12 Dec</span></div><h3>OpenAI tells IPO bankers it targets a first-half 2027 listing</h3><p>Business Insider reports OpenAI is privately telling IPO participants it hopes to list in H1 2027, using Anthropic&#x27;s roughly $1.5T market value as its main comparable. It would need to beat its $1.25T private valuation. OpenAI declined to comment; size, valuation and underwriters are undecided.</p><a class="read" href="https://mlq.ai/news/openai-eyes-first-half-2027-ipo-using-anthropics-market-cap-as-benchmark-report-says/" target="_blank" rel="noopener noreferrer">Read at MLQ.ai</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Industry</span><span class="meta">Chip Dispatch · 12 Dec</span></div><h3>OpenAI delays reveal of its Jony Ive-designed device to 2027</h3><p>Fortune reported, and OpenAI confirmed, that the first hardware device will not be shown in 2026. No reason was given; outlets point to supply-chain issues or Apple&#x27;s trade-secret suit, but this is unconfirmed. No price, name or specs have been announced.</p><a class="read" href="https://chipdispatch.com/articles/openai-delays-jony-ive-consumer-hardware-reveal" target="_blank" rel="noopener noreferrer">Read at Chip Dispatch</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Chips &amp; trade</span><span class="meta">MLQ.ai · 12 Dec</span></div><h3>Meta and Nvidia report 4x training speedup for 816B Muse model on Vera Rubin</h3><p>A joint blog post says a workload modeled on Meta&#x27;s 816B-parameter Muse Spark Open pretraining runs up to 4x faster per GPU on Vera Rubin NVL72 than on an initial GB300 baseline. About half the gain came from software alone. It is a modeled workload on early-access racks, so the figure may not generalize.</p><a class="read" href="https://mlq.ai/news/meta-and-nvidia-say-vera-rubin-trains-an-816b-muse-model-4x-faster/" target="_blank" rel="noopener noreferrer">Read at MLQ.ai</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Automotive</span><span class="meta">ArenaEV · 12 Dec</span></div><h3>Polestar is first car brand to partner with Meta&#x27;s Muse AI agent</h3><p>Muse can now help customers explore Polestar configurations and book test drives by voice or text. It is live in Sweden, Norway, Denmark and the UK; no US rollout or financial terms were given. Muse also arrived in Apple CarPlay, without car control.</p><a class="read" href="https://www.arenaev.com/polestar_becomes_the_first_car_brand_to_partner_with_metas_muse_ai_agent-news-6434.php" target="_blank" rel="noopener noreferrer">Read at ArenaEV</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy</span><span class="meta">WTVR / Scripps · 12 Dec</span></div><h3>Trump orders federal cybersecurity review as AI-enabled attacks hit states</h3><p>A new national security memorandum (NSPM-19) requires civilian agencies to inventory exposed systems within 30 days and assess risks within 90, and encourages using advanced AI to find vulnerabilities. It follows an FBI warning on AI-aided hacking and attacks that disrupted payroll and unemployment systems in over a dozen states. No funding was identified.</p><a class="read" href="https://www.wtvr.com/science-and-tech/data-privacy-and-cybersecurity/trump-orders-federal-review-of-cybersecurity-posture-as-ai-attacks-test-systems-nationwide" target="_blank" rel="noopener noreferrer">Read at WTVR / Scripps</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Meta to ban third-party AI agents from WhatsApp Business API</h3><p>Meta will bar third-party AI agents from the WhatsApp Business API from Dec. 14. It could reshape how chatbot companies reach users on the platform.</p><div class="meta">MediaPost · 12 Dec · summary only</div></li><li><h3>Meta&#x27;s Muse agent tops app charts across Europe</h3><p>Muse reportedly leads app store charts in several European countries. It signals early consumer traction for Meta&#x27;s agent.</p><div class="meta">Trending Topics · 12 Dec · summary only</div></li><li><h3>Ex-Anthropic researcher: Claude&#x27;s share of AI R&amp;D reached 26%</h3><p>A former researcher says Claude now accounts for 26% of Anthropic&#x27;s AI R&amp;D work. It bears on the automated-research risk debate.</p><div class="meta">Crypto Briefing · 12 Dec · summary only</div></li><li><h3>ChatGPT now intervenes when users appear fixated on violence</h3><p>OpenAI added safeguards for users showing violent fixation. It comes as a chatbot threat led to an arrest in San Antonio.</p><div class="meta">PCMag Middle East · 12 Dec · summary only</div></li><li><h3>Kaiser nurses plan two-day strike over AI at 22 California hospitals</h3><p>Nurses plan a two-day strike over AI use at 22 Kaiser hospitals. It is a notable labor action tied to AI deployment.</p><div class="meta">Fresno Bee · 12 Dec · summary only</div></li><li><h3>Senate passes stopgap funding with money for DoD AI</h3><p>The Senate averted a shutdown with a stopgap that includes defense AI and shipbuilding funds.</p><div class="meta">Breaking Defense · 12 Dec · summary only</div></li><li><h3>Bipartisan AI safeguards stalled in Congress</h3><p>Bipartisan AI safeguard proposals are jammed in Congress. It points to continued US federal regulatory gridlock.</p><div class="meta">Axios · 12 Dec · summary only</div></li><li><h3>Meta unveils AI that reconstructs approximate video and audio from brain scans</h3><p>Meta presented a model that reconstructs approximate video and audio from brain-scan data. It is a research milestone in decoding perception.</p><div class="meta">Crypto Briefing · 11 Dec · summary only</div></li><li><h3>Natura and Avon add AI-assisted shopping in Brazil via Meta&#x27;s Muse</h3><p>Natura and Avon are adding Muse-based shopping assistance in Brazil, another commercial deployment of Meta&#x27;s agent.</p><div class="meta">Direct Selling News · 12 Dec · summary only</div></li><li><h3>Palantir&#x27;s Karp calls Anthropic and Palantir the AI leaders</h3><p>Palantir CEO Alex Karp named Anthropic and Palantir as AI leaders and backed Nvidia&#x27;s Jensen Huang.</p><div class="meta">BigGo Finance · 12 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
