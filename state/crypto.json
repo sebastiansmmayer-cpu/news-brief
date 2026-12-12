@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-12T07:06:45.939955+00:00",
+ "last_run": "2026-12-12T19:06:48.759428+00:00",
  "seen": [
   {
    "url": "//ledgerinsights.com/sec-proposes-rules-for-brokers-to-hold-crypto-alongside-securities",
@@ -1270,6 +1270,186 @@
    "url": "//news.google.com/rss/articles/CBMilgFBVV95cUxOd0lva1IwTXJlSndLSlM2akNjdVZKQmRzWVNmcmtJSk9aS1VYdlZWLTRxNGhISEpha0gyT09sSW9OREQ5VDZTYWVpakNVZVM3bkpjMjdCTTRuc3NzQ1ViaEtUTy00ZFRnVVl1dDNOZWxoQ3lHRElpd2xVdENPbzJldVlhLWVNUlNCQWF3dVRBMm9lamFRMXc?oc=5",
    "fp": "aktie ausverkauf inc nennen saylor strategy uberzogen und",
    "at": "2026-12-12T07:06:45.939955+00:00"
+  },
+  {
+   "url": "//news.bitcoin.com/market-updates/bitcoin-price-taps-48k-after-9-red-weeks-tie-the-2022-record",
+   "fp": "000 bitcoin end losing nearing nine rebounds streak the toward week",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMivgFBVV95cUxPemVKcE1DSi1pYW94SjNLSDdtY1dEX2ZOUlFjMmhiRDB5Z1ZOak9SYVotV2hhM1NiOThrOVpRdHlJNVJGV3VIMzBhclB2VERxOF85dFhha1RuS2pOZTQ2MTFOTmZQS1BwMXNKTmhMcEFGUjNCMVZrZFpJc1RPc01sTHJ1RERhdzFuaDEyWTMyamRESWJiTUFMTUhBRGp4QU9CRl9MQjZLSzFrUG02YkVIYi1OelF0TXE5eDRucmNn?oc=5",
+   "fp": "000 bitcoin closes nine rebounds slide snapping toward week",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+   "fp": "571 bitcoin etfs inflow million outflow six snap streak week weekly with",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+   "fp": "571 bitcoin despite etfs friday inflow losses million outflow six snap streak week weekly with",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+   "fp": "app bitcoin confirms flaw funds ledger move older taproot urges users",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMiqgFBVV95cUxNNWtnYXVjbi1GdUNuNEZqekJQaUR0UWllRXlTQnBiMU9EQTZ4V05Qd2hkbk1BWXM0TXkyZS1ydmlZNTJ4QmhBVHh6N1dvYlQyTjVzRzdTUVhyV3hOc2lfOW5GcWdfSVYydUtkb2c5ZHhKVV9qUGVCal9rVUJISEVvQ19vNE5NZkt1RExseWhfMFh2R2dSM3BZeXY4d3BpbVEyYWx5ZTVhc3VvQQ?oc=5",
+   "fp": "bestatigt bitcoin ledger lucke nutzer sofort sollen taproot umziehen",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report",
+   "fp": "000 bitcoin could drop into low range says scaramucci the",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report",
+   "fp": "000 bitcoins drop into low may price range report says scaramucci the",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+   "fp": "defi exploit hylo loses protocol second solana",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMi2wFBVV95cUxORjY2cnlkMlI5VEtyRDNKTWJYZGRUMXY4eDR4MURZSXlZSXdjVWpWcFFPcENhSnVzajhzZVplWVRlVENqRVpzUzVfLXliZXJXeU5TTEF0dk5qMFlWS2hOOU5lOEl0TEdFWGo5QjdWS2ZUb0FEMXZfTTE5QU8waldNV2Q3Z2lMQkphbHVfa0VYYUxhelZvQ2kzdnlONzlJVnFuZVNXZ0Q2YURkRTRwU3RMNkgyUS1jdUFGNUNxaXQwTnBqSl81dnd6bVNiYTRyRk4xTWtRajlEV3dXelk?oc=5",
+   "fp": "collected defi deposits fees hack its million out protocol wiped",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//panews.io/articles/01a26b9e-0cf2-7780-8146-e7b657aebe42",
+   "fp": "babylon bitcoin deposits exits kraken plunge staking",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMixgFBVV95cUxNSDEyLTZWajdtX2ZNc2pMYU9OV1dkMG5reWJsa3hLdmlzYXZLYkVLWFp2OWZjZGdMb3h5MHp1d0dua3psMXdvY0R5MWhORDVSQzMtN0ZwTV9hbC0zVGhfRFd5QTgwcnJnRFBuS0M5NnU2emhMUGNodU5jVkRyRTloc0QtclBGRU1YS1lnVjB4dW5pWkx4ekx2SFlMcFFvaERqNGJQaWNxb3ZXTy11czktZUtDQ1c1NHN2NlkxVWljOXVjN3pYWkE?oc=5",
+   "fp": "babylon bitcoin days deposits exits kraken pioneer plunge sees staking",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//cryptobriefing.com/tether-ardoino-bitcoin-post-quantum-cryptography",
+   "fp": "bitcoin ceo cryptography post quantum says soon support tether will",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMiggFBVV95cUxOdFE5UmY4bW01bWFGTHlwSzl1N1k5akRoZ192c3IzSzZKb1Q0RGduZFA3c1BGR1A1cFJGUGxSd1A5S2F2Yk5ITjlHam8zY25jc2FPVHB6MlRtNW1YeXctZElpVWV6SlhGYVBDa1JtamtTTHByNDRNd203N0FBVVNBU1FR?oc=5",
+   "fp": "ardoino bitcoin ceo cryptography paolo post quantum says soon support tether will",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
+   "fp": "armstrong become coinbase crypto currency preferred says the will",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
+   "fp": "armstrong become chief coinbase crypto currency preferred says will",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "",
+   "fp": "355b bitcoin glassnode holders losses paper record says sit",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMi1gFBVV95cUxNQzBadzdFWE5wVUlwZ0hzdmNIN2E5anJRQ3lDa2MxTkp6M1BUUl9EcDBSdUhFVTNlVF9BUHF5Zm5YYUY1TzdHX0dVWnBOYW1SY292QlRwbnZNcFVrb3pZM3lSU0Ryamdkem16cWFoRjZZQm5TSzUxY1VCYmRkV3RvQzdpMy1MYWU2TmtRa2ZHaTJWUkk4dFlReUZQQ3RVSERFQ21rUGNvUDFIZTZWdnZWMGdTSXZUWk9JNksycFB1aXNlU3o3WlRZLXZqZXo4ZGczYkRhUFNB?oc=5",
+   "fp": "355 billion bitcoin glassnode holders losses paper record says sit",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "",
+   "fp": "bitcoin drops etf filing goldman income",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMikgFBVV95cUxPUC0zM3NMZUc4aW9nZnZUVkdha0xLMXBjV2F0OFZVZElkb3FCYXAtclFSeW5kSDROYkNoVzJCRnFNZ2gwOVlOMWE0R3plb2V3N2pJVWhuQ2U2bFVpNEFvcVVRY3haS0VaRTUyZDFpTXpHTFhlTWJXX1JwNDdxVDhMdU9vd0l2Z1dPZmp2YXZzbFdNUQ?oc=5",
+   "fp": "bitcoin drops etf filing goldman income",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "",
+   "fp": "bitcoin coinbase cold for january plans post quantum upgrade wallets",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMipAFBVV95cUxNQzhzckRrYkJmMmpzZnVhTGhYQWpmWnNMUklrc25uQVpkVjVjaEZ0QzhwTERQSHpYYmV6SUtCQm1JbTFMajd0Skp4c1piZXZPSnZndlhaNTFDdGxyeEJwdVpINUxpeGpjWDRTU1lRU1NNZV9iRDI5YkFjQkh2bEdZaTFIMEhIeHBJTzhNQWp4b0xWQ09adjZGNl81V0V5bDFwYjl5Ug?oc=5",
+   "fp": "bitcoin coinbase cold for january plans post quantum upgrade wallets",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "",
+   "fp": "analyst bitcoin burger calls etf inflows nothing",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMinwFBVV95cUxONTNTM3R6V2F2Y1lSUGdrVjJDZXp6SDc4SmxSUXY5QzgwVFRDdTZqOW9ZUzY1MWszX0ppbmQwQ0t3STU0RnZneVU0MWsxczhtT2lEQWgwV2ZTZk51RVhWY2tvUkc4LVBOWEVpZkl4NUc5TmNsazJsQTZfNE8xZzJjSmZMRDBwejFkbHBSM0ttRWE3cWJiRWphRlNpMGN4X0U?oc=5",
+   "fp": "after analyst bitcoin btc burger end etf inflows like looks nothing outflow says six streak week",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "",
+   "fp": "769m before bitcoin etf fed fidelity raised rates the took",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMingFBVV95cUxQRXJSY3BZQmdBcmhuY241NWU5QUpJeXUxWkliYXNzMFlhTndGREdxRldKeE5meDEta2psSVpvQzZNdDJHc0tyZVJfVzhBOUlhcl9Bd3F4LTdmMjFESzVHTEk5VlNPczA5ZU9YeTYyTUozTTNaTXpNaVN1R3lUMXQ2d2RxYmFwOEtmc3pZMHpDQlNHelhjUDUydl9yektEdw?oc=5",
+   "fp": "769 bitcoin dann den die erhohte etf fed fidelity investierten investoren millionen usd zinsen",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "",
+   "fp": "bitcoin bull case change does drop for mstr strategy the",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMimwFBVV95cUxPbjZPV1NTQXpuY2xaRy1pTXp2M3h4bW1uS3dURUVwTEs1MzBOcE9vdWNTaDFPeURNQ1dNUnozblVlYkpzdkViRkZPbUdNVFl1anEtYS1BaTBQbFNYc3EzelQzMVhLa0ZWYldFSG5pVXRXbmtfS2toTDJMYTdCRnpvV0U5ZEwzWnh2WVh1YVl5aEFMUGtRZFN2ZG1saw?oc=5",
+   "fp": "bitcoin bull case changed drop for has mstr stock strategy the",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "",
+   "fp": "10b arthur bills bitcoin buying fed for good hayes money printing",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMiggJBVV95cUxOaUJUNHBqNExDUnJOZm9pMVkwTGhQX2RERGRfTlBFLW96b21vZXRyTS1nREEzQzZqbXotSlFESXJzb21nMFN0YWE5d25KbW8zUy1Velh1NG0zZElwS3dTcnNHSmJKd3AxVnFURHYwczQ4OEQ4Y3kzVGJVSUQ2YUVkRDhTVnZNVlRrbUpDOTZWYkM2N09xdXQtcHhsT1VoRUVKRVBCMHdFQlhVVEhSVjlZWjhJV3NmbFRzcThDMkpZdXRCZjNUemdrQzh4LVlMWUhVclk3WjdWSHBJVmU3NWFrV3dCdFE4QTRRUXZ0OExQV0NSbTY1WTVlV2lqYmQ5WFgtbmc?oc=5",
+   "fp": "again arthur billion bills bitcoin buying fed for good hayes money printing says that the treasury",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "",
+   "fp": "blackrock ethereum four over processes report solana times transactions",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMiqAFBVV95cUxPRDExc0N1bE5UT2hCYUxoV29vWExoZ3dOTjR3SC11THF1Q2FCU1NoT0pob211QXhEU3kwSWFCRDJERWFCUEhiZ1hIME5vWnZnc0g4QmtfZ0VhTGFzMlZBZkpLM1BiRy1HTTJIV0Uzb2FfbGk5MGtKeHpsYUJ2NjBlMTdKamJyY3JiU2ljdk1XaTlEbnNHWE40OWg1OENqbVRlRUlYSGM1OVc?oc=5",
+   "fp": "blackrock ethereums finds four over processes report solana times transactions",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "",
+   "fp": "calls coinbase europe fair for rules",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMiSEFVX3lxTFBOdXdBMTQ3aktybWJFeDB6X1dKOGg3RWp4SnZUQm5sZldGbTNrN1Q5ekhFSnJCMy1Ob2IyQXRZZjFFT2hsZHU2Uw?oc=5",
+   "fp": "andern coinbase die europa faire fordert fur mussen regeln sich",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "",
+   "fp": "basis because cryptography digital ecb euro rolling swap wants",
+   "at": "2026-12-12T19:06:48.759428+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMipAFBVV95cUxOVUUxd1FOcGp4dWNuRUg2T3htSjZjMHZDNVA0X1huR2NnUXBxQW5QcldNTGU2MUNqYmxmcTZaTTRLVG9qZGk2NVo3YlNsQWhMZFBqR055dFlmNS14bmVoSFE3Q01TRHJxTDVEbzZhVWQ1ajdSTFNTUmh5bndaM1RpYUN0eV9JVGNFckhXZ3VIdHRRV2V2TkdGcV9iTGNjUFFNMWx2ZQ?oc=5",
+   "fp": "digitalen euro ezb kryptografie laufend tauschen wegen will",
+   "at": "2026-12-12T19:06:48.759428+00:00"
   }
  ]
 }

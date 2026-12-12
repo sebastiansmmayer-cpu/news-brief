@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crypto brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Saturday, 12 December · Evening</div>
+  <h1>Crypto brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Bitcoin nears $48,000, aiming to avoid a record tenth weekly loss.</span></li><li class="top"><span class="n">2</span><span>US Bitcoin ETFs took in $571M this week, ending six weeks of outflows.</span></li><li class="top"><span class="n">3</span><span>Ledger confirms a Taproot flaw and urges users to move funds immediately.</span></li><li class="top"><span class="n">4</span><span>Scaramucci warns Bitcoin could fall into the low $30,000s.</span></li><li class="top"><span class="n">5</span><span>Hylo, a Solana DeFi protocol, lost $9.9M in a 12-second exploit.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">Bitcoin.com News · 12 Dec</span></div><h3>Bitcoin rebounds toward $48,000, nearing the end of a nine-week losing streak</h3><p>Bitcoin traded near $48,000 on Saturday, up more than $2,000 from Friday&#x27;s low, with derivatives traders driving most of the move. It needs a weekly close above roughly $46,400–46,500 to avoid a record tenth straight weekly loss; the 2022 run lasted nine weeks. Last week US spot Bitcoin ETFs saw $1.8 billion of outflows, and analysts quoted called the rebound vulnerable unless the level holds.</p><a class="read" href="https://news.bitcoin.com/market-updates/bitcoin-price-taps-48k-after-9-red-weeks-tie-the-2022-record/" target="_blank" rel="noopener noreferrer">Read at Bitcoin.com News</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">ETFs &amp; institutions</span><span class="meta">The Block · 12 Dec</span></div><h3>Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow</h3><p>Bitcoin funds took in $571 million this week, ending a six-week run of outflows, despite losses on Friday. Bitcoin and Hyperliquid funds were the only two of 15 categories with weekly inflows. US spot crypto ETFs took in about $493.3 million combined.</p><a class="read" href="https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042" target="_blank" rel="noopener noreferrer">Read at The Block</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Hacks &amp; security</span><span class="meta">The Block · 12 Dec</span></div><h3>Ledger confirms Taproot flaw in older Bitcoin app, urges users to move funds</h3><p>Ledger said Taproot (bc1p) accounts that sent bitcoin using Bitcoin app versions older than 2.6.0 should be treated as at risk, and users should move funds now; recovery phrases are not affected. Galaxy Research found 22 Taproot addresses emptied between Dec 1 and 10, about 1.1 BTC in total, tied to how the app generated signature nonces. Updating does not protect already-exposed funds; Ledger recommends a new seed or a bc1q address.</p><a class="read" href="https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711" target="_blank" rel="noopener noreferrer">Read at The Block</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">Cointelegraph · 12 Dec</span></div><h3>Scaramucci says Bitcoin could drop into the low-$30,000 range</h3><p>Anthony Scaramucci said, as reported by Bloomberg, that Bitcoin&#x27;s sell-off could extend to the low $30,000s. The report was covered by several outlets. It comes as the market debates quantum and AI threats to Bitcoin&#x27;s cryptography.</p><a class="read" href="https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Hacks &amp; security</span><span class="meta">CoinDesk · 12 Dec</span></div><h3>Solana DeFi protocol Hylo loses $9.9M in 12-second exploit</h3><p>An attacker used flash loans to exploit inconsistent hyloSOL pricing, a gap of about 13%, and drained about $9.9M from Hylo&#x27;s Earn Pool in 12 seconds. The attacker netted about $5.19M, and Hylo kept about $2.68M in fees from the trades. Hylo offered a 10% bounty if 90% of funds are returned within 48 hours; an audit reportedly flagged the stale-price issue in July.</p><a class="read" href="https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits" target="_blank" rel="noopener noreferrer">Read at CoinDesk</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">DeFi &amp; tech</span><span class="meta">PANews (citing CoinDesk) · 12 Dec</span></div><h3>Babylon Bitcoin staking deposits plunge as Kraken exits</h3><p>CoinDesk reports Babylon&#x27;s Bitcoin staking deposits fell 92% in 17 days; other outlets using DefiLlama data put the drop nearer 85–87%, from about 41,600 BTC to about 5,400 BTC. Babylon&#x27;s co-founder proposed ending BTC staking by year-end, and Kraken was scheduled to end its Babylon-powered staking products on Dec 10.</p><a class="read" href="https://panews.io/articles/01a26b9e-0cf2-7780-8146-e7b657aebe42" target="_blank" rel="noopener noreferrer">Read at PANews (citing CoinDesk)</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Bitcoin</span><span class="meta">Crypto Briefing · 12 Dec</span></div><h3>Tether CEO says Bitcoin will soon support post-quantum cryptography</h3><p>Paolo Ardoino said on X that Bitcoin will add post-quantum cryptography soon. The timeline is his own; no formal proposal or date was cited, and any change must go through Bitcoin&#x27;s decentralized process.</p><a class="read" href="https://cryptobriefing.com/tether-ardoino-bitcoin-post-quantum-cryptography/" target="_blank" rel="noopener noreferrer">Read at Crypto Briefing</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Exchanges &amp; companies</span><span class="meta">Cointelegraph · 12 Dec</span></div><h3>Coinbase&#x27;s Armstrong says crypto will become the preferred currency of AI</h3><p>Brian Armstrong said crypto offers mathematical proofs and guarantees that fiat currencies cannot, which would make it attractive for AI agents.</p><a class="read" href="https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Bitcoin holders sit on a record $355B in paper losses, Glassnode says</h3><p>Glassnode data shows unrealized losses at a record, reflecting the depth of the nine-week slide.</p><div class="meta">TradingView · 12 Dec · summary only</div></li><li><h3>Goldman drops Bitcoin income ETF filing</h3><p>Goldman Sachs withdrew its filing for a Bitcoin income ETF, per Briefs Finance.</p><div class="meta">Briefs Finance · 12 Dec · summary only</div></li><li><h3>Coinbase plans post-quantum upgrade for Bitcoin cold wallets by January 19</h3><p>Coinbase reportedly plans a post-quantum upgrade for its Bitcoin cold storage by Jan 19, amid the quantum-risk debate.</p><div class="meta">Crypto Briefing · 12 Dec · summary only</div></li><li><h3>Analyst calls Bitcoin ETF inflows a &#x27;nothing burger&#x27;</h3><p>An analyst downplays the end of the six-week ETF outflow streak.</p><div class="meta">Yahoo Finance · 12 Dec · summary only</div></li><li><h3>Fidelity Bitcoin ETF took in $769M before the Fed raised rates</h3><p>German-language report: investors put $769 million into Fidelity&#x27;s Bitcoin ETF before the Fed raised interest rates.</p><div class="meta">Yahoo! Finanzen Deutschland · 12 Dec · summary only</div></li><li><h3>Does the Bitcoin drop change the bull case for Strategy (MSTR)?</h3><p>Yahoo Finance looks at how Bitcoin&#x27;s fall affects the outlook for Strategy stock.</p><div class="meta">Yahoo Finance · 12 Dec · summary only</div></li><li><h3>Arthur Hayes: Fed buying $10B of T-bills is money printing, good for Bitcoin?</h3><p>Hayes argues the Fed&#x27;s $10 billion Treasury bill purchases are a form of money printing and asks what that means for Bitcoin.</p><div class="meta">24/7 Wall St. · 12 Dec · summary only</div></li><li><h3>BlackRock report: Solana processes over four times Ethereum&#x27;s transactions</h3><p>A BlackRock report reportedly finds Solana handles more than four times as many transactions as Ethereum.</p><div class="meta">PrimeXBT · 12 Dec · summary only</div></li><li><h3>Coinbase calls for fair rules in Europe</h3><p>BTC-ECHO reports Coinbase demanding changes to European crypto rules.</p><div class="meta">BTC-ECHO · 12 Dec · summary only</div></li><li><h3>ECB wants to swap digital euro cryptography on a rolling basis because of AI</h3><p>German report: the ECB plans to replace cryptography in the digital euro continuously because of AI-related threats.</p><div class="meta">Bitcoin News · 12 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
