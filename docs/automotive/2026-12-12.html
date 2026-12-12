@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Saturday, 12 December · Morning</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Stellantis keeps its Brampton plant under a C$477M, three-year deal.</span></li><li class="top"><span class="n">2</span><span>Rand Paul blocked fast-track Senate passage of the Chinese car ban.</span></li><li class="top"><span class="n">3</span><span>US opened Section 232 tariff probes into imported batteries and storage.</span></li><li class="top"><span class="n">4</span><span>EU Parliament&#x27;s softer 2035 CO2 target heads to a plenary vote.</span></li><li class="top"><span class="n">5</span><span>Mercedes and IG Metall agreed to break the 35-hour week.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">CBC · 11 Dec</span></div><h3>Stellantis keeps idled Brampton plant under three-year deal with Canada, Ontario and Unifor</h3><p>Stellantis, Ottawa, Ontario and Unifor signed a three-year framework that reverses the planned sale of the idled Brampton assembly plant to armoured-vehicle maker Roshel. Governments will provide up to C$159 million a year (about C$477 million in total), split two-thirds federal and one-third provincial. Stellantis cannot market or sell the plant without all four parties&#x27; consent, and the deal is conditional on bargaining with Unifor; there is no guarantee of new vehicles.</p><a class="read" href="https://www.cbc.ca/news/canada/toronto/brampton-stellantis-plant-deal-ottawa-ontario-9.7456942" target="_blank" rel="noopener noreferrer">Read at CBC</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">EVXL · 12 Dec</span></div><h3>Rand Paul blocks fast-track Senate vote on Chinese car ban</h3><p>Sen. Rand Paul objected to a unanimous-consent request to pass the Connected Vehicle Security Act, which would keep Chinese-made cars out of the US. He objects to a provision lowering the Chinese-ownership threshold to 15% in 2030, which could capture Mercedes-Benz (BAIC holds 9.98%). The bill&#x27;s language is also in the 2027 defense authorization bill, so another path remains.</p><a class="read" href="https://evxl.co/2026/12/10/senate-paul-blocks-chinese-car-ban-fast-track/" target="_blank" rel="noopener noreferrer">Read at EVXL</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">CTV News · 12 Dec</span></div><h3>US opens Section 232 tariff probes into imported batteries and storage systems</h3><p>The Commerce Department is investigating imports of battery cells, anodes, cathodes, electrolytes and energy-storage systems for grid, EV and defense use. It will assess whether tariffs or quotas are needed for national security; any action would be decided by the President. China supplies roughly half of US battery-cell and storage imports, which reached $27.8 billion in 2025.</p><a class="read" href="https://www.ctvnews.ca/world/trumps-tariffs/article/us-opens-tariff-probes-into-imported-batteries-storage-systems/" target="_blank" rel="noopener noreferrer">Read at CTV News</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">EVs &amp; batteries</span><span class="meta">Bridge Michigan · 12 Dec</span></div><h3>Gotion and Michigan settle over failed Big Rapids battery plant</h3><p>The Michigan Strategic Fund board voted 10-0 to approve a settlement ending the project. Gotion hands about 270 acres back to the state and drops its claims, while Michigan waives its demand to recoup roughly $24 million in grants. The plant was announced in 2022 and never built.</p><a class="read" href="https://bridgemi.com/business-watch/medc-board-agrees-to-settlement-with-gotion-over-failed-ev-battery-deal/" target="_blank" rel="noopener noreferrer">Read at Bridge Michigan</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">TechCrunch · 12 Dec</span></div><h3>Tesla and SpaceX call off merger talks over valuation</h3><p>Both companies said in filings that their special committees could not agree on terms, including valuation, and dissolved the committees. Tesla said a deal could still happen at some point but is off for now. Tesla shares reportedly fell about 8% on the news.</p><a class="read" href="https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">WSJ · 12 Dec</span></div><h3>New chip shortage looms over automakers</h3><p>Wall Street Journal reports a new chip shortage is looming for carmakers. The article is paywalled, so only the headline is available.</p><div class="nolink">No free link, summary only</div></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">GoodCarBadCar · 12 Dec</span></div><h3>EU Parliament committee backs softer 2035 car CO2 target; plenary vote expected</h3><p>The environment committee voted 48-30 for a position cutting the 2035 CO2 target from 100% to 87.5%, with EU-made low-carbon steel credits adding up to 7.5 points. The full Parliament&#x27;s plenary vote is indicatively set for December 14 and would set its mandate for talks with governments, which remain divided. Until a final text is adopted, the 100% target stays in force.</p><a class="read" href="https://www.goodcarbadcar.net/eu-car-co2-2035-envi-committee-vote-plenary-december/" target="_blank" rel="noopener noreferrer">Read at GoodCarBadCar</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">Top Car News · 11 Dec</span></div><h3>BYD enters Germany&#x27;s top 10 brands in November</h3><p>BYD registered 7,681 cars in Germany in November (+90.8%), ninth among brands in KBA data, and is just ahead of Tesla year to date. Total registrations rose about 4.4% to roughly 261,700, with electric cars at a record 38% share. Chinese brands together took about 6.8% of the market.</p><a class="read" href="https://topcarnews.net/en/byd/germany-s-passenger-car-market-in-november-2026-byd-breaks-into-the-top-10-brands-s97669.html" target="_blank" rel="noopener noreferrer">Read at Top Car News</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Seoul Economic Daily · 12 Dec</span></div><h3>Mercedes and IG Metall agree to break the 35-hour week; VW pushes the same</h3><p>Mercedes-Benz and IG Metall reached a tentative deal under which staff add 2.5 unpaid hours a week in return for more than €7 billion of investment in German plants, running to end-2031. Volkswagen is demanding a similar end to the 35-hour week and a 2027-28 wage freeze, and IG Metall has warned of strikes from January 1. Reports differ on whether the Mercedes deal ends the standard or moves to 37.5 hours.</p><a class="read" href="https://en.sedaily.com/world/2026/12/06/mercedes-benz-union-drops-35-hour-week-as-chinese-rivals" target="_blank" rel="noopener noreferrer">Read at Seoul Economic Daily</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Tech &amp; software</span><span class="meta">Auto Motor und Sport · 12 Dec</span></div><h3>Ex-Top Gear presenter warns China is five years ahead of Europe in cars</h3><p>German magazine reports a former Top Gear presenter warning that Chinese carmakers are about five years ahead of Europe. Summary only; no further detail was available.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">Die Presse · 11 Dec</span></div><h3>How Europe&#x27;s auto industry can survive</h3><p>Austrian daily runs an analysis piece on how the European auto industry can survive. Summary only; no further detail was available.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Tesla Austin robotaxi fleet reaches 2,295 vehicles with 335 Cybercabs added</h3><p>Report says Tesla&#x27;s Austin robotaxi fleet has grown to 2,295 vehicles, including 335 newly added Cybercabs.</p><div class="meta">Worldwide · BASENOR · 12 Dec · summary only</div></li><li><h3>BYD builds out its flash-charging network at fast pace</h3><p>InsideEVs reports BYD is expanding its ultra-fast flash-charging network quickly.</p><div class="meta">Worldwide · InsideEVs · 11 Dec · summary only</div></li><li><h3>Ford&#x27;s new affordable pickup may be based on a Chinese truck</h3><p>Autoblog reports Ford&#x27;s upcoming affordable pickup may use a Chinese-developed truck as its base.</p><div class="meta">Worldwide · Autoblog · 11 Dec · summary only</div></li><li><h3>BYD electric bus sales up 232%</h3><p>CleanTechnica reports BYD&#x27;s electric bus sales rose 232%.</p><div class="meta">Worldwide · CleanTechnica · 12 Dec · summary only</div></li><li><h3>BYD approaching record sales results</h3><p>CleanTechnica says BYD is approaching record sales results.</p><div class="meta">Worldwide · CleanTechnica · 12 Dec · summary only</div></li><li><h3>Honda Alpha EV to be built in Greater Noida, India</h3><p>Report says Honda will build its Alpha EV at Greater Noida in India.</p><div class="meta">Worldwide · Newswav · 12 Dec · summary only</div></li><li><h3>Hybrids take 15.7% of US sales through October; Nissan&#x27;s $1.4 billion Southern plan lists no EVs</h3><p>Hybrids hold 15.7% of US sales through October, and Nissan&#x27;s $1.4 billion plan for its Southern plants includes no EVs.</p><div class="meta">Worldwide · Energy News Beat · 12 Dec · summary only</div></li><li><h3>Wells Fargo downgrades Uber and Lyft over Tesla robotaxi threat</h3><p>Wells Fargo cut its ratings on Uber and Lyft, citing the competitive threat from Tesla&#x27;s robotaxi service.</p><div class="meta">Worldwide · TradingView · 12 Dec · summary only</div></li><li><h3>Automaker recalls popular SUV built with wrong engine</h3><p>An automaker is recalling a popular SUV because some units were built with the wrong engine.</p><div class="meta">Worldwide · Cleveland.com · 11 Dec · summary only</div></li><li><h3>Three Chinese EVs a US columnist would consider buying</h3><p>Opinion-style piece on Chinese EVs, covered by three outlets; summary only.</p><div class="meta">Worldwide · Statesman Journal · 11 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
