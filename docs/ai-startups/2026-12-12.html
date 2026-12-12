@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI startups brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Saturday, 12 December · Morning</div>
+  <h1>AI startups brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Exa raised $500M at a $7B valuation to build search for AI agents.</span></li><li class="top"><span class="n">2</span><span>Magic rejected a $10B valuation, cut a third of staff and pivots to alignment.</span></li><li class="top"><span class="n">3</span><span>Rogo raised $400M at $3.75B, with ARR above $100M.</span></li><li class="top"><span class="n">4</span><span>DeepSeek reportedly targets a $250B valuation in a Shanghai IPO.</span></li><li class="top"><span class="n">5</span><span>Cisco bought stealth AI security startup Crimson Ray for Splunk.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">Fortune · 11 Dec</span></div><h3>Exa raises $500M Series D at $7B valuation</h3><p>Exa builds a search engine and index designed for AI agents. Menlo Ventures led the $500M Series D, with TCV, Tiger Global and Sapphire participating. The valuation is about triple the $2.2B of its Series C seven months ago; Menlo&#x27;s memo reportedly puts ARR above $100M.</p><a class="read" href="https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/" target="_blank" rel="noopener noreferrer">Read at Fortune</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Trouble &amp; shutdowns</span><span class="meta">The Next Web · 12 Dec</span></div><h3>Magic rejects $10B valuation, cuts a third of staff to focus on alignment</h3><p>Magic, a frontier-model startup, turned down an investment at a $10B headline valuation and laid off about a third of its staff. CEO Eric Steinberger says it will move from frontier models to AI alignment research, rename itself Longrun and fund the work by renting out GPU capacity and licensing IP. Daniel Kokotajlo is joining the board.</p><a class="read" href="https://thenextweb.com/news/magic-alignment-longrun-10bn-valuation-layoffs-steinberger" target="_blank" rel="noopener noreferrer">Read at The Next Web</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">Vertical AI</span><span class="meta">Fierce Biotech · 11 Dec</span></div><h3>Brain-tech startup Kaon emerges from stealth with $265M</h3><p>Kaon, co-founded by UCSF&#x27;s Eddie Chang, builds AI-powered brain interfaces; its first product is a wireless speech-restoration implant that sits on the brain surface. a16z and UC Investments led the $265M raised to date. Clinical studies are expected from 2027, pending approval.</p><a class="read" href="https://www.fiercebiotech.com/medtech/kaon-emerges-stealth-265m-decipher-brains-neural-code" target="_blank" rel="noopener noreferrer">Read at Fierce Biotech</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Agents &amp; tools</span><span class="meta">TechCrunch · 11 Dec</span></div><h3>Runlayer raises $90M Series B for AI agent governance</h3><p>Runlayer sells a security and governance layer for MCP-connected AI agents (identities, permissions, audit logs). ICONIQ led the round, reportedly at an $850M valuation, with Satya Nadella and Mustafa Suleyman investing personally. ARR passed $10M in October.</p><a class="read" href="https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">PR Newswire · 12 Dec</span></div><h3>Rogo raises $400M Series E at $3.75B valuation</h3><p>Rogo sells AI analyst tools to investment banks and says seven of the eight largest are clients. Bessemer and General Catalyst co-led the round, and ARR now exceeds $100M.</p><a class="read" href="https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html" target="_blank" rel="noopener noreferrer">Read at PR Newswire</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Valuation &amp; IPO</span><span class="meta">Quartz · 11 Dec</span></div><h3>DeepSeek reportedly targets $250B valuation in Shanghai IPO</h3><p>Reuters reports the Chinese AI lab wants about $250B in a STAR Market IPO, with filing targeted for early February 2027. That is nearly triple its October private valuation. DeepSeek has not confirmed, and timing could change.</p><a class="read" href="https://qz.com/deepseek-shanghai-ipo-250-billion-valuation-121026" target="_blank" rel="noopener noreferrer">Read at Quartz</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Europe</span><span class="meta">Crypto Briefing · 11 Dec</span></div><h3>London&#x27;s Conduct raises $100M at $1.35B valuation</h3><p>Conduct, founded by ex-Palantir staff, uses AI to analyze legacy enterprise systems such as SAP and Oracle before code changes. ICONIQ led, with Index and Creandum. Valuation rose 4.5x from $300M in June.</p><a class="read" href="https://cryptobriefing.com/conduct-raises-100m-ai-enterprise-software/" target="_blank" rel="noopener noreferrer">Read at Crypto Briefing</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">Dealroom · 11 Dec</span></div><h3>ZaiNar raises $190M at $3.5B valuation</h3><p>ZaiNar&#x27;s software turns existing 5G and Wi-Fi networks into positioning sensors for workers and machines. The Series A2 was co-led by Steve Jurvetson and IfMagic Ventures; valuation is up from about $1B in February. Contract figures are company claims.</p><a class="read" href="https://dealroom.co/news/180818-zainar-raises-190m-at-3-5b-valuation-to-power-physical-ai/" target="_blank" rel="noopener noreferrer">Read at Dealroom</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">TechCrunch · 11 Dec</span></div><h3>Karman Industries raises $320M to cool AI data centers</h3><p>Karman, a former industrial heat-pump startup, now builds 10 MW supercritical-CO2 cooling units for AI data centers. The Series B at $1.6B was co-led by Interlagos and Riot Ventures. First shipments are planned for summer 2027.</p><a class="read" href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">M&amp;A</span><span class="meta">SDxCentral · 11 Dec</span></div><h3>Cisco buys stealth AI security startup Crimson Ray</h3><p>Crimson Ray, founded in June 2026 by ex-Google, Microsoft and Netskope engineers, builds security-focused AI harnesses. Cisco will fold it into Splunk; terms were not disclosed. It is Cisco&#x27;s fourth acquisition of 2026.</p><a class="read" href="https://www.sdxcentral.com/news/cisco-acquires-mystery-ai-security-startup-crimson-ray/" target="_blank" rel="noopener noreferrer">Read at SDxCentral</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Reflexivity raises $52M for AI investment research</h3><p>Reflexivity builds an AI research platform for investors. The NYC startup&#x27;s round was among nine NYC VC deals this week.</p><div class="meta">The Business Journals · 11 Dec · summary only</div></li><li><h3>SandBase raises seed round for AI agent platform</h3><p>SandBase offers an agent platform with access to over 2,000 models and APIs. The size of the seed round was not given.</p><div class="meta">Pulse 2.0 · 11 Dec · summary only</div></li><li><h3>AI startup raises $62M</h3><p>A medtech roundup lists a $62M raise by an AI startup; details are in the source.</p><div class="meta">Cardiovascular Business · 11 Dec · summary only</div></li><li><h3>AI agent Instinct launches standalone app</h3><p>Instinct is moving to its own app ahead of its Dec 14 exit from WhatsApp.</p><div class="meta">Adgully · 12 Dec · summary only</div></li><li><h3>ZFunds raises Rs 50 crore for wealth-manager AI tools</h3><p>The Indian wealthtech startup will expand its AI tool, add insurance and launch a PMS platform.</p><div class="meta">Indian Startup News · 12 Dec · summary only</div></li><li><h3>Edgecom raises $8M Series A</h3><p>Edgecom&#x27;s energy management platform turns factories into grid capacity.</p><div class="meta">BetaKit · 11 Dec · summary only</div></li><li><h3>Akara raises $5.5M; CareLumi closes $2.5M pre-seed</h3><p>Two small healthcare startups raised rounds, per Healthcare IT Today.</p><div class="meta">Healthcare IT Today · 11 Dec · summary only</div></li><li><h3>CredibleX closes Series A with Citi SPRINT, Mubadala</h3><p>UAE-born CredibleX added Citi SPRINT and Further Ventures alongside Mubadala.</p><div class="meta">Briefs Finance · 12 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
