@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crypto brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Saturday, 12 December · Morning</div>
+  <h1>Crypto brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Bitcoin rebounded above $47,000 but sits over 60% below its October 2025 record.</span></li><li class="top"><span class="n">2</span><span>Miner revenue hit a record low and November ETF outflows reached $6.2B.</span></li><li class="top"><span class="n">3</span><span>TD Cowen cut its end-2027 Bitcoin target by 34.6% to about $104,000.</span></li><li class="top"><span class="n">4</span><span>Goldman Sachs withdrew its Bitcoin income ETF filing after the NEOS acquisition.</span></li><li class="top"><span class="n">5</span><span>Ledger confirmed a Bitcoin app flaw exposing about 1,211 BTC from Taproot addresses.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-3">Bitcoin</span><span class="meta">Investing.com · 12 Dec</span></div><h3>Bitcoin rebounds above $47,000 as miner distress and outflows weigh</h3><p>Bitcoin traded around $47,500, up about 1.9%, but remains more than 60% below its October 2025 record near $126,000. Miner revenue hit a record low of $21.20 per petahash per second on Dec. 11 per Glassnode, and hashrate fell 8% year on year in November, the first annual decline since 2021. US spot Bitcoin ETFs are still negative for December after $6.2B of outflows in November, and TD Cowen cut its end-2027 target 34.6% to about $104,000.</p><a class="read" href="https://www.investing.com/news/cryptocurrency-news/bitcoin-rebounds-above-47k-as-miner-distress-and-capital-outflows-weigh-5083282" target="_blank" rel="noopener noreferrer">Read at Investing.com</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">ETFs &amp; institutions</span><span class="meta">Cointelegraph · 11 Dec</span></div><h3>Goldman Sachs scraps Bitcoin income ETF after NEOS acquisition</h3><p>Goldman withdrew its Bitcoin Premium Income ETF filing on Dec. 10, eight days after closing its NEOS acquisition (up to $2.25B), giving no reason. NEOS&#x27;s Bitcoin funds have shrunk about 40% (roughly $626M) since late October and their payouts fell 31% to 47%. Goldman is also liquidating the Innovator-acquired QBF on Jan. 8, 2027.</p><a class="read" href="https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Hacks &amp; security</span><span class="meta">The Block · 12 Dec</span></div><h3>Ledger confirms Bitcoin app flaw affecting Taproot users</h3><p>Users who sent bitcoin from Taproot addresses on Ledger Bitcoin app versions older than 2.6.0 should move funds now; Galaxy Research estimates about 1,211 BTC (0.006% of supply) is exposed. The same newsletter reports a Washington judge ruled Coinbase&#x27;s staking service is not a securities offering and dismissed a $4M state fine. BitGo&#x27;s CEO said Bitcoin would recover quickly even from a dump of Satoshi&#x27;s coins.</p><a class="read" href="https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016" target="_blank" rel="noopener noreferrer">Read at The Block</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">Cointelegraph · 12 Dec</span></div><h3>ECB considers &#x27;cryptoagile&#x27; digital euro design</h3><p>The ECB board is reportedly looking at a digital euro architecture that lets cryptographic algorithms be swapped frequently and easily. The aim is protection against future threats such as quantum computing.</p><a class="read" href="https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Stablecoins</span><span class="meta">TheStreet · 11 Dec</span></div><h3>Anvil joins Mastercard&#x27;s crypto program alongside Circle and PayPal</h3><p>Anvil, an Ethereum protocol for fully collateralized letters of credit, joined Mastercard&#x27;s global effort to connect digital assets with card payments. Circle and PayPal are also in the program.</p><a class="read" href="https://www.thestreet.com/crypto/innovation/anvil-enters-mastercards-crypto-program-alongside-circle-and-paypal" target="_blank" rel="noopener noreferrer">Read at TheStreet</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Exchanges &amp; companies</span><span class="meta">Cointelegraph · 11 Dec</span></div><h3>Robinhood event contracts up 117% as crypto trading volume nearly halves</h3><p>Robinhood&#x27;s prediction-market volumes are rising as crypto trading slows, less than two years after the hub launched in March 2025. Crypto trading volume has nearly halved.</p><a class="read" href="https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Trump Media&#x27;s bitcoin lender can sell collateral without a margin call at 87% loan-to-value</h3><p>Reportedly already issued multiple margin calls on the loan.</p><div class="meta">Yahoo Finance · 11 Dec · summary only</div></li><li><h3>Blockchain.com gets full Nigerian SEC registration</h3><p>The exchange now holds full registration from Nigeria&#x27;s SEC.</p><div class="meta">CoinMarketCap · 11 Dec · summary only</div></li><li><h3>Maxwell: Bitcoin quantum migration could be ~20x slower without a P-521 option</h3><p>Bitcoin developer Gregory Maxwell weighs in on the post-quantum signature debate.</p><div class="meta">Crypto Briefing · 12 Dec · summary only</div></li><li><h3>Bitcoin holders move $30B from quantum-exposed addresses: Chainalysis</h3><p>Holders are shifting coins away from addresses at risk from future quantum computers.</p><div class="meta">Crypto Briefing · 12 Dec · summary only</div></li><li><h3>Crypto ETFs draw $527M as Bitcoin funds return to inflows</h3><p>Bitcoin funds flipped back to inflows after recent outflows.</p><div class="meta">Crypto News · 12 Dec · summary only</div></li><li><h3>US spot Ether ETFs see $3M in net outflows</h3><p>A small net outflow for the day.</p><div class="meta">bloomingbit · 12 Dec · summary only</div></li><li><h3>GameStop sells its entire Bitcoin stake</h3><p>Reportedly sold within 18 months of the initial purchase.</p><div class="meta">Briefs Finance · 12 Dec · summary only</div></li><li><h3>Coinbase shifts custodial bitcoin to new wallets</h3><p>On-chain movement of Coinbase custody holdings was reported.</p><div class="meta">Briefs Finance · 12 Dec · summary only</div></li><li><h3>Hyperliquid posts $107.3B weekly volume</h3><p>The derivatives venue recorded strong volume as crypto trades 24/7.</p><div class="meta">Briefs Finance · 12 Dec · summary only</div></li><li><h3>Strategy: Saylor and Le call selloff overdone</h3><p>Strategy executives argue the recent drop is excessive.</p><div class="meta">Finanztrends · 12 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
