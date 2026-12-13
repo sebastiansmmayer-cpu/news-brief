@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI startups brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Sunday, 13 December · Evening</div>
+  <h1>AI startups brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Hg invests about $330M in AI lending-software startup Setpoint.</span></li><li class="top"><span class="n">2</span><span>Runlayer raises $90M Series B for enterprise AI-agent control.</span></li><li class="top"><span class="n">3</span><span>Google reportedly pauses work with $20B data-labeler Mercor.</span></li><li class="top"><span class="n">4</span><span>Berlin&#x27;s Rematiq raises $23M Series A for medtech compliance AI.</span></li><li class="top"><span class="n">5</span><span>LatentWorlds raises $31M seed for physical-AI data infrastructure.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">FinTech Futures · 13 Dec</span></div><h3>Setpoint gets about $330M from Hg to take its lending AI to Europe</h3><p>Austin-based Setpoint sells AI software that automates verification for asset-backed finance; more than 230 customers use it. Hg, a London software investor, is making a roughly $330M growth investment, announced Dec 9, to fund European expansion, US growth and agentic features. No valuation was disclosed, and the deal is expected to close in Q1 2027.</p><a class="read" href="https://www.fintechfutures.com/venture-capital-funding/us-lendtech-setpoint-set-to-secure-330m-hg-investment-to-fuel-european-expansion" target="_blank" rel="noopener noreferrer">Read at FinTech Futures</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Agents &amp; tools</span><span class="meta">TechCrunch · 13 Dec</span></div><h3>Runlayer raises $90M Series B led by ICONIQ</h3><p>Runlayer sells security and governance software that sits between employees&#x27; AI apps and company systems, so security teams can see and limit what AI agents do. The $90M round, with Satya Nadella and Mustafa Suleyman among angels, brings total funding to $132M; an $850M valuation is reported but not confirmed. Annualised revenue reportedly passed $10M in October, and Microsoft&#x27;s Agent 365 is a rival.</p><a class="read" href="https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Trouble &amp; shutdowns</span><span class="meta">TechCrunch · 13 Dec</span></div><h3>Google reportedly pauses work with $20B data-labeling startup Mercor</h3><p>Mercor supplies expert-labeled training data to AI labs and is valued at $20B. Forbes reports, citing two sources, that Google, one of its largest customers, has paused work; neither company has confirmed it. The pause follows a dispute over Chinese customers, though one source said China was not the reason; Meta reportedly paused its contracts in April.</p><a class="read" href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Trouble &amp; shutdowns</span><span class="meta">36Kr · 13 Dec</span></div><h3>Star AI startup that raised three rounds folds after revenue fraud exposed</h3><p>36Kr reports that a high-profile AI startup that completed three financing rounds has folded after revenue fraud was exposed. The snippet names no further details.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-7">Europe</span><span class="meta">Tech Funding News · 13 Dec</span></div><h3>Rematiq raises $23M Series A for medtech regulatory AI</h3><p>Berlin-based Rematiq builds AI agents that check medical device specs against FDA and EU MDR/IVDR rules and draft technical documentation. Acton Capital and Karma Ventures co-led the round, with Project A participating; customers include Novartis and Siemens Healthineers.</p><a class="read" href="https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/" target="_blank" rel="noopener noreferrer">Read at Tech Funding News</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">Vertical AI</span><span class="meta">Pulse 2.0 · 13 Dec</span></div><h3>BostonGene raises $90M Series B-2 and launches tumor simulation engine</h3><p>BostonGene builds AI models of tumor and immune biology for oncology drug development. The $90M round was led by new investor GKCC, and it launched an engine that simulates how tumors respond to treatment. No outcome data has been released and no valuation was disclosed.</p><a class="read" href="https://pulse2.com/bostongene-secures-90-million-series-b-2-financing-and-launches-ai-biological-simulation-engine-for-oncology-drug-development/" target="_blank" rel="noopener noreferrer">Read at Pulse 2.0</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Europe</span><span class="meta">Tech Funding News · 13 Dec</span></div><h3>LatentWorlds raises $31M seed for physical-AI data infrastructure</h3><p>Swiss-Dutch LatentWorlds builds data infrastructure for robotics and autonomous vehicles, covering collection, datasets, training and evaluation. Northzone led the oversubscribed seed; no customers or revenue were disclosed.</p><a class="read" href="https://techfundingnews.com/latentworlds-31m-seed-robot-fleet-data-layer/" target="_blank" rel="noopener noreferrer">Read at Tech Funding News</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">Vertical AI</span><span class="meta">Defendify · 13 Dec</span></div><h3>Defendify raises $8M Series B for AI-powered cybersecurity</h3><p>Defendify sells a cybersecurity platform for smaller organizations, adding AI-driven risk assessment and threat detection. Advantage Capital led the round, bringing total funding to over $18M.</p><a class="read" href="https://www.defendify.com/newsroom/defendify-secures-series-b-to-bring-smarter-stronger-cybersecurity-to-more-organizations/" target="_blank" rel="noopener noreferrer">Read at Defendify</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Cyberstarts raises $460M across two opportunity funds for AI-era cybersecurity</h3><p>Israeli-linked venture firm Cyberstarts raised two opportunity funds to back cybersecurity companies in the AI era.</p><div class="meta">Pulse 2.0 · 13 Dec · summary only</div></li><li><h3>RapidCanvas brings $29M Series B to the Middle East</h3><p>US AI firm RapidCanvas raised a $29M Series B and plans expansion in the UAE and Saudi Arabia.</p><div class="meta">Khaleej Times · 13 Dec · summary only</div></li><li><h3>Nord Quantique extends Series A by $34M at $1.4B valuation</h3><p>Quantum startup Nord Quantique raised a $34M Series A extension for qubit-level error correction, total $64M.</p><div class="meta">BetaKit · 13 Dec · summary only</div></li><li><h3>Kairos Materials raises about $100M pre-Series A</h3><p>China-based Kairos Materials builds AI tools for materials discovery with lab experiments.</p><div class="meta">TechNode · 13 Dec · summary only</div></li><li><h3>21-year-old founder raises $47M for AI data-centre cooling</h3><p>A young founder raised $47M to tackle cooling for AI data centres.</p><div class="meta">Business Today · 13 Dec · summary only</div></li><li><h3>Beebop raises $20M to scale grid flexibility</h3><p>Beebop raised $20M to scale grid flexibility.</p><div class="meta">Briefs Finance · 13 Dec · summary only</div></li><li><h3>Kanematsu invests in South Korean autonomous-driving startup Autonomous A2Z</h3><p>Japan&#x27;s 137-year-old trading house Kanematsu made its first overseas investment, in Autonomous A2Z.</p><div class="meta">BigGo Finance · 13 Dec · summary only</div></li><li><h3>Magic reportedly rejects $10B valuation</h3><p>Coding-AI startup Magic is reported to have rejected a $10B valuation.</p><div class="meta">Tekedia · 13 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
