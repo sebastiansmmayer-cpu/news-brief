@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Sunday, 13 December · Evening</div>
+  <h1>AI brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>OpenAI launched GPT-6.3 Astra with video input and persistent mode.</span></li><li class="top"><span class="n">2</span><span>A latency test to keep Nvidia chips out of China is being discussed.</span></li><li class="top"><span class="n">3</span><span>Amodei says AI is unpredictable and leaders should be deeply concerned.</span></li><li class="top"><span class="n">4</span><span>US-China AI talks reportedly stalled before a Trump-Xi meeting.</span></li><li class="top"><span class="n">5</span><span>Microsoft&#x27;s president urged Congress to speed up AI rules.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Models</span><span class="meta">Fortune · 13 Dec</span></div><h3>OpenAI launches GPT-6.3 Astra as new ChatGPT flagship</h3><p>OpenAI released GPT-6.3 Astra on Dec 11 in ChatGPT, Codex and the API, with direct sound and video input and a &quot;persistent mode&quot; that can work on one request for hours. API pricing is unchanged from GPT-6.2 Astra ($8/$40 per million tokens) and paid plans get three times the usage. The safety card rates it Critical for cybersecurity, and the launch follows a lukewarm reception for GPT-6.2.</p><a class="read" href="https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/" target="_blank" rel="noopener noreferrer">Read at Fortune</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Chips &amp; trade</span><span class="meta">WSJ · 13 Dec</span></div><h3>The one-millisecond test designed to keep Nvidia AI chips out of China</h3><p>WSJ reports on a latency check that would verify a chip&#x27;s location from its round-trip time to a trusted server; one millisecond limits distance to roughly 100 km of fiber. The method is tied to the proposed Chip Security Act, and the Semiconductor Industry Association has called the bill&#x27;s tracking mandates untested and potentially infeasible.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">CNBC on MSN · 13 Dec</span></div><h3>Anthropic&#x27;s Amodei: AI is &#x27;unpredictable&#x27; and leaders should be deeply concerned</h3><p>Dario Amodei said people in the chip and software industries, such as Jensen Huang and Mark Zuckerberg, don&#x27;t understand the nature of AI systems. He called the technology unpredictable and said industry leaders need to be deeply concerned.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy</span><span class="meta">Bloomberg.com · 13 Dec</span></div><h3>Microsoft president urges Congress to move faster on AI rules</h3><p>Microsoft&#x27;s president called on Congress to speed up AI legislation, per Bloomberg. Details were not available in the feed.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy</span><span class="meta">Anadolu Ajansı · 13 Dec</span></div><h3>US-China AI dialogue reported at an impasse ahead of Trump-Xi meeting in Miami</h3><p>Anadolu reports that talks between the US and China on AI have stalled before a planned Trump-Xi meeting in Miami.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">Digital Trends · 13 Dec</span></div><h3>Ex-OpenAI and Anthropic researchers join forces to push for stricter AI regulation</h3><p>Digital Trends reports that former researchers from OpenAI and Anthropic are teaming up to lobby for tougher AI regulation.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-5">Money &amp; deals</span><span class="meta">BeInCrypto · 13 Dec</span></div><h3>SpaceX sales seen nearly quadrupling in 2027, ahead of Anthropic and Nvidia</h3><p>BeInCrypto reports a projection that SpaceX sales could nearly quadruple in 2027, with Anthropic and Nvidia also named in the comparison.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-6">Industry</span><span class="meta">24/7 Wall St. · 13 Dec</span></div><h3>Goldman Sachs may hire 10% fewer junior bankers as AI agents spread</h3><p>Goldman Sachs may hire about 10% fewer junior bankers, and its president said AI agents &quot;will be our robots&quot;.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy</span><span class="meta">PPC Land · 13 Dec</span></div><h3>NIST drops diversity and harmful-bias clauses from renamed AI framework</h3><p>PPC Land reports that NIST removed diversity and harmful-bias language from its renamed AI framework.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-1">Models</span><span class="meta">MarkTechPost · 13 Dec</span></div><h3>Aleph Alpha releases Bienenelfe-Mini, an 11.9B mixture-of-experts model</h3><p>The German lab released a mixture-of-experts model with 11.9B total and 0.65B active parameters, per MarkTechPost.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Meta AI chief taunts Mercor as Google pauses work</h3><p>Forbes reports a public jab from Meta&#x27;s AI chief at data-labeling firm Mercor while Google pauses work with it.</p><div class="meta">Forbes · 13 Dec · summary only</div></li><li><h3>AI sell-off puts Magnificent Seven spending under scrutiny, Meta most to prove</h3><p>Nasdaq says the AI sell-off is drawing scrutiny of big-tech spending, with Meta having the most to prove.</p><div class="meta">Nasdaq · 13 Dec · summary only</div></li><li><h3>AI Weekly: Anthropic&#x27;s 2.17x, OpenAI&#x27;s 9 of 9, Nvidia&#x27;s 10-Q</h3><p>FourWeekMBA&#x27;s weekly roundup touches Anthropic, OpenAI and Nvidia&#x27;s quarterly filing.</p><div class="meta">FourWeekMBA · 13 Dec · summary only</div></li><li><h3>Bavaria&#x27;s data watchdog puts AI agents on its 2027 audit list</h3><p>The Bavarian data protection authority plans to audit AI agents in 2027, per PPC Land.</p><div class="meta">PPC Land · 13 Dec · summary only</div></li><li><h3>AI agents are damaging live systems, businesses need stronger safeguards</h3><p>Digital Journal reports on AI agents causing damage to live systems and calls for stronger safeguards.</p><div class="meta">Digital Journal · 13 Dec · summary only</div></li><li><h3>Meta provides free AI glasses to blind veterans in El Paso</h3><p>KFOX reports Meta is giving AI glasses free to blind veterans in El Paso.</p><div class="meta">KFOX · 13 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
