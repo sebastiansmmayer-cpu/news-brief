@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Sunday, 13 December · Evening</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>EU states failed to agree on easing the 2035 combustion-engine ban; talks resume Dec 16.</span></li><li class="top"><span class="n">2</span><span>UK ministers reportedly near higher tariffs on Chinese EVs, possibly matching the EU&#x27;s top rate.</span></li><li class="top"><span class="n">3</span><span>Tesla&#x27;s FSD launched in China Dec 4; early crashes and violations were reported by testers.</span></li><li class="top"><span class="n">4</span><span>US defense bill would bar connected cars from 19 Chinese-linked brands from military bases.</span></li><li class="top"><span class="n">5</span><span>Tesla and SpaceX called off merger talks Dec 7 over valuation.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-7">Autonomous</span><span class="meta">SlashGear · 13 Dec</span></div><h3>Tesla&#x27;s Full Self-Driving launches in China, crashes reported within days</h3><p>Tesla began offering FSD in China on Dec 4 as a ¥64,000 (about $9,600) option. Testers posted footage of guardrail and pillar strikes, red-light and solid-line violations. None of the incidents has been independently confirmed by authorities. China classes the system as Level 2, so drivers remain legally responsible.</p><a class="read" href="https://www.slashgear.com/2344532/tesla-full-self-driving-china-launch-crashes/" target="_blank" rel="noopener noreferrer">Read at SlashGear</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">Stars and Stripes · 13 Dec</span></div><h3>US defense bill would bar Chinese-linked connected cars from military bases</h3><p>The fiscal 2027 defense bill would ban connected vehicles from 19 Chinese-linked automakers, including MG, Lotus and BYD, from US bases worldwide. The Pentagon would submit a plan by June 1 and publish a vehicle list by Oct 1. The bill still needs to pass both chambers.</p><a class="read" href="https://www.stripes.com/theaters/us/2026-12-09/chinese-car-ban-us-bases-23711286.html" target="_blank" rel="noopener noreferrer">Read at Stars and Stripes</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">TechCrunch · 13 Dec</span></div><h3>Tesla and SpaceX call off merger over valuation</h3><p>Tesla and SpaceX said on Dec 7 they ended merger talks after failing to agree on terms, mainly valuation. Reports say a deal could return later, possibly at a lower price. Tesla shares reportedly fell about 8% on the news.</p><a class="read" href="https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Autonomous</span><span class="meta">TechCrunch · 13 Dec</span></div><h3>TechCrunch Mobility: Rivian&#x27;s autonomy bet is starting to pay off</h3><p>TechCrunch&#x27;s weekly mobility newsletter leads with Rivian&#x27;s autonomy push, saying it is starting to pay off. It also covers the role AI is playing in transportation.</p><a class="read" href="https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">Yahoo · 13 Dec</span></div><h3>China battles Ford and GM over EVs</h3><p>A Yahoo report says Chinese automakers are challenging Ford and GM in electric vehicles. Only the headline was available, so details are not confirmed.</p><div class="nolink">No free link, summary only</div></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">electrive · 13 Dec</span></div><h3>EU states postpone decision on easing the 2035 combustion-engine ban</h3><p>EU member states failed to agree on loosening the 100% CO2 cut for new cars from 2035 at their Dec 9 meeting. The Irish presidency will try again on Dec 16, with disputes over &#x27;Made in Europe&#x27; origin rules and biofuel credits. Parliament&#x27;s environment committee backed an 87.5% target in November, and a plenary vote is expected in December.</p><a class="read" href="https://www.electrive.net/2026/12/10/entscheidung-verbrenner-aus-vertagt/" target="_blank" rel="noopener noreferrer">Read at electrive</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">Fleet News · 13 Dec</span></div><h3>UK ministers weigh big tariffs on Chinese cars</h3><p>The Times reports UK ministers are considering heavy tariffs on Chinese-built cars, which now pay only the standard 10% duty. Reports suggest the rate could match the EU&#x27;s top level of roughly 45%, tied to UK access to the EU&#x27;s &#x27;Made in Europe&#x27; scheme. The government says it has not put tariffs on Chinese EVs and no decision has been announced.</p><a class="read" href="https://www.fleetnews.co.uk/news/uk-weighs-chinese-car-tariffs-as-fleet-demand-for-evs-surges" target="_blank" rel="noopener noreferrer">Read at Fleet News</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Automotive News · 13 Dec</span></div><h3>Maserati&#x27;s cost-cutting plan: one &#x27;top hat&#x27;, two platforms</h3><p>Automotive News reports Maserati plans to cut costs by sharing a single upper body design across two platforms. The article is paywalled, so details are summary only.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">Oxford Mail · 13 Dec</span></div><h3>UK carmaker marks milestone under Chinese ownership</h3><p>Oxford Mail reports a UK carmaker has reached a significant milestone under Chinese ownership. Only the headline was available.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Neue Westfälische · 13 Dec</span></div><h3>Espelkamp company files for insolvency, 350 jobs affected</h3><p>A company in Espelkamp, Germany, has filed for insolvency, affecting 350 employees. The headline does not name the company or its sector, so any auto-industry link is unconfirmed.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>BYD tests four cold-soaked EVs at -22°F, charging in about 12 minutes</h3><p>BYD ran four EVs in -22°F cold and reports charging times of about 12 minutes.</p><div class="meta">Worldwide · Yahoo Autos · 13 Dec · summary only</div></li><li><h3>Maruti Suzuki flags possible production disruption after fire</h3><p>Maruti Suzuki warned of a potential production disruption after a fire incident.</p><div class="meta">Worldwide · Business Standard · 13 Dec · summary only</div></li><li><h3>Weekly wrap: Tata weighs Sanand expansion, JSW to be JSW MG&#x27;s largest shareholder</h3><p>Indian weekly wrap: Tata Motors weighs a Sanand expansion, JSW is to become JSW MG&#x27;s largest shareholder, and vehicle makers announce price increases.</p><div class="meta">Worldwide · Autocar Professional · 13 Dec · summary only</div></li><li><h3>BYD is coming for Ford and Toyota&#x27;s pickups</h3><p>Autoblog reports BYD is targeting the pickup segment held by Ford and Toyota.</p><div class="meta">Worldwide · Autoblog · 13 Dec · summary only</div></li><li><h3>Chinese EV makers deepen local supply chains in Thailand and Malaysia</h3><p>Chinese EV makers are strengthening local supply chains in Thailand and Malaysia.</p><div class="meta">Worldwide · Daily Independent · 13 Dec · summary only</div></li><li><h3>German auto suppliers in 2026: Continental up 10%, Schaeffler down 39%</h3><p>A year-end comparison of German suppliers: Continental is up 10% in 2026 and Schaeffler down 39%. Holding Continental&#x27;s tyre business and the Aumovio spin-off together is up about 1%.</p><div class="meta">Europe · AktienCheck.de · 13 Dec · summary only</div></li><li><h3>Volkswagen trades at 19 cents per euro of book equity</h3><p>AktienCheck lists six DAX stocks trading below book value; Volkswagen is at 19 cents per euro of equity.</p><div class="meta">Europe · AktienCheck.de · 13 Dec · summary only</div></li><li><h3>How BMW X-rays a complete Gen6 EV battery</h3><p>Driven Car Guide looks at how BMW X-rays a complete Gen6 EV battery.</p><div class="meta">Europe · Driven Car Guide · 13 Dec · summary only</div></li><li><h3>Monteverdi brand returns, possibly with an SUV</h3><p>A Swiss carmaker is reviving the Monteverdi brand, possibly with an SUV.</p><div class="meta">Europe · Blick · 13 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
