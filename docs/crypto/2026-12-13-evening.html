@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crypto brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Sunday, 13 December · Evening</div>
+  <h1>Crypto brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Bitcoin fell to a two-year low near $55,800 on quantum and AI encryption warnings.</span></li><li class="top"><span class="n">2</span><span>GameStop sold its entire 3,858 BTC treasury for $328.7M in fiscal Q3.</span></li><li class="top"><span class="n">3</span><span>Goldman Sachs withdrew its Bitcoin Premium Income ETF before launch.</span></li><li class="top"><span class="n">4</span><span>Maxine Waters is the House Democrats&#x27; pick to chair Financial Services, vowing Trump crypto scrutiny.</span></li><li class="top"><span class="n">5</span><span>Trump Media keeps moving bitcoin to Binance amid loan payments and a reported margin call.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-3">Bitcoin</span><span class="meta">BigGo Finance · 13 Dec</span></div><h3>Bitcoin hits two-year low on quantum and AI encryption warning</h3><p>Bitcoin dropped more than 8% to about $55,800, its lowest since September 2024, after an NSA warning that AI-company research could threaten existing encryption and calls from tech firms to move to post-quantum cryptography. Bitcoin and Ethereum sign transactions with the secp256k1 curve, and no attack on it has been demonstrated; Blockstream&#x27;s Adam Back and Binance say nothing has been broken. Ten Bitcoin developers proposed a new output type hiding public keys until spent, and Core developers call post-quantum signatures a top priority. Sources differ on exact prices.</p><a class="read" href="https://finance.biggo.com/news/41ecf41f-2206-49cd-8ad2-0769c933b813" target="_blank" rel="noopener noreferrer">Read at BigGo Finance</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">ETFs &amp; institutions</span><span class="meta">Yahoo Finance · 13 Dec</span></div><h3>GameStop confirms full Bitcoin exit: 3,858 BTC sold for $328.7M</h3><p>GameStop&#x27;s fiscal Q3 filing shows it sold about 3,858 BTC for $328.7 million and held no digital assets at October 31. It also delivered about 863.6 BTC to settle covered-call contracts, which produced a $67.4 million net loss for the quarter. The implied sale price is roughly $85,200 per coin against an estimated cost near $106,157 (calculated figures, not company disclosures), and no rationale was given.</p><a class="read" href="https://finance.yahoo.com/markets/crypto/articles/gamestop-confirms-full-bitcoin-exit-164437552.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Finance</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">Yahoo · 13 Dec</span></div><h3>Maxine Waters wins Democratic nod for Financial Services chair</h3><p>House Democrats picked Rep. Maxine Waters over Rep. Sean Casten 153-107 on December 10; the full House must ratify the post in January. Her first crypto priority is the Stop TRUMP in Crypto Act, aimed at the president&#x27;s crypto ventures including World Liberty Financial, plus subpoena-backed investigations. Waters opposed the 2025 CLARITY and GENIUS bills, so industry-backed legislation faces a harder path.</p><a class="read" href="https://www.yahoo.com/news/politics/articles/maxine-waters-wins-financial-services-091829974.html" target="_blank" rel="noopener noreferrer">Read at Yahoo</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Exchanges &amp; companies</span><span class="meta">Yahoo Finance · 13 Dec</span></div><h3>Why Does Trump Media Keep Sending Bitcoin to Binance?</h3><p>Hundreds of bitcoin are moving from a Trump Media wallet to Binance, an exchange the company never named as a lender, as large loan payments and a reported margin call coincide. The article asks whether the company is selling to cover debt.</p><a class="read" href="https://finance.yahoo.com/markets/crypto/articles/why-does-trump-media-keep-180148602.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Finance</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">ETFs &amp; institutions</span><span class="meta">Cryptonews · 13 Dec</span></div><h3>Goldman Sachs pulls Bitcoin income ETF before launch</h3><p>Goldman filed Form AW on December 10 to withdraw its Bitcoin Premium Income ETF, an options-based fund first filed in April and delayed seven times. The move came about a week after it closed a roughly $2.25B purchase of NEOS Investments, which runs similar funds. No reason was given, and outlets note it does not signal a wider exit from bitcoin ETFs.</p><a class="read" href="https://cryptonews.net/news/bitcoin/33885815/" target="_blank" rel="noopener noreferrer">Read at Cryptonews</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>South Korea clears KDAC to broker off-exchange crypto trades</h3><p>South Korea approved KDAC as the first provider of OTC crypto brokerage. It opens a regulated route for off-exchange trades.</p><div class="meta">The Defiant · 13 Dec · summary only</div></li><li><h3>Vitalik Buterin says he won&#x27;t sell ETH, expects Ethereum to survive AI cyberattacks</h3><p>Buterin said he is not selling his ETH and expects Ethereum to withstand AI-driven attacks, responding to the encryption fears hitting markets.</p><div class="meta">Crypto Briefing · 13 Dec · summary only</div></li><li><h3>Ether sinks 70% from record as Ethereum&#x27;s stablecoin share slips below half</h3><p>Ether is down 70% from its record, and Ethereum&#x27;s share of the stablecoin market has fallen below half.</p><div class="meta">BigGo Finance · 13 Dec · summary only</div></li><li><h3>Ledger widens key-flaw warning to seven more apps including Kaspa and Qtum</h3><p>Ledger extended its key-flaw warning to seven more apps, including Kaspa and Qtum. Holders of those assets may want to check the guidance.</p><div class="meta">Cryptonews · 13 Dec · summary only</div></li><li><h3>Kraken ends Bitcoin staking, putting Babylon under pressure</h3><p>Kraken is ending its Bitcoin staking offer, which puts pressure on the Babylon protocol.</p><div class="meta">Newsbit.de · 13 Dec · summary only</div></li><li><h3>Giant bitcoin miners are selling BTC</h3><p>Large bitcoin miners are selling BTC, with the piece comparing their holdings and production costs.</p><div class="meta">Cryptonews.net · 13 Dec · summary only</div></li><li><h3>Crypto exchanges publish billions in liquidations but not their own earnings</h3><p>Exchanges publish liquidation figures in the billions while their own earnings stay undisclosed.</p><div class="meta">CryptoSlate · 13 Dec · summary only</div></li><li><h3>If bitcoin&#x27;s cryptography is at risk, so is your bank&#x27;s</h3><p>CoinDesk argues that any weakness in bitcoin&#x27;s cryptography would also affect banks, which use similar systems.</p><div class="meta">CoinDesk · 13 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
