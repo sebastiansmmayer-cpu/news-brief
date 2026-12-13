@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Sunday, 13 December · Morning</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>China summoned GM and US carmakers over a bill banning Chinese connected vehicles.</span></li><li class="top"><span class="n">2</span><span>EU committee may vote Dec 15 on Tesla FSD approval across Europe.</span></li><li class="top"><span class="n">3</span><span>US accuses Korean carmakers of laundering Chinese parts amid tariff talks.</span></li><li class="top"><span class="n">4</span><span>Nissan to invest $1.4B in US plants for Rogue Hybrid and Xterra.</span></li><li class="top"><span class="n">5</span><span>German supplier Erwin Quarder files for insolvency, about 350 jobs at risk.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">CNBC · 13 Dec</span></div><h3>China summons GM and other US automakers over connected-vehicle bill</h3><p>China&#x27;s commerce ministry summoned GM and other US automakers on Dec 12 over the Connected Vehicle Security Act of 2026, which would bar Chinese-linked vehicles, software and hardware from the US until at least 2042. Beijing said it strongly opposes the bill and would take measures if necessary. The House passed it unanimously on Dec 9, but Sen. Rand Paul blocked fast-track Senate approval, so passage before Congress ends is uncertain.</p><a class="read" href="https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html" target="_blank" rel="noopener noreferrer">Read at CNBC</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">SBS News · 13 Dec</span></div><h3>US accuses South Korean automakers of &#x27;laundering&#x27; Chinese parts</h3><p>US Trade Representative Jamieson Greer said Korean carmakers route Chinese parts into US-bound cars under the US-Korea trade deal. This follows a Section 301 finding, with a proposed 15% tariff on Korea that could rise to 25%. Using Chinese parts is legal if origin rules are met, but analysts see the remarks as leverage.</p><a class="read" href="https://news.sbs.co.kr/english/article.do?news_id=N1008890551" target="_blank" rel="noopener noreferrer">Read at SBS News</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Yahoo Finance · 13 Dec</span></div><h3>Nissan to invest $1.4B in US plants for Rogue Hybrid and Xterra</h3><p>Nissan will split about $1.4B between Tennessee and Mississippi, adding about 1,500 jobs through 2030. The Rogue Hybrid is planned for Smyrna in summer 2028 and the revived Xterra for Canton in summer 2029.</p><a class="read" href="https://finance.yahoo.com/economy/policy/articles/nissan-invests-1-4b-u-125845340.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Finance</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Autonomous</span><span class="meta">The Korea Herald · 13 Dec</span></div><h3>Hyundai and Kia&#x27;s Shucle to launch Level 4 robotaxi in Seoul</h3><p>A free Level 4 robotaxi service starts Dec 15 in Seoul&#x27;s Sangam district with one vehicle, a safety operator in the front passenger seat, and booking via the Shucle app. Kakao T and Tmoney GO are to be added from January.</p><a class="read" href="https://www.koreaherald.com/article/10967838" target="_blank" rel="noopener noreferrer">Read at The Korea Herald</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">UkrMedia News · 13 Dec</span></div><h3>Japanese automakers standardise parts and turn to aluminum and BYD</h3><p>Japan&#x27;s industry body JAMA plans to standardise steel, recycled plastics and wiring across Toyota, Honda and Nissan, including aluminum wiring. BYD says it won a Toyota parts tender against Denso; Toyota has not confirmed.</p><a class="read" href="https://ukrmedia.news/en/world/japanese-automakers-standardize-parts-byd-denso/" target="_blank" rel="noopener noreferrer">Read at UkrMedia News</a></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">Yahoo Finance · 13 Dec</span></div><h3>EU to vote on Tesla FSD approval on Dec 15</h3><p>The EU technical committee on motor vehicles meets Dec 15 with a possible vote on authorising Tesla&#x27;s FSD (Supervised) EU-wide, building on the Dutch approval. Germany&#x27;s transport minister reportedly sees a good chance of consensus and France says it will vote yes. Approval needs a qualified majority, and a rejection could invalidate national approvals already granted.</p><a class="read" href="https://finance.yahoo.com/markets/stocks/articles/musk-tesla-superhuman-vision-eu-153315410.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Finance</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Newslocker · 13 Dec</span></div><h3>Audi staff react to new savings plans</h3><p>Employees say there are no &#x27;cool models&#x27; left after Audi announced another round of job and pay cuts. One outlet reports 12,500 further job losses on top of 7,500 already underway; this is not confirmed in the sources reviewed. The works council has sharply criticised the plan.</p><a class="read" href="https://www.newslocker.com/de-de/region/neuburg-an-der-donau/es-gibt-keine-coolen-modelle-mehr-das-sagen-mitarbeitende-nach-den-neuen-sparplnen-bei-audi/" target="_blank" rel="noopener noreferrer">Read at Newslocker</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">t-online · 13 Dec</span></div><h3>German auto supplier Erwin Quarder files for insolvency</h3><p>Erwin Quarder Systemtechnik of Espelkamp filed for insolvency in self-administration; a court ordered preliminary proceedings on Dec 9. Around 350 jobs at the main site are affected and production continues. Weak demand and cancelled projects are cited.</p><a class="read" href="https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101573006/insolvenz-naechster-autozulieferer-aus-deutschland-insolvent-.html" target="_blank" rel="noopener noreferrer">Read at t-online</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">TÜV · 13 Dec</span></div><h3>Tesla Model Y last of 109 in TÜV Report 2027</h3><p>The Model Y has the worst defect rate in the 2-3 year age group at 18.5%, up from 17.3%. Suspension joints and brake discs are the main issues. The report covers defects found at inspections, not overall reliability.</p><a class="read" href="https://tuv.com/de-en/newsroom/press-releases/press-releases-2026/tuev-report-2027-2" target="_blank" rel="noopener noreferrer">Read at TÜV</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Prague Daily · 13 Dec</span></div><h3>Hyundai to invest about CZK 20 billion in Nošovice plant</h3><p>Hyundai plans about EUR 820 million over 2027–2030 to modernise its Czech plant for new EV generations. The plant makes about a fifth of Czech cars, with output down to around 252,000 expected this year. The Czech minister said no state incentives are included.</p><a class="read" href="https://www.praguedaily.news/2026/12/13/hyundai-to-invest-czk-20-billion-in-modernising-its-plant-in-nosovice/" target="_blank" rel="noopener noreferrer">Read at Prague Daily</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Rivian CEO sets 2031 autonomy deadline for carmakers</h3><p>Rivian&#x27;s CEO says carmakers must reach autonomy by 2031. Reported by multiple outlets.</p><div class="meta">Worldwide · Demokratis · 12 Dec · summary only</div></li><li><h3>Rivian&#x27;s $50 point-to-point driving assistance</h3><p>Rivian is offering paid point-to-point driver assistance, seen as a challenge to Tesla&#x27;s FSD.</p><div class="meta">Worldwide · CleanTechnica · 13 Dec · summary only</div></li><li><h3>Chinese carmakers offer year-end incentives up to 20% of price</h3><p>Year-end discounts of up to 20% point to continued price pressure in China.</p><div class="meta">Worldwide · Wisevoter · 13 Dec · summary only</div></li><li><h3>Korea presses Tesla on FSD as 183,407 China-made cars wait</h3><p>Korean regulators are pressing Tesla on FSD while many China-made cars await approval.</p><div class="meta">Worldwide · shattered.io · 13 Dec · summary only</div></li><li><h3>Volkswagen weighs CNG entry in India, plans compact SUV for 2027</h3><p>VW is considering CNG models in India before pushing EVs and plans a new compact SUV for 2027.</p><div class="meta">Worldwide · The Economic Times · 13 Dec · summary only</div></li><li><h3>Hyundai and Kia India sales top 900,000 for first time</h3><p>Annual sales in India passed 900,000 units for the first time, showing growth in a key market.</p><div class="meta">Worldwide · The Korea Herald · 13 Dec · summary only</div></li><li><h3>Auto slump gives defense sector a hiring boost</h3><p>Defense firms are hiring from the struggling auto industry, a sign of the job shift in manufacturing.</p><div class="meta">Europe · CNBC · 13 Dec · summary only</div></li><li><h3>Why China&#x27;s electric cars are so popular in Europe</h3><p>Explainer on the appeal of Chinese EVs in Europe, relevant to the EU-China trade debate.</p><div class="meta">Europe · eKathimerini · 13 Dec · summary only</div></li><li><h3>China has taken over the global auto industry; India risks being left behind</h3><p>Opinion-style analysis of China&#x27;s dominance and the implications for India.</p><div class="meta">Worldwide · ThePrint · 13 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
