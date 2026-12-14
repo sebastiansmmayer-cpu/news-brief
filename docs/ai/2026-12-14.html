@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Monday, 14 December · Morning</div>
+  <h1>AI brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>OpenAI launched GPT-6.3 Astra with audio-video perception and a 24-hour Persistent mode.</span></li><li class="top"><span class="n">2</span><span>Amodei told 60 Minutes Anthropic doesn&#x27;t fully understand how its models work.</span></li><li class="top"><span class="n">3</span><span>Albanese urged human control of AI after meeting OpenAI, Anthropic and Google CEOs.</span></li><li class="top"><span class="n">4</span><span>No US state yet mandates an AI kill switch; California only seeks recommendations.</span></li><li class="top"><span class="n">5</span><span>A Meta outage hit Instagram, WhatsApp, Facebook and Muse for tens of thousands of users.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Models</span><span class="meta">VentureBeat · 14 Dec</span></div><h3>OpenAI launches GPT-6.3 Astra as new ChatGPT flagship</h3><p>OpenAI released GPT-6.3 Astra on Dec 11 for ChatGPT and Codex, and in the API at unchanged pricing of $8 input and $40 output per million tokens. It is the first Astra model to perceive audio and video natively, and adds a Persistent mode for long autonomous runs of up to about 24 hours. OpenAI claims it beats rivals on most coding and professional-work benchmarks, though Claude Fable 5.2 still scores slightly higher on some; it follows the poorly received GPT-6.2 Astra.</p><a class="read" href="https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode" target="_blank" rel="noopener noreferrer">Read at VentureBeat</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">CBS News · 14 Dec</span></div><h3>Anthropic CEO tells 60 Minutes &#x27;we don&#x27;t know how&#x27; AI models work</h3><p>Dario Amodei said on CBS&#x27;s 60 Minutes that Anthropic does not fully understand how its models work internally, likening training to growing a plant rather than designing a bridge. He put the extinction risk from AI at &#x27;much lower&#x27; than the 10% figure cited by a former Anthropic researcher, and said no current Anthropic model is too dangerous to release. He also described AI as already speeding up the building of newer models.</p><a class="read" href="https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/" target="_blank" rel="noopener noreferrer">Read at CBS News</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy</span><span class="meta">ABC News (Australia) · 14 Dec</span></div><h3>Albanese urges human control of AI after talks with OpenAI, Anthropic and Google chiefs</h3><p>Australian PM Anthony Albanese met the heads of OpenAI, Anthropic and Google, stressing human control and transparency and seeking frontier-model access to defend against a wave of cyberattacks. The Greens called for a ban on recursive self-improvement; the government plans to legislate AI standards in 2027. Reports differ on whether the talks were joint or one-on-one.</p><a class="read" href="https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640" target="_blank" rel="noopener noreferrer">Read at ABC News (Australia)</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy</span><span class="meta">DEV Community · 14 Dec</span></div><h3>US states have moved on AI &#x27;kill switches&#x27;, but none is in force</h3><p>No US state law yet requires an AI kill switch: California&#x27;s SB 1047 was vetoed and SB 53 replaced it with reporting duties. A California executive order only asks for recommendations, and New York&#x27;s RAISE Act covers incident reporting. A federal AI Kill Switch Act remains a bill.</p><a class="read" href="https://dev.to/dan_lumatic/three-states-moved-on-ai-kill-switches-none-works-yet-4ab9" target="_blank" rel="noopener noreferrer">Read at DEV Community</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Industry</span><span class="meta">Android Authority · 14 Dec</span></div><h3>Meta&#x27;s Instagram, Facebook, WhatsApp and Muse AI agent hit by outage</h3><p>Downdetector showed more than 32,900 US reports for Instagram at the Sunday-night peak, with Facebook near 8,000 and WhatsApp above 3,100; users also reported problems outside the US. Meta&#x27;s Muse AI agent and parts of the WhatsApp Business Platform were affected. Meta had not given a cause at the time of reporting.</p><a class="read" href="https://www.androidauthority.com/whatsapp-instagram-facebook-down-outage-3745902/" target="_blank" rel="noopener noreferrer">Read at Android Authority</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Automotive</span><span class="meta">Autocar Professional · 14 Dec</span></div><h3>Polestar becomes first carmaker on Meta&#x27;s Muse AI agent</h3><p>Polestar is the first car brand to join Meta&#x27;s Muse as a connector partner, live Dec 11 in Sweden, Norway, Denmark and the UK. Users can chat with Muse to explore configurations and book test drives. Polestar gave no timeline for other markets.</p><a class="read" href="https://www.autocarpro.in/news/polestar-partners-with-metas-muse-ai-agent-in-four-markets-136557" target="_blank" rel="noopener noreferrer">Read at Autocar Professional</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>OpenAI eyes Telangana for major AI data centre push</h3><p>OpenAI is reportedly looking at Telangana for AI computing and data-centre investment, with a Davos meeting planned.</p><div class="meta">Analytics India Magazine · 14 Dec · summary only</div></li><li><h3>Anthropic survey of nearly 500,000 people on which tasks they won&#x27;t entrust to AI</h3><p>Anthropic surveyed nearly 500,000 respondents worldwide about work, friendship and art tasks they are unwilling to hand to AI.</p><div class="meta">36Kr · 14 Dec · summary only</div></li><li><h3>Amodei says AI models found longstanding weaknesses in cryptography</h3><p>Amodei said AI models have found long-standing weaknesses in cryptography, per coverage of his interview.</p><div class="meta">Crypto Briefing · 14 Dec · summary only</div></li><li><h3>Anthropic gains more OpenAI staff than it loses, 87 vs 38</h3><p>An analysis says Anthropic is the only lab that takes in more OpenAI staff than it sends back, 87 versus 38.</p><div class="meta">FourWeekMBA · 14 Dec · summary only</div></li><li><h3>Amodei warns China could use AI for mass surveillance</h3><p>Amodei warned in his interview that China could use AI for mass surveillance.</p><div class="meta">Crypto Briefing · 14 Dec · summary only</div></li><li><h3>CITIC Securities: OpenAI&#x27;s new model reaches robotics use cases</h3><p>CITIC Securities says OpenAI&#x27;s new model is landing in robotics scenarios and sees the physical-AI supply chain entering an allocation window.</p><div class="meta">BigGo Finance · 14 Dec · summary only</div></li><li><h3>Meta&#x27;s Muse is failing to hold user attention</h3><p>Social Media Today reports that Meta&#x27;s Muse AI agent is struggling to retain user attention.</p><div class="meta">Social Media Today · 14 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
