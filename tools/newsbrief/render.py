@@ -64,6 +64,15 @@ def _meta(it: dict) -> str:
     return " · ".join(x for x in (escape(it.get("source", "")), _short_date(it.get("published", ""))) if x)
 
 
+def _about(it: dict) -> str:
+    """Optional "who is this" box: [{"name", "what"}], one line per company named for the first time."""
+    rows = [a for a in (it.get("about") or []) if isinstance(a, dict) and a.get("name") and a.get("what")]
+    if not rows:
+        return ""
+    lines = "".join(f'<div><b>{escape(a["name"])}</b> · {escape(a["what"])}</div>' for a in rows)
+    return f'<div class="about">{lines}</div>'
+
+
 def _item(topic: Topic, it: dict) -> str:
     title = escape(it.get("title", ""))
     url = _safe_url(it.get("url"))
@@ -75,14 +84,14 @@ def _item(topic: Topic, it: dict) -> str:
     else:
         foot = '<div class="nolink">No free link, summary only</div>'
     return (f'<li class="card"><div class="top-row">{chip}<span class="meta">{_meta(it)}</span></div>'
-            f'<h3>{title}</h3><p>{escape(it.get("summary", ""))}</p>{foot}</li>')
+            f'<h3>{title}</h3>{_about(it)}<p>{escape(it.get("summary", ""))}</p>{foot}</li>')
 
 
 def _more(it: dict, show_section: bool = False) -> str:
     title = escape(it.get("title", ""))
     url = _safe_url(it.get("url"))
     head = f'<a href="{escape(url)}" target="_blank" rel="noopener noreferrer">{title}</a>' if url else title
-    return (f'<li><h3>{head}</h3><p>{escape(it.get("summary", ""))}</p>'
+    return (f'<li><h3>{head}</h3>{_about(it)}<p>{escape(it.get("summary", ""))}</p>'
             f'<div class="meta">{escape(it.get("section", "")) + " · " if show_section and it.get("section") else ""}'
             f'{_meta(it)}{"" if url else " · summary only"}</div></li>')
 

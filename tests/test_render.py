@@ -125,3 +125,15 @@ def test_render_sections_in_topic_order():
 
 def test_render_no_section_headers_without_sections():
     assert 'class="section-h"' not in full([item(section="Europe")])
+
+
+def test_render_about_box_for_main_and_more():
+    about = [{"name": "Mistral", "what": "builds open LLMs <b>for</b> companies (Paris)"}]
+    h = render_brief(T, {"tldr": ["t"], "items": [item(about=about)],
+                         "more": [item(title="Other", url="https://a.com/2", about=about)]}, "2026-12-04", TPL)
+    assert h.count('class="about"') == 2
+    assert "<b>Mistral</b>" in h and "&lt;b&gt;for&lt;/b&gt;" in h
+
+
+def test_render_no_about_box_without_field():
+    assert 'class="about"' not in page([item()])
