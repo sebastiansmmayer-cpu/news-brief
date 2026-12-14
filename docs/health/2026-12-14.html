@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Health brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Monday, 14 December · Morning</div>
+  <h1>Health brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Diet quality matters more than food processing for heart health, Harvard says.</span></li><li class="top"><span class="n">2</span><span>Creatine gave 64 middle-aged adults about 2.4 lb more lean tissue without exercise.</span></li><li class="top"><span class="n">3</span><span>Twice-weekly moderate lifting rebuilt muscle in women aged 38 to 50.</span></li><li class="top"><span class="n">4</span><span>Massey trial: collagen did not beat placebo for knee pain or function.</span></li><li class="top"><span class="n">5</span><span>Small UK pilot: some GLP-1 drug users ate under 800 kcal daily.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">Harvard T.H. Chan School of Public Health · 13 Dec</span></div><h3>Diet quality matters more than food processing for heart health</h3><p>Harvard researchers report that overall diet quality, regardless of how processed the foods are, is linked with better health outcomes. Coverage says a healthy diet that includes certain ultra-processed foods was linked to lower heart disease risk. This is an observational association; the summary-only coverage gave no study size here. In practice it suggests judging the whole diet rather than avoiding every processed item.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-3">Supplements</span><span class="meta">ScienceDaily · 14 Dec</span></div><h3>Creatine may build muscle even without exercise</h3><p>A 12-week randomized trial of 64 adults aged 45 to 65 found creatine users gained about 2.4 lb of lean tissue even without exercising, though some of that may be water. Creatine did not improve aerobic capacity beyond exercise alone. Those who also exercised saw larger gains and lost the most body fat, so it is a small study that supports pairing creatine with training.</p><a class="read" href="https://www.sciencedaily.com/releases/2026/12/261212222006.htm" target="_blank" rel="noopener noreferrer">Read at ScienceDaily</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Training &amp; muscle</span><span class="meta">News Minimalist · 14 Dec</span></div><h3>How much women need to lift during perimenopause</h3><p>A UNSW study reported that women aged 38 to 50 regained over 1 kg of lean muscle in 12 weeks with machine-based training twice a week, without training to failure. Moderate resistance training was enough, contradicting claims that heavy lifting is required. This comes from a news summary, so exact figures are unchecked against the paper.</p><a class="read" href="https://www.newsminimalist.com/articles/moderate-strength-training-builds-muscle-in-perimenopause-study-finds-aa6c3149" target="_blank" rel="noopener noreferrer">Read at News Minimalist</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Supplements</span><span class="meta">Massey University · 14 Dec</span></div><h3>Getting beneath the surface of collagen supplements</h3><p>Massey University&#x27;s CHAMP trial randomized people to collagen, milk protein or placebo daily for 4 months. Hydrolysed collagen was not better than the others at reducing knee pain, and no supplement improved physical function or cartilage breakdown markers. Researchers say more work is needed on skin effects.</p><a class="read" href="https://www.massey.ac.nz/about/news/getting-beneath-the-surface-of-collagen-supplements/" target="_blank" rel="noopener noreferrer">Read at Massey University</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">HealthDay / US News · 14 Dec</span></div><h3>Weight-loss drug users may eat under 800 calories a day</h3><p>A small UK pilot in BMJ Nutrition, Prevention &amp; Health followed 14 people on GLP-1 drugs; three averaged under 800 kcal a day and the group averaged about 58.5% of estimated needs. More than three-quarters fell short on fiber and vitamin D, though protein was adequate. It is observational, so it shows nutrient tracking matters rather than how common this is.</p><a class="read" href="https://www.usnews.com/news/health-news/articles/2026-11-18/could-weight-loss-drugs-leave-you-short-on-essential-nutrients" target="_blank" rel="noopener noreferrer">Read at HealthDay / US News</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Mental health</span><span class="meta">PsyPost · 13 Dec</span></div><h3>Touching grass may lower blood pressure and anxiety</h3><p>In a small crossover study, young women who rested their hands on grass relaxed more than those touching wood, mainly with lower diastolic pressure. Systolic pressure and pulse did not change. The sample was about 44 college students, so results are preliminary.</p><a class="read" href="https://www.psypost.org/touching-grass-may-lower-blood-pressure-and-reduce-anxiety-in-young-adults/" target="_blank" rel="noopener noreferrer">Read at PsyPost</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Longevity</span><span class="meta">Neuroscience News · 14 Dec</span></div><h3>Walnuts the only nut linked to healthy aging</h3><p>In Nurses&#x27; Health Study data on about 34,000 women, walnuts were the only nut tied to better odds of healthy aging after adjustment. Two or more servings a week meant 20% higher odds (OR 1.20, CI 1.00-1.44). It is observational and does not show walnuts beat other nuts.</p><a class="read" href="https://neurosciencenews.com/walnuts-health-longevity-15785/" target="_blank" rel="noopener noreferrer">Read at Neuroscience News</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Keto can cut weight but may carry health costs</h3><p>Report says a keto diet can help people lose weight but may harm health in other ways. Details were not available beyond the headline.</p><div class="meta">Genetic Literacy Project · 14 Dec · summary only</div></li><li><h3>Popular weight-loss drugs may hide a dangerous side effect</h3><p>Scientists reportedly warn that popular weight-loss drugs may conceal a dangerous side effect. Details were not in the snippet.</p><div class="meta">UNN · 14 Dec · summary only</div></li><li><h3>Jennifer Lopez&#x27;s 3-day strength routine</h3><p>The article describes the 3-day strength routine the singer uses to stay consistent. It is a lifestyle piece rather than new research.</p><div class="meta">Women&#x27;s Health · 14 Dec · summary only</div></li><li><h3>Runners may be less likely to need knee replacement</h3><p>Knee replacements are rising, but runners may be less likely to need one. Could be of interest for long-term joint health.</p><div class="meta">Runner&#x27;s World · 13 Dec · summary only</div></li><li><h3>Menopause skincare trend raises dermatologists&#x27; questions</h3><p>Dermatologists are questioning a menopause skincare trend. Of interest for skincare science.</p><div class="meta">News.com.au · 13 Dec · summary only</div></li><li><h3>Heart disease prevention should start in childhood, new guidelines say</h3><p>New guidelines say heart disease prevention should begin in childhood.</p><div class="meta">The News International · 13 Dec · summary only</div></li><li><h3>A million TikTok videos and eating disorder risk</h3><p>A study analyzed a million TikTok videos for what they reveal about eating disorder risk.</p><div class="meta">News-Medical · 14 Dec · summary only</div></li><li><h3>Perimenopause symptoms may start earlier, study says</h3><p>A study suggests symptoms like hot flashes may begin earlier in perimenopause than assumed.</p><div class="meta">Healthline · 13 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
