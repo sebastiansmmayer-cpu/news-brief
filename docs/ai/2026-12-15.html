@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Tuesday, 15 December · Morning</div>
+  <h1>AI brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>UK orders Meta to keep rival AI agents on WhatsApp pending probe.</span></li><li class="top"><span class="n">2</span><span>OpenAI launches Skydive, real-time Mac control in ChatGPT.</span></li><li class="top"><span class="n">3</span><span>Florida subpoenas Meta over Muse, joining multistate privacy probe.</span></li><li class="top"><span class="n">4</span><span>Google launches free Gemini Agent to rival Meta&#x27;s Muse.</span></li><li class="top"><span class="n">5</span><span>Publishers say Meta planned to scan millions of books for AI training.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">Reuters · 15 Dec</span></div><h3>UK watchdog orders Meta to keep rival AI agents on WhatsApp</h3><p>The UK Competition and Markets Authority imposed interim measures on 14 December requiring Meta to keep third-party AI assistants working on WhatsApp on terms no less favourable than those of 8 December, while it investigates possible abuse of dominance. Meta was due to cut rival agents off from 14 December and says there is no reason for the CMA to intervene over its Muse agent. The CMA says the order does not prejudge the outcome; the European Commission ordered similar access in June.</p><a class="read" href="https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures" target="_blank" rel="noopener noreferrer">Read at Reuters</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Models</span><span class="meta">SiliconANGLE · 15 Dec</span></div><h3>OpenAI launches Skydive, real-time Mac control in ChatGPT</h3><p>Skydive, a new ChatGPT desktop mode for macOS, streams live video of the screen to the model so it can click, type and navigate apps by voice or text. OpenAI says it is 17x faster than screenshot-based computer use on the Default tier and 26x on the Fastest tier. It rolls out to Pro users outside the EEA, UK and Switzerland and to Business Premium worldwide, with a pause before sensitive actions and mouse input always taking priority.</p><a class="read" href="https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/" target="_blank" rel="noopener noreferrer">Read at SiliconANGLE</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">Reuters · 14 Dec</span></div><h3>Florida subpoenas Meta over Muse AI agent privacy</h3><p>Florida&#x27;s attorney general subpoenaed Meta on 14 December, joining a multistate probe over its Muse AI agent that Montana launched in November. The office is examining consumer-protection and Digital Bill of Rights compliance, including allegations that Muse profiles users and contacts and reads private texts without clear permission. Meta says it hardened Muse through red teaming and a bug bounty, and the subpoena is not a finding of wrongdoing.</p><a class="read" href="https://ca.finance.yahoo.com/news/florida-joins-states-investigating-metas-230735196.html" target="_blank" rel="noopener noreferrer">Read at Reuters</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Industry</span><span class="meta">TechCrunch · 14 Dec</span></div><h3>Google launches Gemini Agent to rival Meta&#x27;s Muse</h3><p>Google added an &quot;Agent&quot; tab to Gemini that connects to Gmail, Calendar and Drive and can research products, place orders and handle email. It is free and rolling out in the US, Canada, Australia and South Korea. Coverage notes Meta says Muse passed 35 million downloads, and that Google has not detailed what data the agent stores.</p><a class="read" href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">The Verge · 14 Dec</span></div><h3>Publishers say Meta planned to scan millions of books to train AI</h3><p>Publishers say Meta planned to buy millions of physical books and run them through industrial scanners to train its AI models. The aim was reportedly to avoid piracy concerns, though scanning could destroy the copies.</p><a class="read" href="https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning" target="_blank" rel="noopener noreferrer">Read at The Verge</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy</span><span class="meta">Yahoo News · 14 Dec</span></div><h3>Anthropic employees gave $1.1M+ to Congress, incl. most senators who questioned Nvidia&#x27;s CEO</h3><p>Federal filings show 19 of the 23 senators who questioned Nvidia CEO Jensen Huang last week received campaign money from people at rival Anthropic. Donations total more than $1.1M.</p><a class="read" href="https://www.yahoo.com/news/politics/articles/anthropic-employees-donated-more-1-233134264.html" target="_blank" rel="noopener noreferrer">Read at Yahoo News</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">Newsweek · 14 Dec</span></div><h3>Amodei lowers his estimate of AI wiping out humanity</h3><p>Anthropic CEO Dario Amodei says the odds of AI wiping out humanity are lower than feared, while pressing the Trump administration on AI safety.</p><a class="read" href="https://www.newsweek.com/anthropic-ceo-dario-amodei-ai-wipeout-humanity-12821869" target="_blank" rel="noopener noreferrer">Read at Newsweek</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Microsoft president calls for AI regulation</h3><p>Microsoft&#x27;s president called for regulation of artificial intelligence.</p><div class="meta">KEYE · 15 Dec · summary only</div></li><li><h3>Hawley to introduce bill banning AI technology exports to China</h3><p>Sen. Josh Hawley is introducing legislation to ban exports of AI technology to China.</p><div class="meta">KMOV · 15 Dec · summary only</div></li><li><h3>OpenAI won&#x27;t show its Jony Ive device in 2026</h3><p>Digital Trends reports OpenAI will not show its Jony Ive-designed AI gadget in 2026, and Sam Altman is bracing for leaks.</p><div class="meta">Digital Trends · 15 Dec · summary only</div></li><li><h3>Wall Street bets on Anthropic widening its AI lead</h3><p>Axios reports investors expect Anthropic to extend its lead in AI.</p><div class="meta">Axios · 15 Dec · summary only</div></li><li><h3>298 cryptographers ask Anthropic to ease code-breaking ban</h3><p>A group of 298 cryptographers is asking Anthropic to ease its restriction on code-breaking use.</p><div class="meta">FourWeekMBA · 15 Dec · summary only</div></li><li><h3>Meta uses AI to find privacy bugs in its own code</h3><p>Meta is applying AI to its own code to hunt privacy bugs, reportedly with a 76% hit rate.</p><div class="meta">PPC Land · 15 Dec · summary only</div></li><li><h3>Meta cuts AI agent Instinct off WhatsApp in most of the world</h3><p>Meta has cut the Instinct AI agent off WhatsApp in most regions.</p><div class="meta">PPC Land · 15 Dec · summary only</div></li><li><h3>Meta rolls out Muse in Korea with paid tiers</h3><p>Meta launched its Muse AI agent in South Korea with paid tiers starting at 29,000 won.</p><div class="meta">Retail News Asia · 15 Dec · summary only</div></li><li><h3>John Lewis partners with OpenAI on AI shopping tools</h3><p>UK retailer John Lewis is launching AI-powered shopping tools with OpenAI.</p><div class="meta">Global Cosmetics News · 15 Dec · summary only</div></li><li><h3><a href="https://www.msn.com/en-us/news/other/trump-accounts-get-boost-from-anthropic-co-founder-how-it-impacts-kids/ar-AA2jxPta" target="_blank" rel="noopener noreferrer">Anthropic co-founder Tom Brown to donate shares to Trump accounts</a></h3><p>Tom Brown announced he will donate shares of his personal Anthropic stock to Trump accounts for children.</p><div class="meta">Newsweek on MSN · 14 Dec</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
