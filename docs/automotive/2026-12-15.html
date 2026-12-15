@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Tuesday, 15 December · Morning</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Stellantis idles North American plants to cut inventory and costs.</span></li><li class="top"><span class="n">2</span><span>Bombay court rejects VW&#x27;s challenge to a $1.4bn customs demand.</span></li><li class="top"><span class="n">3</span><span>EU pushes a 75% local-parts rule for &#x27;Made in Europe&#x27; cars.</span></li><li class="top"><span class="n">4</span><span>VW and IG Metall resume pay talks; warning strikes possible in January.</span></li><li class="top"><span class="n">5</span><span>Tesla gains 5% on FSD expansion despite SpaceX merger collapse.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">CNBC · 14 Dec</span></div><h3>Stellantis idles North American plants to cut inventory</h3><p>Stellantis plans to idle assembly plants across North America for varying periods, with cuts reported at nine plants. The aim is to lower inventories and costs. Its shares fell on the news.</p><a class="read" href="https://www.msn.com/en-us/autos/general/stellantis-stock-falls-as-automaker-cuts-north-american-production-to-reduce-inventories-costs/ar-AA2jwrDJ" target="_blank" rel="noopener noreferrer">Read at CNBC</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">ANI · 14 Dec</span></div><h3>Indian court rejects VW&#x27;s challenge to $1.4bn customs demand</h3><p>The Bombay High Court dismissed Skoda Auto Volkswagen India&#x27;s petition against a customs demand of about $1.4 billion (₹11,526 crore, roughly $1.2bn at current rates). Customs alleges car kits were imported as parts to pay lower duty, covering about 33,000 shipments from 2012 to 2024. The court did not rule on the merits and gave six weeks to appeal to the Supreme Court; VW denies the allegation.</p><a class="read" href="https://www.aninews.in/news/business/bombay-hc-dismisses-volkswagen-india-plea-against-usd-14-billion-customs-duty-demand20261214135942/" target="_blank" rel="noopener noreferrer">Read at ANI</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Autonomous</span><span class="meta">Yahoo Finance · 15 Dec</span></div><h3>Tesla rallies 5% on FSD expansion; Musk says AI4 cars can be robotaxis</h3><p>Tesla rose about 5% after announcing FSD (Supervised) for Chile, Colombia, Uruguay and Argentina and adding China to monthly FSD subscriptions. Musk wrote on X that all AI4 cars are capable of being robotaxis, a claim not independently verified. The stock had fallen about 15% in five sessions after SpaceX merger talks collapsed.</p><a class="read" href="https://finance.yahoo.com/markets/stocks/articles/tesla-soars-5-fsd-expansion-194657218.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Finance</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Launches</span><span class="meta">The Japan Times · 14 Dec</span></div><h3>Nissan unveils revamped Skyline as it seeks a turnaround</h3><p>Nissan debuted a revamped Skyline sports sedan. The company hopes the model can help it recover from its worst financial crisis in decades.</p><a class="read" href="https://www.japantimes.co.jp/business/2026/12/15/companies/nissan-new-skyline-unveiling/" target="_blank" rel="noopener noreferrer">Read at The Japan Times</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">Law Commentary · 15 Dec</span></div><h3>Ford faces five class actions over carbon monoxide recall</h3><p>Five class actions have been filed against Ford over a recall linked to carbon monoxide risk, described as deadly. Summary only; no free link found.</p><div class="nolink">No free link, summary only</div></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">Euronews · 14 Dec</span></div><h3>EU moves to define &#x27;Made in Europe&#x27; rules for cars, 75% local parts</h3><p>The EU wants 75% of a car&#x27;s parts made in Europe for vehicles to qualify for certain public contracts and funding programs. Lawmakers also backed counting British EVs and Asian auto parts as &#x27;Made in Europe&#x27;. The aim is to protect the industry from Chinese competition.</p><a class="read" href="https://www.msn.com/de-de/nachrichten/other/made-in-europe-eu-will-autoindustrie-vor-china-sch%C3%BCtzen/ar-AA2jyQ1h" target="_blank" rel="noopener noreferrer">Read at Euronews</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">WirtschaftsWoche · 15 Dec</span></div><h3>VW and IG Metall resume pay talks in Zwickau, no deal expected</h3><p>The second round of talks on VW&#x27;s house collective agreement took place in Zwickau. VW wants pay freezes and fewer allowances, while IG Metall demands 5% more for about 120,000 staff. Neither side expects a deal; the next round is on January 7, and warning strikes are possible after the peace obligation ends on December 31.</p><a class="read" href="https://www.wiwo.de/unternehmen/kriselnder-autobauer-vw-und-ig-metall-setzen-tarifverhandlungen-in-zwickau-fort/100277776.html" target="_blank" rel="noopener noreferrer">Read at WirtschaftsWoche</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">EVs &amp; batteries</span><span class="meta">Electrek · 15 Dec</span></div><h3>BYD to install 1,500 kW flash chargers in the UK, starting in Manchester</h3><p>BYD and Be.EV will start with a site in Manchester, targeting 12 UK sites by April 2027 and about 300 eventually. The chargers deliver up to 1,500 kW and add 10–70% in about five minutes for compatible cars, initially Denza models. Pricing and opening date are not announced.</p><a class="read" href="https://electrek.co/2026/12/14/byd-5-minute-ev-chargers-are-coming-to-the-uk/" target="_blank" rel="noopener noreferrer">Read at Electrek</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">EV Magazine · 15 Dec</span></div><h3>Chinese brands keep gaining share in Europe</h3><p>Chinese brands took about 21.3% of UK new-car registrations in November, up from 11.8% a year earlier. In France they reached about 10.8%. Dataforce put their Q3 Europe-wide share at 12.7%, ahead of Japanese brands.</p><a class="read" href="https://eletric-vehicles.com/general/chinese-carmakers-nearly-double-uk-market-share-to-21-in-november/" target="_blank" rel="noopener noreferrer">Read at EV Magazine</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">AktienCheck · 15 Dec</span></div><h3>VW cuts 7,500 jobs, Audi weighs up to 12,500 more, Ford closes Cologne</h3><p>Reported job cuts across German carmakers: VW is cutting 7,500 positions, up to 12,500 more are under debate at Audi, and Ford is closing its Cologne operation. Summary only; no free link found.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Barclays upgrades BMW on balance sheet; Bernstein flags earnings risk</h3><p>Barclays favors BMW for its balance sheet, while Bernstein sees risk to earnings.</p><div class="meta">Europe · AD HOC NEWS · 15 Dec · summary only</div></li><li><h3>EU hybrid quotas unsettle North Africa&#x27;s auto industry</h3><p>Brussels&#x27; rules on hybrid vehicles are creating uncertainty for North African auto producers.</p><div class="meta">Europe · Table.Briefings · 15 Dec · summary only</div></li><li><h3>Supplier landscape drifts toward a two-class society</h3><p>Automobilwoche reports the European supplier base is splitting between old and new-technology players.</p><div class="meta">Europe · Automobilwoche · 15 Dec · summary only</div></li><li><h3>Exhaust maker in the Erzgebirge booms despite auto crisis</h3><p>MDR reports on an exhaust manufacturer in Saxony&#x27;s Erzgebirge that is growing while the wider industry struggles.</p><div class="meta">Europe · MDR · 15 Dec · summary only</div></li><li><h3>FAW Audi Sales names new executive deputy GM amid falling sales</h3><p>FAW Audi Sales appointed a new executive deputy general manager as its sales decline.</p><div class="meta">Worldwide · Yicai Global · 15 Dec · summary only</div></li><li><h3>GAC Toyota&#x27;s Bozhi series passes 150 million km of assisted driving</h3><p>GAC Toyota says its Bozhi series has logged more than 150 million km of assisted driving.</p><div class="meta">Worldwide · Gasgoo · 15 Dec · summary only</div></li><li><h3>Which automakers are making a year-end sales push?</h3><p>Gasgoo looks at the automakers running year-end sales pushes.</p><div class="meta">Worldwide · Gasgoo · 15 Dec · summary only</div></li><li><h3>Tesla stock up 5% on China update after SpaceX merger collapse</h3><p>Tesla shares rose about 5% on a China update after the collapse of the SpaceX merger talks.</p><div class="meta">Worldwide · BeInCrypto · 15 Dec · summary only</div></li><li><h3>Is Rivian approaching autonomy better than Tesla?</h3><p>CleanTechnica compares Rivian&#x27;s and Tesla&#x27;s approaches to autonomous driving.</p><div class="meta">Worldwide · CleanTechnica · 15 Dec · summary only</div></li><li><h3>European carmakers rethink EV plans; is India&#x27;s approach right?</h3><p>Gaadiwaadi examines European carmakers&#x27; revised EV plans and how India&#x27;s approach compares.</p><div class="meta">Worldwide · Gaadiwaadi · 15 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
