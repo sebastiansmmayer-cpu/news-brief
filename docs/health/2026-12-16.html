@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Health brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Wednesday, 16 December · Morning</div>
+  <h1>Health brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Texas A&amp;M trial: creatine alone added lean mass and strength in 64 adults aged 45–65.</span></li><li class="top"><span class="n">2</span><span>Review of 22 studies links fish intake to lower depression risk; evidence is observational.</span></li><li class="top"><span class="n">3</span><span>Arginine reduced Alzheimer&#x27;s-type amyloid in mice and flies; no human data yet.</span></li><li class="top"><span class="n">4</span><span>Yale mouse study: L-carnitine worsened inflammation in sepsis; whole foods were not tested.</span></li><li class="top"><span class="n">5</span><span>Small UK study: GLP-1 drug users often fell short on fiber, vitamin D and iron.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-3">Supplements</span><span class="meta">ScienceDaily · 15 Dec</span></div><h3>Creatine may build muscle and strength in middle-aged adults even without exercise</h3><p>A 12-week Texas A&amp;M randomized trial of 64 healthy adults aged 45–65 gave 10 g of creatine monohydrate daily or placebo. The creatine group gained about 2.4 lb of lean tissue and improved leg press and bench press strength without structured training. Lean tissue includes water, which creatine draws into muscle, and the authors do not present it as a replacement for training.</p><a class="read" href="https://www.sciencedaily.com/releases/2026/12/261212222006.htm" target="_blank" rel="noopener noreferrer">Read at ScienceDaily</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Mental health</span><span class="meta">ScienceDaily · 16 Dec</span></div><h3>Fish, chicken or beef? Fish is linked to a 17% lower risk of depression</h3><p>A George Mason University review of 22 studies found fish had the most consistent links to better mental health, with one analysis showing 17% lower depression risk. Poultry was linked to fewer symptoms or no relationship, and results for red and processed meat were mixed. Most studies are observational and rely on recalled diets, so they can&#x27;t show cause and effect; the lead author says the evidence does not support changing meat intake for mental health.</p><a class="read" href="https://www.sciencedaily.com/releases/2026/12/261215010427.htm" target="_blank" rel="noopener noreferrer">Read at ScienceDaily</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Longevity</span><span class="meta">ScienceDaily · 15 Dec</span></div><h3>Arginine supplement reduces Alzheimer&#x27;s-type damage in mice</h3><p>Kindai University researchers found oral arginine reduced amyloid buildup in fruit flies and knock-in mice, lowering Aβ42, inflammatory gene activity and improving behavior tests. The work was animal-only. The authors caution it does not show commercial supplements prevent or treat Alzheimer&#x27;s.</p><a class="read" href="https://www.sciencedaily.com/releases/2026/12/261214203101.htm" target="_blank" rel="noopener noreferrer">Read at ScienceDaily</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Supplements</span><span class="meta">Fox News · 15 Dec</span></div><h3>L-carnitine from red meat and supplements may worsen severe infections in mice</h3><p>A Yale study in Cell found purified L-carnitine worsened inflammation and raised death in mice with sepsis or severe muscle breakdown. The body lowers carnitine during infection, and carnitine alone did not trigger inflammation. Whole foods were not tested, so the effect of normal diets or supplements in healthy people is unclear.</p><a class="read" href="https://www.foxnews.com/food-drink/common-nutrient-red-meat-workout-pills-could-turn-dangerous-when-you-get-sick" target="_blank" rel="noopener noreferrer">Read at Fox News</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">ScienceDaily · 15 Dec</span></div><h3>Weight-loss drug users may have unnoticed nutrient shortfalls</h3><p>A small study in BMJ Nutrition, Prevention &amp; Health used two-day food diaries from 14 GLP-1 users at one English practice. Fiber was the biggest gap (12 of 14 below two-thirds of target), then vitamin D and iron. It cannot show the drugs caused the shortfalls.</p><a class="read" href="https://www.sciencedaily.com/releases/2026/12/261213004700.htm" target="_blank" rel="noopener noreferrer">Read at ScienceDaily</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Longevity</span><span class="meta">Apple Newsroom · 15 Dec</span></div><h3>Apple releases redesigned Health app with a Longevity tab and strength workouts</h3><p>The iOS 27.3 Health app adds a Longevity tab with a Health Age metric based on data such as VO2 max, resting heart rate and sleep, plus 12 at-home physical assessments. Fitness+ adds a GLP-1 strength program and a Gym Strength section from January 4. The metric comes from Apple&#x27;s own algorithm.</p><a class="read" href="https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/" target="_blank" rel="noopener noreferrer">Read at Apple Newsroom</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Skin &amp; body</span><span class="meta">Estée Lauder Companies · 15 Dec</span></div><h3>Estée Lauder and Stanford launch a 12-month skin longevity study</h3><p>The company is funding a 12-month multi-omic clinical study with Stanford&#x27;s dermatology department on molecular signatures of resilient skin. Results are expected to be submitted for publication in 2027. This is company-sponsored and unpublished, so no findings yet.</p><a class="read" href="https://www.elcompanies.com/en/news-and-media/newsroom/press-releases/2026/12-15-2026" target="_blank" rel="noopener noreferrer">Read at Estée Lauder Companies</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Gen Z Embraces Strength Training for Long-Term Health</h3><p>Gen Z is embracing strength training for long-term health, according to the report.</p><div class="meta">Limapagi · 15 Dec · summary only</div></li><li><h3>5 practical tips to maximise heart protection: Oats are a main character in this field</h3><p>Oats are highlighted among practical tips for heart protection.</p><div class="meta">The Standard (HK) · 16 Dec · summary only</div></li><li><h3>Too little fruit, too much salt: Lancet study shows India’s changing diet taking a toll on health</h3><p>A Lancet study reports that low fruit and high salt intake in India&#x27;s changing diet is hurting health.</p><div class="meta">The Indian Express · 16 Dec · summary only</div></li><li><h3>Eating nuts may improve sperm quality, but can it help couples conceive?</h3><p>Reports on whether eating nuts improves sperm quality and whether it helps couples conceive.</p><div class="meta">News-Medical · 16 Dec · summary only</div></li><li><h3>Where to get quick, high-protein meals on the go</h3><p>A roundup of where to get quick, high-protein meals on the go.</p><div class="meta">The London Economic · 15 Dec · summary only</div></li><li><h3>The H3N2 flu strain can last for weeks – doctors advise 8 ways to aid recovery and get back to fitness safely</h3><p>Doctors give 8 tips for recovering from H3N2 flu, which can last weeks, and returning to fitness safely.</p><div class="meta">Runner&#x27;s World · 15 Dec · summary only</div></li><li><h3>Hone Health Adds Coach-Led Strength Training and Nutrition Tracking to Longevity Care Through Partnership With Ladder</h3><p>Hone Health adds coach-led strength training and nutrition tracking to its longevity care via a Ladder partnership.</p><div class="meta">Fitt Insider · 15 Dec · summary only</div></li><li><h3>The Skin-Brain Connection: Can Skin Care Change How You Feel?</h3><p>NewBeauty asks whether skin care can change how you feel, on the skin-brain connection.</p><div class="meta">NewBeauty · 15 Dec · summary only</div></li><li><h3>New PTSD Therapy May Help the Brain Realize the Danger Has Passed</h3><p>A new PTSD therapy may help the brain recognize that the danger has passed.</p><div class="meta">SciTechDaily · 15 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
