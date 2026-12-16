@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Wednesday, 16 December · Morning</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Tesla&#x27;s assisted-driving system gets EU approval for all member states.</span></li><li class="top"><span class="n">2</span><span>European Parliament votes to loosen the 2035 combustion-engine ban.</span></li><li class="top"><span class="n">3</span><span>GM names Sterling Anderson president, Reuss vice chair.</span></li><li class="top"><span class="n">4</span><span>Carney won&#x27;t accept a bad auto deal as US 50% tariff looms January 1.</span></li><li class="top"><span class="n">5</span><span>Volvo Cars CEO calls situation &#x27;critical&#x27; as sales fall 17%.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">TechCrunch · 15 Dec</span></div><h3>GM promotes Sterling Anderson to president, Mark Reuss becomes vice chair</h3><p>Anderson, GM&#x27;s chief product officer and ex-Tesla Autopilot head, becomes president and will add planning, design, quality and supply chain to software and engineering. Reuss keeps manufacturing, global markets and safety; both start January 11 and report to Mary Barra. The move fuels speculation Anderson is a CEO successor and signals software-led leadership.</p><a class="read" href="https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Yahoo Finance · 15 Dec</span></div><h3>Stellantis idles all nine North American assembly plants</h3><p>The halt follows weeks of heavy incentives pushing US and Canadian dealers to take more inventory, according to Automotive News. Dealers now face a stock glut.</p><a class="read" href="https://finance.yahoo.com/markets/stocks/articles/stellantis-idles-nine-north-american-170500725.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Finance</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">U.S. News (Reuters) · 15 Dec</span></div><h3>Carney: Canada won&#x27;t sign a bad trade deal just to help the US auto industry</h3><p>At the G20, Carney said talks are &#x27;basically in the same position&#x27; as last month, though he sees a &#x27;landing zone&#x27;. Trump plans 50% tariffs on Canadian autos and parts from January 1 without a deal; Honda called that &#x27;catastrophic&#x27;. USTR Jamieson Greer said a deal could come together quickly but issues remain on autos, steel and aluminum.</p><a class="read" href="https://www.usnews.com/news/world/articles/2026-12-15/canadas-carney-says-he-wont-make-bad-deal-with-us" target="_blank" rel="noopener noreferrer">Read at U.S. News (Reuters)</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Launches</span><span class="meta">CnEVPost · 16 Dec</span></div><h3>BYD launches third-generation Qin Plus EV in China from under $15,000</h3><p>BYD launched the third-generation Qin Plus EV in China with a starting price below $15,000.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">CarExpert · 16 Dec</span></div><h3>Toyota Tundra recalled for the same defect as Lexus GX and LX</h3><p>Toyota is recalling the Tundra over a V6 engine defect also found in the Lexus GX and LX.</p><div class="nolink">No free link, summary only</div></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-7">Autonomous</span><span class="meta">TechCrunch · 15 Dec</span></div><h3>Tesla wins EU approval to sell its assisted-driving software across the bloc</h3><p>EU member states approved Tesla&#x27;s advanced driver-assistance system, now branded Tesla Assisted Driving in Europe. Tesla agreed to changes including speed limits, the renaming and improved driver monitoring; the Netherlands approved it first, in April. Customer rollout starts once the European Commission publishes its approval, and the system is a monthly subscription requiring active driver supervision.</p><a class="read" href="https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">manager magazin · 15 Dec</span></div><h3>European Parliament votes to loosen the 2035 combustion-engine ban</h3><p>The Parliament in Strasbourg voted by majority to soften the combustion-engine phase-out. If the new proposal goes through, carmakers could keep selling new combustion-engine cars after 2035. Spiegel reports the same vote.</p><a class="read" href="https://www.msn.com/de-de/nachrichten/other/autoindustrie-eu-parlament-stimmt-f%C3%BCr-lockerung-des-verbrenner-aus/ar-AA2jBCap" target="_blank" rel="noopener noreferrer">Read at manager magazin</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">t-online · 15 Dec</span></div><h3>Supplier Marquardt to cut hundreds of jobs</h3><p>Marquardt, a world leader in its niche, plans to realign itself and cut several hundred positions. The move reflects the ongoing crisis among suppliers to German carmakers.</p><a class="read" href="https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101578460/autoindustrie-zulieferer-marquardt-streicht-hunderte-stellen.html" target="_blank" rel="noopener noreferrer">Read at t-online</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">Autoblog · 16 Dec</span></div><h3>Volvo Cars CEO calls the company&#x27;s situation &#x27;critical&#x27;</h3><p>In a leaked internal email, CEO Håkan Samuelsson cited weaker October and November sales and major challenges producing the EX60. Sales for September–November fell 17% to 150,919 vehicles, and shares dropped as much as 14% to a record low. Volvo says the staff meeting is routine and no layoff announcement is expected.</p><a class="read" href="https://www.autoblog.com/news/volvo-ceo-admits-the-company-is-in-a-critical-situation-in-leaked-email" target="_blank" rel="noopener noreferrer">Read at Autoblog</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">ET Auto · 16 Dec</span></div><h3>India-EU free trade agreement signing raises hopes for Indian car exports</h3><p>Indian media ask whether lower duties under the India-EU FTA, due to be signed today, can lift India&#x27;s car exports to Europe.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Alliance among German carmakers</h3><p>Table.Briefings reports a &#x27;revolutionary alliance&#x27; among German manufacturers; details not available in the feed.</p><div class="meta">Europe · Table.Briefings · 16 Dec · summary only</div></li><li><h3>€3.8m for suppliers around Augsburg amid auto crisis</h3><p>Funding of €3.8 million goes to suppliers in the Augsburg region as the auto industry crisis continues.</p><div class="meta">Europe · B4B Schwaben · 16 Dec · summary only</div></li><li><h3>German carmakers under pressure between variety and standardization</h3><p>NZZ looks at how German carmakers weigh model variety against standardization.</p><div class="meta">Europe · NZZ · 16 Dec · summary only</div></li><li><h3>A BYD EV catches fire while flash charging</h3><p>A BYD EV caught fire during flash charging, possibly the first known incident of its kind.</p><div class="meta">Worldwide · CarNewsChina · 16 Dec · summary only</div></li><li><h3>BYD&#x27;s assisted-driving fleet passes 4.41 million cars</h3><p>BYD&#x27;s fleet of cars with assisted driving has passed 4.41 million.</p><div class="meta">Worldwide · CarNewsChina · 16 Dec · summary only</div></li><li><h3>BYD challenges Defender design rights</h3><p>BYD is contesting design rights tied to the Land Rover Defender.</p><div class="meta">Worldwide · AD HOC NEWS · 15 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
