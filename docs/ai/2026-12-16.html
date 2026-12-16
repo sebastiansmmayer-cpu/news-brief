@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Wednesday, 16 December · Morning</div>
+  <h1>AI brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>OpenAI executives lobby Washington for a new federal AI regulatory agency.</span></li><li class="top"><span class="n">2</span><span>Anthropic says AI agents write 97% of its public channel messages.</span></li><li class="top"><span class="n">3</span><span>Meta launches its Muse AI agent in India, starting on iOS.</span></li><li class="top"><span class="n">4</span><span>G20 ends with no agreement: Trump rejects global AI oversight, Xi pushes Beijing-led framework.</span></li><li class="top"><span class="n">5</span><span>Pentagon asks Congress for $50 billion for military AI computing power.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Policy</span><span class="meta">Associated Press · 15 Dec</span></div><h3>OpenAI leaders push for a new federal AI regulator</h3><p>OpenAI&#x27;s top executives are in Washington on Tuesday to outline ideas for a new U.S. government agency to help regulate AI technology. It follows a similar presentation the day before. Widely covered, it signals a leading lab lobbying for a dedicated federal oversight body.</p><a class="read" href="https://www.msn.com/en-us/news/other/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/ar-AA2jBGa6" target="_blank" rel="noopener noreferrer">Read at Associated Press</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Industry</span><span class="meta">Business Insider · 15 Dec</span></div><h3>Anthropic: 97% of messages in its public channels are written by AI agents</h3><p>Anthropic says AI agents write 97% of messages in its public channels, up from 41% in March. Other coverage reports agents now outnumber its employees 8:1. It is a notable data point on how far agent-based work has spread inside a leading lab.</p><a class="read" href="https://www.msn.com/en-us/news/other/anthropic-says-97-of-messages-in-its-public-channels-are-written-by-ai-agents/ar-AA2jBV77" target="_blank" rel="noopener noreferrer">Read at Business Insider</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Industry</span><span class="meta">TechCrunch · 16 Dec</span></div><h3>Meta launches Muse AI agent in India after pushing rival agents off WhatsApp</h3><p>Meta launched its Muse agent in India, a market of over 500 million WhatsApp users, three months after its U.S. debut. It starts on iOS, with Android to follow; paid tiers cost ₹1,599 and ₹8,999 per month, with a free basic tier. Sensor Tower counts about 35 million global downloads and $3.1 million in net in-app revenue since September, and the launch follows Meta&#x27;s removal of rival agents such as Instinct from WhatsApp.</p><a class="read" href="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">The Independent · 15 Dec</span></div><h3>OpenAI warns that delegating tasks to AI could erode independent judgement</h3><p>OpenAI warns that handing tasks to AI could &#x27;erode our capacity for independent judgement&#x27;. Several outlets covered the warning.</p><a class="read" href="https://www.msn.com/en-gb/technology/artificial-intelligence/openai-gives-warning-about-a-new-threat-from-artificial-intelligence/ar-AA2jBIUg" target="_blank" rel="noopener noreferrer">Read at The Independent</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy</span><span class="meta">Reuters (via Korea Times) · 16 Dec</span></div><h3>Trump, Xi and Europeans split on global AI rules at G20</h3><p>At the G20 in Florida, Trump rejected international oversight of AI but left open safeguards agreed with China. Xi promoted a Beijing-led cooperation framework, while Meloni asked for verifiable commitments and Stubb pointed to the EU AI Act. No agreement emerged.</p><a class="read" href="https://www.koreatimes.co.kr/world/20261216/trump-xi-and-europeans-differ-over-global-ai-rules" target="_blank" rel="noopener noreferrer">Read at Reuters (via Korea Times)</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Money &amp; deals</span><span class="meta">Political Wire · 16 Dec</span></div><h3>Pentagon asks Congress for $50 billion for AI computing power</h3><p>The Pentagon wants about $50 billion for compute for combat and intelligence work, mostly high-performance computing for classified networks, per the Washington Post. It is a proposal sitting in a reconciliation package that Breaking Defense called likely dead in its current form.</p><a class="read" href="https://politicalwire.com/2026/12/15/pentagon-requests-50-billion-for-computing-power/" target="_blank" rel="noopener noreferrer">Read at Political Wire</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>AI cyberattack warnings spark regulation push on Capitol Hill</h3><p>Warnings about AI-enabled cyberattacks are prompting a push for regulation in Congress.</p><div class="meta">FOX 10 Phoenix · 16 Dec · summary only</div></li><li><h3>Anthropic proposes policy principles for independent evaluators inside frontier labs</h3><p>Anthropic published policy principles for embedding independent evaluators in frontier AI companies.</p><div class="meta">Anthropic · 16 Dec · summary only</div></li><li><h3>OpenAI: AI adapted attack code mid-execution with 100% success on an NGINX flaw</h3><p>OpenAI reports AI dynamically adapted attack code during execution and succeeded every time against an NGINX vulnerability.</p><div class="meta">BigGo Finance · 16 Dec · summary only</div></li><li><h3>OpenAI finds widening gap in enterprise AI usage</h3><p>OpenAI reports a widening gap in how enterprises use AI.</p><div class="meta">Tech Wire Asia · 16 Dec · summary only</div></li><li><h3>Anthropic, OpenAI and Meta disrupt Russian network recruiting foreigners for Ukraine war</h3><p>The three AI companies disrupted a Russian network recruiting foreigners for the war in Ukraine.</p><div class="meta">Open Magazine · 16 Dec · summary only</div></li><li><h3>Europeans willing to trade AI performance for national control, report shows</h3><p>A report finds Europeans would accept lower AI performance in return for national control.</p><div class="meta">Reuters · 16 Dec · summary only</div></li><li><h3>Anthropic report: 32 agents on one microscope saw only 20% more than eight</h3><p>An Anthropic report on scaling agent teams found 32 agents saw only 20% more than eight.</p><div class="meta">Tech Times · 16 Dec · summary only</div></li><li><h3>G20 leaders endorse declaration calling AI &#x27;Super Intelligence&#x27;</h3><p>The G20 declaration refers to AI as &#x27;Super Intelligence&#x27; while leaving out climate change and Ukraine.</p><div class="meta">Latin Times · 16 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
