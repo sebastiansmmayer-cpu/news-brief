@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI startups brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Wednesday, 16 December · Morning</div>
+  <h1>AI startups brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Goodfire raises $200M at $2.1B; OpenAI uses it as a safety auditor.</span></li><li class="top"><span class="n">2</span><span>All Purpose, an agent-swarm startup, raises $180M at over $1B valuation.</span></li><li class="top"><span class="n">3</span><span>Irregular raises $200M at $1.5B to test frontier AI security.</span></li><li class="top"><span class="n">4</span><span>Jeff Dean&#x27;s Discovery Loop reportedly targets a $22B pre-money valuation.</span></li><li class="top"><span class="n">5</span><span>Doppel raises $150M at $1.25B; Vanta lays off 16% of staff.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">TechCrunch · 15 Dec</span></div><h3>Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation</h3><div class="about"><div><b>Goodfire</b> · AI interpretability and model auditing; AI safety; San Francisco</div></div><p>Goodfire, an AI interpretability startup founded in June 2024, raised $200M in a Series C led by NEA at a $2.1B valuation, per Semafor. OpenAI hired it in November as one of several safety auditors, alongside Apollo Research, METR and Transluce. Battery Ventures, Sound Ventures, Lightspeed and Salesforce also invested; CEO Eric Ho says interpretability would let teams monitor models&#x27; internal signals for undesired behavior.</p><a class="read" href="https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Agents &amp; tools</span><span class="meta">SiliconANGLE · 15 Dec</span></div><h3>AI agent swarm startup All Purpose raises $180M from prominent investors</h3><div class="about"><div><b>All Purpose</b> · builds multi-agent (swarm) orchestration for enterprises; agent tooling; US-based</div></div><p>All Purpose raised $180M across three rounds at a valuation above $1B; NEA led the latest Series A, with Mozilla Ventures, Ion Stoica and Nikesh Arora among investors. It helps organizations build AI agent swarms by matching each client with the best mix of models, tools and guidance files. CEO Andrew Schoen is an NEA partner, and the company will research how errors spread between agents.</p><a class="read" href="https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/" target="_blank" rel="noopener noreferrer">Read at SiliconANGLE</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">Calcalist · 15 Dec</span></div><h3>Frontier AI Security Lab Irregular Raises $200M Series B at $1.5B Valuation</h3><div class="about"><div><b>Irregular</b> · security testing of frontier AI models; AI security; Israel/US</div></div><p>Irregular raised a $200M Series B at a $1.5B valuation, led by Greenoaks with Thrive, Sequoia and Redpoint; total funding is now $280M. It tests the security of frontier AI models and works with OpenAI, Anthropic, Google DeepMind and Meta. Funds go to hiring, compute and secure environments for containing autonomous systems.</p><a class="read" href="https://www.calcalistech.com/ctechnews/article/peki3qp7w" target="_blank" rel="noopener noreferrer">Read at Calcalist</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Valuation &amp; IPO</span><span class="meta">Business Insider · 16 Dec</span></div><h3>Jeff Dean&#x27;s bet on AI-powered science is closing in on a $22 billion valuation</h3><div class="about"><div><b>Discovery Loop</b> · AI-driven scientific research, run as parallel experiments; founded by Jeff Dean; US</div></div><p>Business Insider reports Jeff Dean&#x27;s Discovery Loop is targeting a pre-money valuation of about $22B, down from $50B floated in September. It announced a $1.2B seed round on December 2, led by Radical Ventures and Khosla Ventures. The startup, which aims to run thousands of AI-driven research experiments in parallel, has no product or revenue yet; the figure rests on anonymous sources.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">SiliconANGLE · 15 Dec</span></div><h3>Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing</h3><div class="about"><div><b>Doppel</b> · social-engineering and phishing defense; cybersecurity; US-based</div></div><p>Doppel raised a $150M Series D at a $1.25B valuation, led by existing investor 9Yards Capital; total funding is $274M. Its platform detects social engineering across email, fake sites, ads and deepfake calls, and now also aims to protect companies&#x27; AI agents. It reports 300+ customers.</p><a class="read" href="https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/" target="_blank" rel="noopener noreferrer">Read at SiliconANGLE</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Trouble &amp; shutdowns</span><span class="meta">TechCrunch · 16 Dec</span></div><h3>Vanta lays off 16% of staff, CEO says company got more sluggish as it grew</h3><div class="about"><div><b>Vanta</b> · compliance automation software; security and compliance; San Francisco</div></div><p>Vanta is laying off 16% of staff. The CEO says the company became more sluggish as it grew: it doubled headcount without the revenue growth it expected.</p><a class="read" href="https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">TechCrunch · 16 Dec</span></div><h3>Three former Sequoia investors raise $335M to make 20 bets on Indian founders</h3><p>Three former Sequoia investors raised a $335M debut fund, Mettle Capital, to make about 20 bets on Indian founders. Initial checks will range from $5M to $30M.</p><a class="read" href="https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Aurascape Raises $55 Million Series B and Launches Zero Bypass AI Security Platform</h3><div class="about"><div><b>Aurascape</b> · AI security platform; cybersecurity; US-based</div></div><p>Aurascape raised a $55M Series B and launched an AI security platform it calls &#x27;Zero Bypass&#x27;.</p><div class="meta">citybiz · 15 Dec · summary only</div></li><li><h3>Sibill Raises €25.6M Series B to Expand AI Accounting Platform</h3><div class="about"><div><b>Sibill</b> · AI accounting platform; finance; Italy</div></div><p>Sibill raised a €25.6M Series B to expand its AI accounting platform.</p><div class="meta">Unite.AI · 15 Dec · summary only</div></li><li><h3>US software firm LogicMonitor acquires AI startup Openlayer</h3><div class="about"><div><b>Openlayer</b> · AI evaluation and monitoring; US-based</div></div><p>LogicMonitor acquired AI startup Openlayer.</p><div class="meta">Tech in Asia · 16 Dec · summary only</div></li><li><h3>Peak XV leads $3.71 Mn seed round in AI recruiting startup Kello</h3><div class="about"><div><b>Kello</b> · AI recruiting; HR; India</div></div><p>Peak XV led a $3.71M seed round in AI recruiting startup Kello.</p><div class="meta">Entrackr · 16 Dec · summary only</div></li><li><h3>Legal AI startup Parachute raises $2.98M seed to target smaller firms</h3><div class="about"><div><b>Parachute</b> · legal AI for smaller firms; legal tech</div></div><p>Legal AI startup Parachute raised a $2.98M seed round to target smaller law firms.</p><div class="meta">Dealroom · 16 Dec · summary only</div></li><li><h3>Probus Raises Rs 65 Crore from Pentara Capital, Secures Option for Additional Rs 155 Crore</h3><div class="about"><div><b>Probus</b> · Indian startup; sector not stated in the source</div></div><p>Probus raised Rs 65 crore from Pentara Capital, with an option for a further Rs 155 crore.</p><div class="meta">SiliconIndia · 16 Dec · summary only</div></li><li><h3>AI law firm Bonsai Legal raises $2 million Seed round</h3><div class="about"><div><b>Bonsai Legal</b> · AI-driven law firm; legal services</div></div><p>AI law firm Bonsai Legal raised a $2M seed round.</p><div class="meta">Startup Daily · 15 Dec · summary only</div></li><li><h3>AI math startup AlmightyCampus raises Series A from Crit Ventures</h3><div class="about"><div><b>AlmightyCampus</b> · AI math education; edtech; Korea</div></div><p>AI math education startup AlmightyCampus raised a Series A from Crit Ventures.</p><div class="meta">Dealroom · 16 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
