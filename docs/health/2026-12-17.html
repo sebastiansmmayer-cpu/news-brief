@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Health brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Thursday, 17 December · Morning</div>
+  <h1>Health brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Protein restriction may slow aging via FGF21, but human benefit is unproven.</span></li><li class="top"><span class="n">2</span><span>Texas A&amp;M trial: creatine added lean tissue in sedentary adults aged 45–65.</span></li><li class="top"><span class="n">3</span><span>Meta-analysis: creatine plus resistance training boosts postmenopausal leg strength.</span></li><li class="top"><span class="n">4</span><span>On GLP-1 drugs, strength training matters more than protein shakes for muscle.</span></li><li class="top"><span class="n">5</span><span>Review of 22 studies links fish intake most consistently to lower depression risk.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-5">Longevity</span><span class="meta">ScienceDaily · 16 Dec</span></div><h3>The secret to a longer life may involve less protein, not fewer calories</h3><p>Researchers at LSU&#x27;s Pennington Biomedical Research Center propose in Cell Metabolism that eating less protein triggers a coordinated, brain-directed response that may slow aging. The hormone FGF21, which signals the brain when protein is scarce, was necessary for the lifespan, metabolic and food-preference effects in experimental models. Protein restriction extends lifespan in several species independently of calorie restriction, but benefits in humans remain unproven, so this is no reason to cut protein while bulking.</p><a class="read" href="https://www.sciencedaily.com/releases/2026/12/261214215244.htm" target="_blank" rel="noopener noreferrer">Read at ScienceDaily</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Supplements</span><span class="meta">A Sweat Life · 16 Dec</span></div><h3>Creatine Helped Adults 45 to 65 Gain Lean Tissue and Strength in 12 Weeks Without a Workout Program</h3><p>A 12-week Texas A&amp;M trial gave 10 g/day creatine monohydrate to healthy, sedentary adults aged 45–65 (64 of 73 completed). Among the 26 who did not exercise, creatine users gained about 2.4 lb of lean tissue while placebo lost a little. Those who also exercised gained more; coverage notes the study was small and short, and some lean-tissue gain may be water. Figures come from press coverage, not the paper.</p><a class="read" href="https://asweatlife.com/2026/12/creatine-without-exercise-study/" target="_blank" rel="noopener noreferrer">Read at A Sweat Life</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Supplements</span><span class="meta">PubMed · 17 Dec</span></div><h3>Creatine May Increase Lower-Body Strength in Postmenopausal Women, Clinical Analysis Finds</h3><p>A 2026 meta-analysis of seven randomized, placebo-controlled trials (608 postmenopausal women, mean age about 62) found creatine improved leg-press 1RM by about 7.5 kg. Gains were mainly with at least 5 g/day combined with resistance training. Bone density was unchanged, and adverse events were mild and similar to placebo.</p><a class="read" href="https://pubmed.ncbi.nlm.nih.gov/42141930/" target="_blank" rel="noopener noreferrer">Read at PubMed</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Training &amp; muscle</span><span class="meta">Healthline · 17 Dec</span></div><h3>Taking a GLP-1 drug? Experts say preserving muscle depends more on strength training than protein shakes</h3><p>Experts say preserving muscle on GLP-1 weight-loss drugs depends more on strength training than on protein shakes. Medical-society guidance names resistance training as the most effective intervention, with higher protein as a complement. Evidence is still limited. This link is a related Healthline report, not the original article.</p><a class="read" href="https://www.healthline.com/health-news/protein-muscle-loss-weight-loss-drugs" target="_blank" rel="noopener noreferrer">Read at Healthline</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Mental health</span><span class="meta">ScienceDaily · 17 Dec</span></div><h3>Can eating fish lower the risk of depression? New US study has an answer</h3><p>A George Mason University scoping review of 22 studies, published in Nutrition &amp; Diabetes, found fish had the most consistent link to lower depression risk. Results for red meat and poultry were mixed or neutral. It is observational, so it does not show fish prevents depression; omega-3s are a possible mechanism.</p><a class="read" href="https://www.sciencedaily.com/releases/2026/12/261215010427.htm" target="_blank" rel="noopener noreferrer">Read at ScienceDaily</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Protein-Maxxing, Fiber-Maxxing, and More: Are They Healthy?</h3><p>Healthline looks at whether trends like protein-maxxing and fiber-maxxing are healthy. Link not available.</p><div class="meta">Healthline · 16 Dec · summary only</div></li><li><h3>Protein is a massive dietary trend – but this common source has been misunderstood</h3><p>SMH says a common protein source is misunderstood amid the protein boom.</p><div class="meta">SMH.com.au · 16 Dec · summary only</div></li><li><h3>Study Finds Moderate Hard Cheese Intake Does Not Raise Heart Risks</h3><p>A study reportedly finds moderate hard cheese intake does not raise heart risks.</p><div class="meta">cwibc.co.id · 16 Dec · summary only</div></li><li><h3>What is your ‘Health Age’? What to know about Apple’s new longevity feature</h3><p>Apple&#x27;s new Health Age longevity feature arrives with iOS 27.3&#x27;s redesigned Health app.</p><div class="meta">WBTW · 16 Dec · summary only</div></li><li><h3>New Research on Stress and Benefits of Brief Meditation</h3><p>Psychology Today covers new research on stress and the benefits of brief meditation.</p><div class="meta">Psychology Today · 17 Dec · summary only</div></li><li><h3>Study Flags High Salt, Low Fruit Intake Worldwide: What They Mean For Your Heart Health</h3><p>A study flags high salt and low fruit intake worldwide, with implications for heart health.</p><div class="meta">Health and Me · 17 Dec · summary only</div></li><li><h3>Nearly All Adults Need To Eat More of This Everyday Food, a Major Global Study Says</h3><p>Health.com reports a major global study finding nearly all adults need to eat more of one everyday food.</p><div class="meta">Health.com · 16 Dec · summary only</div></li><li><h3>Breaking Business News: P&amp;G To Acquire DRMTLGY</h3><p>P&amp;G is acquiring skincare brand DRMTLGY, adding it to its beauty portfolio.</p><div class="meta">The Dermatology Digest · 16 Dec · summary only</div></li><li><h3>Changing how people think about mental health may unlock the potential of self-help apps</h3><p>University of Exeter work suggests changing how people think about mental health may unlock self-help apps&#x27; potential.</p><div class="meta">University of Exeter News · 16 Dec · summary only</div></li><li><h3>Don&#x27;t Be a Weekend Warrior to Start the New Year</h3><p>A piece advises against being a weekend warrior when starting the new year&#x27;s exercise.</p><div class="meta">RiverBender.com · 16 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
