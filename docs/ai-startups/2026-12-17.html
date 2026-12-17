@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI startups brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Thursday, 17 December · Morning</div>
+  <h1>AI startups brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Physical Intelligence raised over $1.5B at a $20.6B valuation and launched its π1 robot model.</span></li><li class="top"><span class="n">2</span><span>Cyera raised $1B at a $20B valuation to secure AI agents in enterprises.</span></li><li class="top"><span class="n">3</span><span>Replit acquired open-source coding agent Cline, reportedly for about $110M in stock.</span></li><li class="top"><span class="n">4</span><span>Higgsfield is reportedly closing a round at about $15B, with a $333M annualized run rate.</span></li><li class="top"><span class="n">5</span><span>Hitachi Construction Machinery took control of Japanese AI startup DeepX.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">SiliconANGLE · 16 Dec</span></div><h3>Physical Intelligence raises $1.5B at $20.6B valuation and unveils π1 model</h3><div class="about"><div><b>Physical Intelligence</b> · builds general-purpose AI models for robots; robotics foundation models; San Francisco</div></div><p>Robot-AI startup Physical Intelligence raised more than $1.5B led by Avenir and Lux Capital, valuing it at $20.6B, up from about $11.5B earlier in 2026. Total funding is now around $3.5B, with earlier backers including Jeff Bezos, Thrive Capital and CapitalG. It also released π1, an 8B-parameter model reportedly trained from scratch; reported task-length figures differ between sources.</p><a class="read" href="https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/" target="_blank" rel="noopener noreferrer">Read at SiliconANGLE</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">SecurityWeek · 17 Dec</span></div><h3>Cyera raises $1B Series H at $20B valuation</h3><div class="about"><div><b>Cyera</b> · data and AI security platform for enterprises; cybersecurity; Israel/US</div></div><p>Cyera&#x27;s $1B Series H was led by Cyberstarts, with Accel, Blackstone, Coatue, Sequoia, Temasek and others, and lifts its valuation from over $12B a few months ago to $20B. Funds go to R&amp;D, international expansion and acquisitions; reportedly $100-150M buys shares from existing holders. It has raised about $2.4B in 2026 and is pushing an AI-agent security product, Agent Guardian.</p><a class="read" href="https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/" target="_blank" rel="noopener noreferrer">Read at SecurityWeek</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Valuation &amp; IPO</span><span class="meta">TechCrunch · 17 Dec</span></div><h3>How Higgsfield built a fast-growing business around AI video</h3><div class="about"><div><b>Higgsfield</b> · AI video creation platform bundling many video models; generative media; San Francisco</div></div><p>Higgsfield, a three-year-old AI video startup, is reportedly closing a funding extension at about a $15B valuation, nearly triple its value four months ago. It says it hit a $333M annualized run rate, with about 60% of revenue from corporate customers and net revenue retention above 280%. It bundles 35+ third-party models, including rivals like Veo and Kling, in one workflow.</p><a class="read" href="https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">M&amp;A</span><span class="meta">Securities.io · 16 Dec</span></div><h3>Replit acquires open-source coding agent Cline</h3><div class="about"><div><b>Cline</b> · open-source AI coding agent; developer tools; US</div></div><p>Replit bought Cline, its fourth and largest acquisition. Terms are undisclosed; The Information reported a stock deal near Cline&#x27;s $110M valuation. Cline&#x27;s 17-person team joins Replit and the tool stays open source under Apache 2.0, while Cline&#x27;s hosted credits and services end January 15, 2027.</p><a class="read" href="https://www.securities.io/replit-buys-coding-agent-maker-cline-in-its-largest-acquisition/" target="_blank" rel="noopener noreferrer">Read at Securities.io</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Europe</span><span class="meta">Sifted · 17 Dec</span></div><h3>Viktor: from near-collapse to $2bn unicorn</h3><div class="about"><div><b>Viktor</b> · AI agent startup; agents and workplace automation; Europe</div></div><p>Sifted profiles AI agent startup Viktor, which went from near-collapse to a $2B valuation. The founders argue the company could not have been built in San Francisco.</p><a class="read" href="https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/" target="_blank" rel="noopener noreferrer">Read at Sifted</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">M&amp;A</span><span class="meta">Dealroom · 17 Dec</span></div><h3>Hitachi Construction Machinery takes control of AI startup DeepX</h3><div class="about"><div><b>DeepX</b> · AI for autonomous construction machinery; Tokyo</div></div><p>DeepX, a University of Tokyo spin-out automating construction machinery, announced it is joining the Hitachi Construction Machinery Group. Deal terms were not found.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>1AU emerges from stealth with $325M for chip-based directed energy weapons</h3><div class="about"><div><b>1AU</b> · directed-energy weapons on semiconductor chips; defense tech</div></div><p>1AU came out of stealth with $325M to build directed-energy weapons on semiconductor chips.</p><div class="meta">Wowtale · 17 Dec · summary only</div></li><li><h3>LanceDB raises $57.5M for AI data prep</h3><div class="about"><div><b>LanceDB</b> · database for AI and multimodal data; data infrastructure</div></div><p>LanceDB raised $57.5M to tackle data preparation for AI workloads.</p><div class="meta">Digg · 16 Dec · summary only</div></li><li><h3>DeepSeek invests in embodied AI startup Grid Robotics</h3><div class="about"><div><b>Grid Robotics</b> · embodied AI and robotics; China</div></div><p>DeepSeek made an investment in embodied-AI startup Grid Robotics.</p><div class="meta">TechNode · 17 Dec · summary only</div></li><li><h3>miHoYo co-founder&#x27;s AI game to shut down after 16 months</h3><p>Whispers from the Star, an AI game from a miHoYo co-founder, will shut down after 16 months.</p><div class="meta">TechNode · 17 Dec · summary only</div></li><li><h3>Launchpoint raises $45M Series A co-led by Goodwater and GV</h3><div class="about"><div><b>Launchpoint</b> · AI-powered creator marketing platform; marketing tech</div></div><p>Launchpoint raised a $45M Series A co-led by Goodwater and GV for its AI-powered creator marketing platform.</p><div class="meta">Yahoo Finance · 16 Dec · summary only</div></li><li><h3>Converge raises $25M Series B for AI cyber-insurance underwriting</h3><div class="about"><div><b>Converge</b> · AI-driven cyber insurance underwriting; insurtech</div></div><p>Converge raised a $25M Series B to scale AI-driven cyber insurance underwriting.</p><div class="meta">Pulse 2.0 · 16 Dec · summary only</div></li><li><h3>AgentPhone raises $4.5M seed to give AI agents phone numbers</h3><div class="about"><div><b>AgentPhone</b> · phone numbers and telephony for AI agents; agent infrastructure</div></div><p>AgentPhone raised a $4.5M seed round to give each AI agent its own phone number.</p><div class="meta">Pulse 2.0 · 17 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
