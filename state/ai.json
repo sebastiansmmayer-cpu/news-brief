@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-17T07:02:56.855235+00:00",
+ "last_run": "2026-12-18T07:02:47.462220+00:00",
  "seen": [
   {
    "url": "//deccanherald.com/business/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-report-4242681",
@@ -2460,6 +2460,186 @@
    "url": "//news.google.com/rss/articles/CBMiogFBVV95cUxPS042a2F1WGg5U2RhRlZSZFBWYlU3WjNCaS1zOVdlLS1ZU25QSzFxc3dMLXdEN2RTbHNERnNGb1g3Q0wyQURuR043Z29DWmVNcEFWVnF6QXJHS1JvOW03NFlFcnlBZ0Mtcm1nbXA2TEJlUnFrQV94cFJlUTFOQTlzcExqV3FCYTRhdVFfU3JjdHFUaGFhZjFoWXVFY1c0a3R5N0HSAacBQVVfeXFMTmNhc3pxd283S1k3RGhINGFxczdIVGozZ1FVYWxLUUttQ1BPZW9mY1pvUHJSQ2FZWERiemlzUmpjcG56T2JDOUJ5b0sxMVZickZOTlcyUjZmZVpaUjJwRV9jZGpIUXUwSWljSTFYdlEwUE9pUGdZTEJjSHU3WW9yYTRvNXM4cmk2ZnNrTFljX041SkhMRTJ3bWxXSVJoeG5fUnhUWHZHak0?oc=5",
    "fp": "amid asian boom climb faith markets renewed stock",
    "at": "2026-12-17T07:02:56.855235+00:00"
+  },
+  {
+   "url": "//anthropic.com/conjectures",
+   "fp": "100m anthropic biology claude generated hypotheses offers test",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5",
+   "fp": "100m anthropic biology generated grants offers test",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//thestar.com.my/tech/tech-news/2026/12/17/goldman-apollo-in-talks-for-anthropic039s-17-billion-chip-financing-bloomberg-news-reports",
+   "fp": "17b about anthropic borrow buy chips nvidia talks",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMioAFBVV95cUxONnl2YTJaWnhoMnBoenVVOWlTbVVfZzFNdnpuOWlobHpGU1JCdkNDeVd0Y2piUUlVWmRHU2xOYVRoYmVVRGZHT2stZHptQVFxQnhYV08wdENqLVpJSjFjZFlndmpYWTRjNS1RWm40TTRKS2JYMWozakdEX1M5OUp0SzFQaFM0bHBpUU0xNC1FYmM0TXVSQjM5aHRIUWRIcy1Y?oc=5",
+   "fp": "anthropic billion buying chips how loan not nvidia reported the work would yet",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//investing.com/news/stock-market-news/exclusivehuawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sourcessay-5094266",
+   "fp": "2027 but chips goal huawei memory million over shortage targets threatens",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
+   "fp": "2027 but chips exclusive goal huawei memory million over say shortage sources targets threatens",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//globalbankingandfinance.com/meta-plans-enterprise-version-muse-ai-assistant-first-half",
+   "fp": "2027 enterprise first for half meta muse plans reportedly version",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMi0AFBVV95cUxQM2dIT0swS25IZFpuZFdiRDczMF84aE1tWUcwZnhyQy12TklNTllKZGhORU9rQkJ3cmpEY1g0UWZDOF9GMm5lUGoyRUVYU0s2bzZSejJlbC1rN251Mm8tY01Fb0VMNE4wNGxmemJZQmNvMmdvYjhMTnQtN2tlaHhuZGVwclJiakJkOFQwN3FfZnNiMWJ6Y21QeTB0RmZCdFlLUW0tT2U1Zm96cGdtRDRMRy1BNF9ybXM4bzlVVXhKVGNTNkpnQXFVY1NZd0Jqb2hs?oc=5",
+   "fp": "2027 enterprise first float half meta muse plans reportedly version",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+   "fp": "delays its openai reportedly smart speaker",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+   "fp": "business delays mulls openai potential reportedly smart speaker use",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//npr.org/2026/11/17/nx-s1-6043079/california-sues-openai-over-ai-agents-hacking-a-software-platform",
+   "fp": "against agents california lawsuit openai over rogue",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMiqgFBVV95cUxNSVk1bFYyTEVWT2lPenlvU1BaYzJmNDVtcmFTUVRoTXdod2FNTkh1Um85ZnFhellqaEhUM3NrR2hlQzZzUFAwMXR6MmFxVktXcXZUeEF3U0ZpYUkyTXJ0NFhNd21yQkF5UDJ1blEzR0pucGJUMC16ZXFpZGVoWG9RZDlhYXhQRHlkVTRKdVUtbml1RVIzN282VjFhTWtJZHlQdXdWLUIyZDNKdw?oc=5",
+   "fp": "agentic agents california for means openai rogue what",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//ogletree.com/insights-resources/blog-posts/colorado-ai-rules-take-effect-january-14-2027-amid-ag-concerns",
+   "fp": "2027 colorado effect january rules take",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMitAFBVV95cUxQTjVDZkZxb1FqMHlZb1JZcllVWW54bGM2YnVqeEExTjdrOWFnZlJkc191bWNBa0wwT1NkV29WZ0IyRVR0ZzIwREpmVlJNRWhDWm5YZmNvSjAzTDhLc2xCSlhmZG5XYS0yS2p6U0NpenpIcUtKcFFoNXRyZnBrQTF1WVdVMUhoVEt5aDkyMDFCS3pLMDdjcTN2ZjRIUi03M2h5YUQ0UnQ5U1pBMG00YzhzTkIzS3Y?oc=5",
+   "fp": "2027 amid colorado concerns effect january rules take",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "fp": "center congress data law louisiana meta new permitting tests",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "fp": "center congress data law massive metas new permitting putting test the",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+   "fp": "developers meta model muse opens voice",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+   "fp": "app metas muse the voice wants your",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "",
+   "fp": "after anthropic confirms cyberattack mercor pause second this year",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMisAFBVV95cUxQUTByMmlDOXBFekVtQXEzVTB2T0EtdGNSZHRJV3FZaEJSZFJMcmxEc2RGdTlwczlSeV80SEpJRW5MNi1BUFVqSjdxLXJRbWR1OXNkeDE3UDdpTmNWMzdfbTdSUUpVTXE4ZFlJM0NldVowQ2sxZUo2SDFsTmUzYUtfSWlISVN4Zmh0czlraWlWZVNYYlY2V0Z3b3oxQ0RUSGl6X1pNLUpWUjRpMVNCT1Z0aw?oc=5",
+   "fp": "after anthropic confirms cyberattack mercor pause second startup this year",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "",
+   "fp": "anthropic chatbot debates deserve its might rights whether",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMihAFBVV95cUxNLWlHanY2NElKbU1RaVdkVW12OXFubGxiYmdHQlBaNE1uN1FKUnFidmhsekdXbjZ0aC1ubmJBd3B2RTZ0QUZ0N2UtYzRUWGxDdk1BWmJ2bWpQTVJHbi1HMjR6M3diX3dLNnV2b20tREh3cElzdzJ2dHJoMjlKaUI2UHVuYUQ?oc=5",
+   "fp": "anthropic chatbot debates deserve might rights whether",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "",
+   "fp": "china rulebook the writing",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMiekFVX3lxTE5aTTJhVGhqZXd1eFhjS1pSRVp0RGhTV1BSR18tWXJ3aUFJUW90TVZ2ejFxdFhmQTZoeHFlNk5kMWl6NWR5dUh0X2hUWGE4RzhuTEJESjF3ZnJxTVM5M3BrV2lCUU1mQmlnSWRtdEZxOW9ZQ0d6ZmV1SF9n?oc=5",
+   "fp": "china rulebook the writing",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//msn.com/en-us/news/technology/anthropic-co-founder-says-ai-will-ramp-up-in-2027-so-get-some-sleep/ar-AA2jOivr",
+   "fp": "2027 anthropic clark founder jack ramp says will",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//msn.com/en-us/news/technology/anthropic-co-founder-says-ai-will-ramp-up-in-2027-so-get-some-sleep/ar-AA2jOivr",
+   "fp": "2027 anthropic founder get ramp says sleep some will",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "",
+   "fp": "21b demand fiscal micron net posts profit",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMi-gFBVV95cUxOSTVWVDhaNS1nWHFVeHNWUnEtOTJnSmlrWWY1b1l2U0loclVJVjVqRFlockJhbVFpVUdkWEJaSktvbHd2RVh3emdoelZKSFhRWnVzekIxQ1JjWkJEbVVxRnUxWjYzMENwMkdaUE9WLXFmcFVELTk5WVgtSHJ6YlJmM05pNWxfWkxUQlVqRnB0LTNncmNoVE1uRUd6YzFlSmU0UlBaQlNiSjZoN2Zxczd1M0hYb2JFZm5BLTFDZEx1NXBjbUUtV1FuUzlnNUdndktTQUhYeGtORUFSZWJOX0h2VExWWDJ0Smw2akFua20wOEpyZUN2d01kN2VR?oc=5",
+   "fp": "21b demand driven micron net profit records",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "",
+   "fp": "bets cure diseases nonprofit openai",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMikAFBVV95cUxQbl9LV0ZTeUR0Tk1JazBnTjBPN2pEVGd2RDQ4WWdOWERZcjVGZjZ3NkdkVGM0SWg0Z3hHcDhIMC1Tb3VjX2JRenN3dmJxVGNLZ0lVbkxla29UUDl6bGRMSllIQ2NBSThXNndTRnhQRGdnVnJvRnlMeU5mWUFBWS1SZmpXeEd4dzZjLU1mTThERVE?oc=5",
+   "fp": "betting can cure diseases nonprofit openais",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "",
+   "fp": "agents and anthropic compete google meta openai voice",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMidkFVX3lxTE10N0ZTdHJPakxPdzFwMVVDbzNwTjFweENYUGpwUk9FUUZZeG9VU2ZLZy1QT1N5cUtPSzFvUFAxSnBpVHB5Z0RVdDc2SXBVWlZFLUJNOTZGSFVONDBhRTY3c09OM3BpT0c2SmRLb0lPdEprdFZtYlE?oc=5",
+   "fp": "agent anthropic google keyboard meta openai voice wage war without working",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "",
+   "fp": "lawmakers maine race regulate",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMiugFBVV95cUxQZTNQci1Pc1didWlKZDd0WHM3aTFKNHh4dGFWOXJDNGljTU1lWEpNYUdWTURJbXB4STdJWWtmRjhVZEU0SmpPSENtcW0yem1pNkJoRVBqM3d4UXozckhqYllDblg4aVEtbmlfYkVwQXJxZnhqMjVWemhTZ2UySUN6SDY0dS1YcmR3bFJPZ0ZxTEtuQ1ltb2wwNVc0TmZZOHBTLWJONmpBSHNxN1A1M3dvLTJsaV9ERF9FekE?oc=5",
+   "fp": "ahead before further government lawmakers maine pulls race rein",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "",
+   "fp": "airlines boost revenue ticket turn",
+   "at": "2026-12-18T07:02:47.462220+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMitgFBVV95cUxPbHM5eWlGX2o4RU9vcW9kS2hkVU5GV00tb3REUzhxeE1DUW9RMEtHRUpJdUdXYUxzX1Q0LUVBM1Awc3prZ3JCVWstSktBNFF6dXJBa2VVeHFDUkFtVGxrYjloeUUtUkdiSWplbmpWb0hMa3NnNVlaa0ppTUZFUDRsaWZyOUQ0cS1EbTdxQS04TDU0SDVlZXhOMG9yTEZneDYzRkdDUXhGa25NR2xHQlpkOGJjQTRkQQ?oc=5",
+   "fp": "airlines and boost fares fears over privacy raising revenue ticket turn",
+   "at": "2026-12-18T07:02:47.462220+00:00"
   }
  ],
  "last_date": "2026-12-04",
