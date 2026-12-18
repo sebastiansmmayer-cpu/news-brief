@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-17T07:06:57.302913+00:00",
+ "last_run": "2026-12-18T07:07:20.717840+00:00",
  "seen": [
   {
    "url": "//ledgerinsights.com/sec-proposes-rules-for-brokers-to-hold-crypto-alongside-securities",
@@ -2350,6 +2350,366 @@
    "url": "//news.google.com/rss/articles/CBMikgFBVV95cUxORzd0RkVPMWMxTGJEeWxMSlZyYkRLc3UtOWV0WlZYOTRXMGhKd1I1TlRTNUMydXlIVVVJS2dnRy1uVzFjTUdCOV9aZ2VubnNJbHQyM3Q2VWZJR1JWVVVWdlBkc1hlTl9BTFhLQVBDNkVJRHZxc0E3OUtMeTZDUXBBLVk3cDZJSTktR1lrRnkyX1gyQdIBWEFVX3lxTE9XTHpQcUwwYVVoWFE4NVBMUjNtR1VIRHE0RzNwSjZwRG9hS05uY0NXSU1OeTFKa3hTWVBYWU5YRTVuRkNWVTVqbjVDZGR0Y0xmUmgzcFhncXo?oc=5",
    "fp": "atms austrac bars crypto cryptolink from running",
    "at": "2026-12-17T07:06:57.302913+00:00"
+  },
+  {
+   "url": "//msn.com/en-us/news/other/crypto-thefts-soar-past-9bn-to-new-high-researchers-say/ar-AA2jOYWR",
+   "fp": "10bn 2026 binance crypto driven heist hit record thefts",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//msn.com/en-us/news/other/crypto-thefts-soar-past-9bn-to-new-high-researchers-say/ar-AA2jOYWR",
+   "fp": "9bn crypto high new past researchers say soar thefts",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//finance.yahoo.com/markets/crypto/articles/sec-just-blessed-defi-lending-184603444.html",
+   "fp": "are bitcoin defi ether lending nearly not pools sec securities some staff",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMilgFBVV95cUxOM21rbUY0aWZwbEpIMnhBeHdxeS0zMlVVbXVMTHBwTFBpa1FSS055N05JY3h4WGhKbFhsa0xWczBpakplNUhDN3loMlUyWE1QZElZMlNkcGhwNnFXQTB2QlNyMTZldDlKZUN4YmNNX3cyd1JUakkxaXFEVFAtR1hZZUVzNzJ6YjJXWWFVVUtfZlV5VXRGcHc?oc=5",
+   "fp": "bitcoin crypto dec defi development ethereum jumps major market nearly sec surges today",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+   "fp": "attack bitcoin cryptography devastating ethereum found foundation more much says",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+   "fp": "attack bitcoin cryptography devastating ethereum found foundation more much",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms",
+   "fp": "22nd adopts crypto firms package russia sanctions targeting",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms",
+   "fp": "22nd adopts crypto firms package russia sanctions targeting",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
+   "fp": "45k bitcoin rally reclaims stocks tech",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
+   "fp": "45k bitcoin china chip optimism rally reclaims stocks tech",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//finance.yahoo.com/markets/crypto/articles/kevin-o-leary-warns-bitcoin-054900788.html",
+   "fp": "000 bitcoin could easily fall kevin leary warns",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//finance.yahoo.com/markets/crypto/articles/kevin-o-leary-warns-bitcoin-054900788.html",
+   "fp": "000 after bitcoin could crash easily heres investors kevin oleary spooking talks them top warns whats with",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+   "fp": "after bitcoin brazil hack mercado reopens six weeks withdrawals",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+   "fp": "after bitcoin brazils crypto hack mercado reopens six weeks withdrawals",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation",
+   "fp": "and brazil close crypto gaps move regulation russia",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation",
+   "fp": "brazil close crypto gaps move regulation russia",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+   "fp": "and com contracts crypto nebraska over sports sues underdog",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872?x=1",
+   "fp": "and com contracts crypto markets nebraska over prediction sports sues underdog",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "",
+   "fp": "billion bitcoin etf ethereum fades outflows outperforms rally top",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMihAFBVV95cUxOcndhdUxRRjNOVmdyaXI3NTRIa3ZFeThpQ0JBZUNOYWNhY0dSX3g0N0tLa1ZoQ19WR05zaTdzRDFzMWh6ZW05WEFyVUdQWFN1eUJVWkF3TVpCcndqQXJ0UGJFaWtJZkFQZmltWkhwTms0MGNUVlZKWW1MMWtZMm9NNlZhbU0?oc=5",
+   "fp": "and billion bitcoin chain etf ethereum fades outflows outperforms rally the top",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "",
+   "fp": "2002 balchunas bitcoin etf likens qqq slump",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMioAFBVV95cUxPa0ZQZW9SdXEydDFsUzY1cmkzYU8xTWRRcVVqdklaSEc1SjlSQW5yNjh1NHQwVjB2N2hObHhjb2FNaEVHbTVfdXY0WEswSXFHU2FKTU1HT20ySEFtY2J6eFFoVEh0RzZYb3lsemFOZ0oxQWFXMW1Za01Qa19YZUVGVDFNYlFzbnliQUJUTjRKdlBIVXVuV0dnSEhvOTlGQ2Yy?oc=5",
+   "fp": "2002 balchunas bitcoin etf fed likens qqq rattles slump stocks",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "",
+   "fp": "and bitcoin bonds fidelity month places returns swapped timmer",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMickFVX3lxTE0zSGI0cVJWdDVmVm5OTU85SHU1RVRJMXFGSUh5aVp2VTdhWXJPSmp2WFB3SGMteE1SWWNCa0htbmRWODBKdnBVdGYwQ0R1eU04RkltWWJraUdSV3FGd1dZZERHNmw4VkJfU3puQnV1XzhrQQ?oc=5",
+   "fp": "and bitcoin bonds fidelity have month places returns says swapped timmer",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "",
+   "fp": "action against and court crypto over poland romania rules threatens unfinished",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMiVkFVX3lxTE42RWZxVExHVjMzY21vSUJianNKNHZGZmFxQmNEY3NFTTh6UTRid1lId3MzMk9PeVhBbU1wYWFBd29FbkN4QU1qeElXaWlSeC16QmV0eFBB?oc=5",
+   "fp": "action against and court crypto over poland romania rules threatens unfinished",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//247wallst.com/investing/2026/12/17/88-of-the-trump-familys-crypto-fortune-is-now-gone",
+   "fp": "crypto family fortune gone the trump",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//247wallst.com/investing/2026/12/17/88-of-the-trump-familys-crypto-fortune-is-now-gone",
+   "fp": "crypto familys fortune gone now the trump",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "",
+   "fp": "crypto cysec highlights investor new safeguards",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMimAFBVV95cUxQUGVpVGlfelkyYkJPOFRYczhLNU1wN2ltYzVvVTVzT1pKaUJCMkItemVjLTE1NGU2clRNQ2g1cEI0amVyRHhGeFk2VFd0Q3I5QmhhdzJyUFdrNFFiSEo3ToVkVEhwNnFXQTB2QlNyMTZldDlKZUN4YmNNX3cyd1JUakkxaXFEVFAtR1hZZUVzNzJ6YjJXWWFVVUtfZlV5VXRGcHc?oc=5",
+   "fp": "attention crypto cysec draws investor new safeguards",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "",
+   "fp": "crypto effect exchange new oversight rules take tightens vietnam",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMid0FVX3lxTE9PQUZEMXRPc29nR3VWWExnYkFzdFNfRlBtZmpGYTI0SEVOb2I1cGF4UUQ3MkFicDllMm9xREY0ZFJnY09POFdxSTRGT2lYdVdmOVNCRVlxYzVGZ1dPTFAtTU12UEZVX0hUTzVIRjVpLTFGUkFUZE1N?oc=5",
+   "fp": "crypto effect exchange new oversight rules take tightens vietnam",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "",
+   "fp": "cabinet crypto dec decision germany tax",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMi2gFBVV95cUxQMjA0cWd5N2o2Y21OR0Ixb0NhRzRvMnRWUm9yUEYxcUxqZkNrdVVuZ3p6ZFktbFhacUxITVVLV0JnbzVyTFQ5UGtIeTd2eVdWSWE5cDhjWFczei1QcllSU1duckl3b1hEaU9iekhPZndQRkJDNW5hWVJkSmJkdGR1VkhSdTJwREJ3MjRoa3hYcEQ5T1cwc0lya1dkOGlLR3NCYVBDLUM4ZWN6UEppbmhfTXZNbk1WOU5nWVVILVV0cldmYUJEendvaGI2dWF3dUpQVGJnaG5CRjd2UQ?oc=5",
+   "fp": "2027 bedeutet das dezember fur januar kabinettsbeschluss kaufe kein krypto steuer was",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "",
+   "fp": "asset bitcoin increasingly institutions reserve strategic view",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMijAFBVV95cUxQWEl3SU1rTVFCbFB6dEQ2a25ZakNEcFJ0X1lhclIyaWEtaUdOT0d2OUUxVC1Sa0ZTVm84YVBlcDBIVDlKVzF0aGZUTkVrU3FWUXhUUWtCMVAtTFRJcmNWM0RZUWRfWERXazdjMXVoaEUwX1NjaVM1bVl6bDZEcWR2UVBHZlhHZmx3MnlNYw?oc=5",
+   "fp": "asset bitcoin increasingly institutional investors reserve strategic view",
+   "at": "2026-12-18T07:07:15.106954+00:00"
+  },
+  {
+   "url": "//msn.com/en-us/news/other/crypto-thefts-soar-past-9bn-to-new-high-researchers-say/ar-AA2jOYWR",
+   "fp": "10bn 2026 binance crypto driven heist hit record thefts",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//msn.com/en-us/news/other/crypto-thefts-soar-past-9bn-to-new-high-researchers-say/ar-AA2jOYWR",
+   "fp": "9bn crypto high new past researchers say soar thefts",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//finance.yahoo.com/markets/crypto/articles/sec-just-blessed-defi-lending-184603444.html",
+   "fp": "are bitcoin defi ether lending nearly not pools sec securities some staff",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMilgFBVV95cUxOM21rbUY0aWZwbEpIMnhBeHdxeS0zMlVVbXVMTHBwTFBpa1FSS055N05JY3h4WGhKbFhsa0xWczBpakplNUhDN3loMlUyWE1QZElZMlNkcGhwNnFXQTB2QlNyMTZldDlKZUN4YmNNX3cyd1JUakkxaXFEVFAtR1hZZUVzNzJ6YjJXWWFVVUtfZlV5VXRGcHc?oc=5",
+   "fp": "bitcoin crypto dec defi development ethereum jumps major market nearly sec surges today",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+   "fp": "attack bitcoin cryptography devastating ethereum found foundation more much says",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+   "fp": "attack bitcoin cryptography devastating ethereum found foundation more much",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms",
+   "fp": "22nd adopts crypto firms package russia sanctions targeting",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms",
+   "fp": "22nd adopts crypto firms package russia sanctions targeting",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
+   "fp": "45k bitcoin rally reclaims stocks tech",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
+   "fp": "45k bitcoin china chip optimism rally reclaims stocks tech",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//finance.yahoo.com/markets/crypto/articles/kevin-o-leary-warns-bitcoin-054900788.html",
+   "fp": "000 bitcoin could easily fall kevin leary warns",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//finance.yahoo.com/markets/crypto/articles/kevin-o-leary-warns-bitcoin-054900788.html",
+   "fp": "000 after bitcoin could crash easily heres investors kevin oleary spooking talks them top warns whats with",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+   "fp": "after bitcoin brazil hack mercado reopens six weeks withdrawals",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+   "fp": "after bitcoin brazils crypto hack mercado reopens six weeks withdrawals",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation",
+   "fp": "and brazil close crypto gaps move regulation russia",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation",
+   "fp": "brazil close crypto gaps move regulation russia",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+   "fp": "and com contracts crypto nebraska over sports sues underdog",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+   "fp": "and com contracts crypto markets nebraska over prediction sports sues underdog",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "",
+   "fp": "billion bitcoin etf ethereum fades outflows outperforms rally top",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMihAFBVV95cUxOcndhdUxRRjNOVmdyaXI3NTRIa3ZFeThpQ0JBZUNOYWNhY0dSX3g0N0tLa1ZoQ19WR05zaTdzRDFzMWh6ZW05WEFyVUdQWFN1eUJVWkF3TVpCcndqQXJ0UGJFaWtJZkFQZmltWkhwTms0MGNUVlZKWW1MMWtZMm9NNlZhbU0?oc=5",
+   "fp": "and billion bitcoin chain etf ethereum fades outflows outperforms rally the top",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "",
+   "fp": "2002 balchunas bitcoin etf likens qqq slump",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMioAFBVV95cUxPa0ZQZW9SdXEydDFsUzY1cmkzYU8xTWRRcVVqdklaSEc1SjlSQW5yNjh1NHQwVjB2N2hObHhjb2FNaEVHbTVfdXY0WEswSXFHU2FKTU1HT20ySEFtY2J6eFFoVEh0RzZYb3lsemFOZ0oxQWFXMW1Za01Qa19YZUVGVDFNYlFzbnliQUJUTjRKdlBIVXVuV0dnSEhvOTlGQ2Yy?oc=5",
+   "fp": "2002 balchunas bitcoin etf fed likens qqq rattles slump stocks",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "",
+   "fp": "and bitcoin bonds fidelity month places returns swapped timmer",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMickFVX3lxTE0zSGI0cVJWdDVmVm5OTU85SHU1RVRJMXFGSUh5aVp2VTdhWXJPSmp2WFB3SGMteE1SWWNCa0htbmRWODBKdnBVdGYwQ0R1eU04RkltWWJraUdSV3FGd1dZZERHNmw4VkJfU3puQnV1XzhrQQ?oc=5",
+   "fp": "and bitcoin bonds fidelity have month places returns says swapped timmer",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "",
+   "fp": "action against and court crypto over poland romania rules threatens unfinished",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMiVkFVX3lxTE42RWZxVExHVjMzY21vSUJianNKNHZGZmFxQmNEY3NFTTh6UTRid1lId3MzMk9PeVhBbU1wYWFBd29FbkN4QU1qeElXaWlSeC16QmV0eFBB?oc=5",
+   "fp": "action against and court crypto over poland romania rules threatens unfinished",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//247wallst.com/investing/2026/12/17/88-of-the-trump-familys-crypto-fortune-is-now-gone",
+   "fp": "crypto family fortune gone the trump",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//247wallst.com/investing/2026/12/17/88-of-the-trump-familys-crypto-fortune-is-now-gone",
+   "fp": "crypto familys fortune gone now the trump",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "",
+   "fp": "crypto cysec highlights investor new safeguards",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMimAFBVV95cUxQUGVpVGlfelkyYkJPOFRYczhLNU1wN2ltYzVvVTVzT1pKaUJCMkItemVjLTE1NGU2clRNQ2g1cEI0amVyRHhGeFk2VFd0Q3I5QmhhdzJyUFdrNFFiSEo3OW1JRGJfWFR3b3dpWEVoeTUwTE5fMmd5a3ptVEk0SkNBa2dUamtHTlQ1dllFSTZJdnlPbUNsVC00cw?oc=5",
+   "fp": "attention crypto cysec draws investor new safeguards",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "",
+   "fp": "crypto effect exchange new oversight rules take tightens vietnam",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMid0FVX3lxTE9PQUZEMXRPc29nR3VWWExnYkFzdFNfRlBtZmpGYTI0SEVOb2I1cGF4UUQ3MkFicDllMm9xREY0ZFJnY09POFdxSTRGT2lYdVdmOVNCRVlxYzVGZ1dPTFAtTU12UEZVX0hUTzVIRjVpLTFGUkFUZE1N?oc=5",
+   "fp": "crypto effect exchange new oversight rules take tightens vietnam",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "",
+   "fp": "cabinet crypto dec decision germany tax",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMi2gFBVV95cUxQMjA0cWd5N2o2Y21OR0Ixb0NhRzRvMnRWUm9yUEYxcUxqZkNrdVVuZ3p6ZFktbFhacUxITVVLV0JnbzVyTFQ5UGtIeTd2eVdWSWE5cDhjWFczei1QcllSU1duckl3b1hEaU9iekhPZndQRkJDNW5hWVJkSmJkdGR1VkhSdTJwREJ3MjRoa3hYcEQ5T1cwc0lya1dkOGlLR3NCYVBDLUM4ZWN6UEppbmhfTXZNbk1WOU5nWVVILVV0cldmYUJEendvaGI2dWF3dUpQVGJnaG5CRjd2UQ?oc=5",
+   "fp": "2027 bedeutet das dezember fur januar kabinettsbeschluss kaufe kein krypto steuer was",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "",
+   "fp": "asset bitcoin increasingly institutions reserve strategic view",
+   "at": "2026-12-18T07:07:20.717840+00:00"
+  },
+  {
+   "url": "//news.google.com/rss/articles/CBMijAFBVV95cUxQWEl3SU1rTVFCbFB6dEQ2a25ZakNEcFJ0X1lhclIyaWEtaUdOT0d2OUUxVC1Sa0ZTVm84YVBlcDBIVDlKVzF0aGZUTkVrU3FWUXhUUWtCMVAtTFRJcmNWM0RZUWRfWERXazdjMXVoaEUwX1NjaVM1bVl6bDZEcWR2UVBHZlhHZmx3MnlNYw?oc=5",
+   "fp": "asset bitcoin increasingly institutional investors reserve strategic view",
+   "at": "2026-12-18T07:07:20.717840+00:00"
   }
  ]
 }

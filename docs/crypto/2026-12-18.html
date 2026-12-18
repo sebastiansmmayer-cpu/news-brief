@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crypto brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Friday, 18 December · Morning</div>
+  <h1>Crypto brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Chainalysis: record ~$10bn of crypto stolen in 2026, driven by the $6.4bn Binance heist.</span></li><li class="top"><span class="n">2</span><span>SEC staff say certain permissionless onchain lending pools are not securities offerings.</span></li><li class="top"><span class="n">3</span><span>Bitcoin and Ethereum rose Dec. 17; Bitcoin reclaimed $45K while sentiment stayed at extreme fear.</span></li><li class="top"><span class="n">4</span><span>Ethereum Foundation says it found a more devastating attack on Bitcoin&#x27;s secp256k1 cryptography.</span></li><li class="top"><span class="n">5</span><span>EU&#x27;s 22nd Russia sanctions package targets crypto payment networks tied to A7.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-8">Hacks &amp; security</span><span class="meta">BBC / Reuters · 17 Dec</span></div><h3>Crypto thefts hit a record ~$10bn in 2026, driven by Binance heist</h3><p>Blockchain researchers at Chainalysis report a record of about $10 billion in crypto stolen in 2026, more than double 2025, with hacks of crypto services making up nearly $9 billion. The $6.4 billion Binance hot-wallet heist on 29 October accounts for roughly 65% of the total. Suspected North Korean hackers are linked to nearly $8 billion across 41 attacks; Chainalysis says attribution is suspected, not confirmed.</p><a class="read" href="https://www.msn.com/en-us/news/other/crypto-thefts-soar-past-9bn-to-new-high-researchers-say/ar-AA2jOYWR" target="_blank" rel="noopener noreferrer">Read at BBC / Reuters</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">Yahoo Finance · 17 Dec</span></div><h3>SEC staff: some DeFi lending pools are not securities; Bitcoin up 4.5%, Ether nearly 10%</h3><p>The SEC&#x27;s Division of Corporation Finance said supplying crypto to certain permissionless onchain lending pools is not an offer or sale of a security, provided no one can materially affect the pool&#x27;s returns. The statement is nonbinding staff guidance, not a Commission rule. A market wrap headlined the day with Bitcoin up 4.5% and Ethereum nearly 10%; the sources found did not directly tie the price moves to the statement.</p><a class="read" href="https://finance.yahoo.com/markets/crypto/articles/sec-just-blessed-defi-lending-184603444.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Finance</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">DeFi &amp; tech</span><span class="meta">Decrypt · 17 Dec</span></div><h3>Ethereum Foundation says it found a &#x27;much more devastating&#x27; attack on Bitcoin&#x27;s cryptography</h3><p>Justin Drake disclosed at a Dec. 16 webinar an attack on secp256k1, the curve securing Bitcoin and Ethereum, that is more severe than an AI-assisted method by Tsinghua researcher Kaiyi Zhang. He did not say whether private keys could be recovered or at what cost, and seven experts are still assessing it before publication. Drake said Binance was moving into &#x27;bunker mode&#x27; and urged Tornado Cash users to withdraw within days; Ethereum&#x27;s Hegotá upgrade, targeted for Q1 2027, would allow quantum-resistant keys.</p><a class="read" href="https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin" target="_blank" rel="noopener noreferrer">Read at Decrypt</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">Cointelegraph · 17 Dec</span></div><h3>EU adopts 22nd Russia sanctions package targeting crypto firms</h3><p>The EU expanded its Russia sanctions to target crypto payment networks linked to A7 and to ban transactions with platforms in Kyrgyzstan.</p><a class="read" href="https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">Cointelegraph · 17 Dec</span></div><h3>Bitcoin reclaims $45K as tech stocks rally</h3><p>Bitcoin rose alongside technology stocks on US-China chip optimism and reclaimed $45,000. The Crypto Fear &amp; Greed Index stayed in &#x27;extreme fear&#x27; ahead of the ECB&#x27;s rate decision.</p><a class="read" href="https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Bitcoin</span><span class="meta">Yahoo Finance · 17 Dec</span></div><h3>Kevin O&#x27;Leary warns Bitcoin could &#x27;easily&#x27; fall to $25,000</h3><p>O&#x27;Leary says Bitcoin could easily drop to $25,000 after talks with top investors. He estimates the share of institutional investors voicing quantum-computing concerns has risen from 10% to 25% in two years.</p><a class="read" href="https://finance.yahoo.com/markets/crypto/articles/kevin-o-leary-warns-bitcoin-054900788.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Finance</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Exchanges &amp; companies</span><span class="meta">Decrypt · 17 Dec</span></div><h3>Brazil&#x27;s Mercado Bitcoin reopens withdrawals six weeks after hack</h3><p>The Brazilian exchange has cleared Bitcoin, Ethereum and USDT withdrawals, with 188 of 220 currencies unrestricted. Other coverage puts the hack at about $49 million.</p><a class="read" href="https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack" target="_blank" rel="noopener noreferrer">Read at Decrypt</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Stablecoins</span><span class="meta">Cointelegraph · 17 Dec</span></div><h3>Russia and Brazil move to close gaps in crypto regulation</h3><p>Russian lawmakers approved a stablecoin tax exemption. Brazil&#x27;s Senate passed a bill to shield customers&#x27; crypto assets from corporate creditors.</p><a class="read" href="https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Exchanges &amp; companies</span><span class="meta">The Block · 17 Dec</span></div><h3>Nebraska sues Crypto.com and Underdog over sports contracts</h3><p>Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions against what the state calls illegal online sports betting via prediction-market contracts.</p><a class="read" href="https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872" target="_blank" rel="noopener noreferrer">Read at The Block</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Bitcoin rally fades as ETF outflows top US$1 billion, Ethereum outperforms</h3><p>An On the Chain market wrap says the Bitcoin rally faded while ETF outflows topped US$1 billion and Ethereum outperformed.</p><div class="meta">Yahoo Finance Australia · 18 Dec · summary only</div></li><li><h3>Balchunas likens Bitcoin ETF slump to QQQ in 2002</h3><p>Bloomberg&#x27;s Eric Balchunas compares the Bitcoin ETF slump to the QQQ in 2002 as the Fed rattles stocks, per the headline.</p><div class="meta">Yahoo Finance · 18 Dec · summary only</div></li><li><h3>Fidelity&#x27;s Timmer: Bitcoin and bonds swapped places in 3-month returns</h3><p>Fidelity&#x27;s Jurrien Timmer says Bitcoin and bonds have swapped places in three-month returns.</p><div class="meta">BeInCrypto · 18 Dec · summary only</div></li><li><h3>EU threatens court action against Poland and Romania over unfinished crypto rules</h3><p>The EU is threatening court action against Poland and Romania over unfinished crypto rules.</p><div class="meta">Cryptonews.net · 17 Dec · summary only</div></li><li><h3><a href="https://247wallst.com/investing/2026/12/17/88-of-the-trump-familys-crypto-fortune-is-now-gone/" target="_blank" rel="noopener noreferrer">88% of the Trump family&#x27;s crypto fortune is gone</a></h3><p>One token did most of the damage, but the bigger worry is Trump Media, where a margin call, bitcoin-backed loans and little revenue collide.</p><div class="meta">24/7 Wall St. · 17 Dec</div></li><li><h3>CySEC highlights new EU crypto investor safeguards</h3><p>Cyprus&#x27;s regulator CySEC draws attention to new EU safeguards for crypto investors.</p><div class="meta">Cyprus Mail · 18 Dec · summary only</div></li><li><h3>Vietnam tightens crypto oversight as new exchange rules take effect</h3><p>New exchange rules take effect in Vietnam, tightening oversight of crypto.</p><div class="meta">Crypto News · 18 Dec · summary only</div></li><li><h3>Germany: no cabinet decision on crypto tax on Dec. 16</h3><p>The German cabinet did not adopt a crypto tax decision on Dec. 16; the article looks at what that means for purchases from January 2027.</p><div class="meta">Anwalt.de · 18 Dec · summary only</div></li><li><h3>Institutions increasingly view Bitcoin as a strategic reserve asset</h3><p>finews reports institutional investors increasingly see Bitcoin as a strategic reserve asset.</p><div class="meta">finews.com · 18 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
