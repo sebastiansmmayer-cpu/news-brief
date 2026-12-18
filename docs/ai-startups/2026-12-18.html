@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI startups brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Friday, 18 December · Morning</div>
+  <h1>AI startups brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Ellipsis Health raised a $70M Series B led by CVS Health Ventures and Salesforce.</span></li><li class="top"><span class="n">2</span><span>Mistral released two open-weight models, Nano and Flash 5, aimed at China&#x27;s open-model lead.</span></li><li class="top"><span class="n">3</span><span>Mercor confirmed a security incident; some customers paused projects.</span></li><li class="top"><span class="n">4</span><span>Thinking Machines opened a limited US preview of its real-time Inkling Interaction model.</span></li><li class="top"><span class="n">5</span><span>Ex-X product head Nikita Bier co-founded Foil to tell malicious bots from legitimate AI agents.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">SiliconANGLE · 17 Dec</span></div><h3>Ellipsis Health raises $70M Series B for its Sage AI care manager</h3><div class="about"><div><b>Ellipsis Health</b> · builds the Sage AI care manager for patient outreach; healthcare AI; San Francisco</div></div><p>Ellipsis Health raised $70M, co-led by CVS Health Ventures and Salesforce, bringing total funding above $140M. Sage contacts patients by phone and text to find barriers, close care gaps and flag issues to clinicians; the company says it grew eightfold in a year and recently acquired Kouper Health. The money goes to new risk-identification and medication-support agents; performance figures are self-reported.</p><a class="read" href="https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/" target="_blank" rel="noopener noreferrer">Read at SiliconANGLE</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Europe</span><span class="meta">TechCrunch · 17 Dec</span></div><h3>Mistral takes aim at China&#x27;s open AI dominance with two new models</h3><div class="about"><div><b>Mistral</b> · builds open-weight LLMs for companies; foundation models; Paris</div></div><p>Mistral released two open-weight previews: Nano (95B parameters, 7B active) and Flash 5 (422B, 24B active). Its VP of Science says Flash 5 matches DeepSeek&#x27;s latest model but trails Moonshot&#x27;s Kimi K3.1, while being far smaller. Weights are on Hugging Face under a modified MIT license; benchmarks are mostly vendor-reported.</p><a class="read" href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Trouble &amp; shutdowns</span><span class="meta">TechCrunch · 17 Dec</span></div><h3>Mercor confirms security incident as customers pause projects</h3><div class="about"><div><b>Mercor</b> · supplies expert data labeling and AI training data to labs; data/talent marketplace; US</div></div><p>Mercor says an incident hit &quot;limited parts&quot; of its infrastructure and was contained within 24 hours, but some customers paused a small subset of projects. Google reportedly paused work, and Forbes reported Anthropic did too; Anthropic says it has no evidence its models or customer data were compromised. Mercor won&#x27;t say what data was taken and is ending China sales (under 1% of revenue).</p><a class="read" href="https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Launches</span><span class="meta">TechCrunch · 18 Dec</span></div><h3>Thinking Machines opens limited preview of real-time Inkling Interaction model</h3><div class="about"><div><b>Thinking Machines Lab</b> · builds frontier real-time AI models; founded by ex-OpenAI CTO Mira Murati; US</div></div><p>Mira Murati&#x27;s Thinking Machines launched a limited US preview of Inkling Interaction, a voice, video and screen-sharing model that listens and talks at once. A free web demo is capped at six minutes per session, with an API waitlist; company-reported benchmarks put it level with Google&#x27;s Gemini 4 Live. Reports say it is raising at about a $40B valuation.</p><a class="read" href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">People &amp; founders</span><span class="meta">LetsDataScience · 18 Dec</span></div><h3>Ex-X product head Nikita Bier co-founds Foil to separate AI agents from bad bots</h3><div class="about"><div><b>Foil</b> · builds bot-fraud detection and an agent browser; AI trust/security; US</div></div><p>Foil, co-founded by Nikita Bier with CEO Alain Meier, launched with a fraud-detection product for enterprises and an agent browser. It aims to let legitimate agents through while blocking malicious bots. Coverage doesn&#x27;t explain how detection works, and accuracy claims are unverified.</p><a class="read" href="https://letsdatascience.com/news/nikita-bier-co-founds-foil-to-detect-fraudulent-ai-agents-dfec63be" target="_blank" rel="noopener noreferrer">Read at LetsDataScience</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Trouble &amp; shutdowns</span><span class="meta">TechCrunch · 18 Dec</span></div><h3>India&#x27;s deep tech ambitions collide with its VCs&#x27; risk appetite</h3><p>Copperhead&#x27;s fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026. It points to a gap between the country&#x27;s deep tech ambitions and local VCs&#x27; appetite for risk.</p><a class="read" href="https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Crux raises $100M Series C for its energy finance platform</h3><div class="about"><div><b>Crux</b> · energy finance platform; fintech</div></div><p>Crux raised a $100M Series C to expand its energy finance platform.</p><div class="meta">Unite.AI · 17 Dec · summary only</div></li><li><h3>Vertical Labs launches with $15M seed for engineering AI</h3><div class="about"><div><b>Vertical Labs</b> · AI for engineering; vertical AI</div></div><p>Vertical Labs came out of stealth with a $15M seed round to build AI for engineering work.</p><div class="meta">TokenPost · 17 Dec · summary only</div></li><li><h3>Solid raises $6M seed for AI agents in business operations</h3><div class="about"><div><b>Solid</b> · AI agents for business operations</div></div><p>Solid raised a $6M seed round to expand its AI agents for business operations.</p><div class="meta">Unite.AI · 17 Dec · summary only</div></li><li><h3>LionsBot raises $84.4M Series B2 for cleaning robots</h3><div class="about"><div><b>LionsBot</b> · cleaning robots; robotics</div></div><p>LionsBot raised $84.4M in a Series B2 to broaden its range of cleaning robots.</p><div class="meta">Unite.AI · 18 Dec · summary only</div></li><li><h3>Y Combinator-backed Koyal builds AI filmmaking tools</h3><div class="about"><div><b>Koyal</b> · AI script-to-film tools; video/media; Y Combinator-backed</div></div><p>Koyal uses AI models to turn scripts into films for creators in TV, film and ads, as investors bet on Hollywood production tools.</p><div class="meta">AOL.com · 17 Dec · summary only</div></li><li><h3>Christine Company raises $11.2M Series B for AI shoe manufacturing</h3><div class="about"><div><b>Christine Company</b> · AI-driven shoe manufacturing; South Korea</div></div><p>Christine Company raised an $11.2M Series B to scale AI shoe manufacturing.</p><div class="meta">Dealroom · 18 Dec · summary only</div></li><li><h3>Neuralwatt raises $7M to cut AI data center power waste</h3><div class="about"><div><b>Neuralwatt</b> · data center power optimization; AI infrastructure</div></div><p>Neuralwatt raised $7M to reduce power waste in AI data centers.</p><div class="meta">ESG News · 17 Dec · summary only</div></li><li><h3>UAE freight AI startup Twenty gets pre-seed round led by CE-Creates</h3><div class="about"><div><b>Twenty</b> · freight AI; logistics; UAE</div></div><p>CE-Creates led a pre-seed round in Twenty, a freight AI startup in the UAE.</p><div class="meta">Dealroom · 17 Dec · summary only</div></li><li><h3>Thailand&#x27;s Daywork raises Pre-Series A for AI workforce tools</h3><div class="about"><div><b>Daywork</b> · AI workforce tools; Thailand</div></div><p>Daywork raised a Pre-Series A round to build AI workforce tools.</p><div class="meta">Dealroom · 17 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
