@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Health brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Friday, 18 December · Morning</div>
+  <h1>Health brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Strength training 3+ days weekly linked to ~30% lower 30-day mortality after ED visits.</span></li><li class="top"><span class="n">2</span><span>Observational data tie resistance training to slower biological aging markers.</span></li><li class="top"><span class="n">3</span><span>Pectoral size strongly correlates with bench press strength in trained men.</span></li><li class="top"><span class="n">4</span><span>Animal work proposes FGF21 brain signalling behind protein restriction and longevity.</span></li><li class="top"><span class="n">5</span><span>Lancet analysis flags too much salt and too little fruit as major diet risks.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Training &amp; muscle</span><span class="meta">Journal of Cachexia, Sarcopenia and Muscle · 18 Dec</span></div><h3>Regular strength training linked to fewer emergency visits and lower short-term mortality</h3><p>A nationwide Korean cohort found that muscle-strengthening activity was associated with fewer emergency department visits (HR 0.92) and lower 30-day mortality after ED visits. The strongest link was at 3 or more days a week, with about 30% lower risk than no strengthening activity. It is observational, so it shows association rather than cause; the authors say it may mark general physiological resilience.</p><a class="read" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13874719/" target="_blank" rel="noopener noreferrer">Read at Journal of Cachexia, Sarcopenia and Muscle</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Longevity</span><span class="meta">Yahoo Health · 17 Dec</span></div><h3>Can resistance training slow biological aging?</h3><p>Observational data, such as an analysis of 4,814 US adults, link 90+ minutes a week of strength training to longer telomeres, roughly equal to 3.9 fewer years of biological aging. Evidence is mostly observational or from small trials, so no causal effect is proven. Biological-age measures differ between studies and should not be compared directly.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-1">Training &amp; muscle</span><span class="meta">Bioengineer.org · 17 Dec</span></div><h3>Pectoral muscle size tracks bench press strength in trained men</h3><p>A cross-sectional study in resistance-trained men reports a strong link between pectoralis size and bench press strength. Related 2026 work found correlations of about r = 0.80–0.82 with 10RM strength. It is a correlation, but it suggests that muscle size is a main driver of pressing strength.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-5">Longevity</span><span class="meta">Medical Daily · 18 Dec</span></div><h3>Pennington researchers propose FGF21–brain link between protein restriction and longevity</h3><p>Researchers propose that the hormone FGF21 acts on the brain to mediate how protein restriction extends lifespan in animals. This is a proposed mechanism from animal work, not a recommendation for people, and it is not advice to cut protein.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">Healthline · 17 Dec</span></div><h3>Too much salt and too little fruit raise risk of diet-related death</h3><p>A Lancet-based analysis flags diets high in salt and low in fruit and whole grains as drivers of disease-related deaths, with India as one focus. It supports the usual advice: less salt, more fruit and whole grains.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">Townsville Bulletin · 17 Dec</span></div><h3>Harvard study links some ultra-processed foods to longer life</h3><p>A Harvard study reportedly finds that some ultra-processed food categories are linked to longer life, so not all of them carry the same risk. Details such as cohort size and which foods were involved were not available from the feed snippet.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-8">Personal growth</span><span class="meta">NBC News · 17 Dec</span></div><h3>New research offers clues on why we procrastinate and how to stop it</h3><p>NBC reports new research on the causes of procrastination and ways to reduce it. No details were available beyond the headline.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Training type shaped knee position and jump gains in male basketball players</h3><p>A study compared training types in male basketball players and found they affected knee position and jump gains differently.</p><div class="meta">Bioengineer.org · 18 Dec · summary only</div></li><li><h3>Pets may help emotional well-being, with a catch</h3><p>A study suggests pet ownership is linked to better emotional well-being, but with a caveat.</p><div class="meta">Yahoo News Singapore · 17 Dec · summary only</div></li><li><h3>The promise and limitations of AI chatbots for mental health</h3><p>An overview of what AI chatbots can and cannot do for mental health support.</p><div class="meta">Daily Democrat · 17 Dec · summary only</div></li><li><h3>7 supplements to consider with Ozempic</h3><p>GoodRx lists supplements that people on Ozempic may want to consider, relevant to nutrient gaps on reduced intake.</p><div class="meta">GoodRx · 17 Dec · summary only</div></li><li><h3>98-year-old breaks push-up world record</h3><p>A 98-year-old Englishman set a push-up record; the article covers the training behind it.</p><div class="meta">Runner&#x27;s World · 17 Dec · summary only</div></li><li><h3>F45 scraps cardio-only class as boutiques embrace strength</h3><p>F45 dropped its cardio-only class as gyms shift toward strength and hybrid training.</p><div class="meta">Athletech News · 17 Dec · summary only</div></li><li><h3>Higher healthy food sales linked to better health outcomes</h3><p>A study links higher sales of healthy foods to better health outcomes.</p><div class="meta">News-Medical · 17 Dec · summary only</div></li><li><h3>Stony Brook study details toll of smartphones on teens</h3><p>A Stony Brook study describes the toll of smartphone use on teens.</p><div class="meta">Newsday · 17 Dec · summary only</div></li><li><h3>Brandy Ledford, 57, lifts heavier weights to future-proof her body</h3><p>The actress describes the heavier-weights routine she uses to stay strong with age.</p><div class="meta">Women&#x27;s Health · 17 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
