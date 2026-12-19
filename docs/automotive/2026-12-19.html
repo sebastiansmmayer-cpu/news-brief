@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Saturday, 19 December · Morning</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>EU Parliament backs weaker 2035 car CO2 target; not yet law.</span></li><li class="top"><span class="n">2</span><span>Geely to buy 75% of Volvo&#x27;s Ghent plant for about €343 million.</span></li><li class="top"><span class="n">3</span><span>EU and UK expected to delay post-Brexit EV tariffs by two years.</span></li><li class="top"><span class="n">4</span><span>GM to buy Brazilian plant and invest R$1.4 billion.</span></li><li class="top"><span class="n">5</span><span>CATL sues the Pentagon over its Chinese military company listing.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Reuters · 19 Dec</span></div><h3>GM agrees to buy Brazil factory, invest 1.4 billion reais</h3><p>GM will buy a plant in Horizonte, Ceará, from Comexport, which has built electrified GM models there under contract; the site was formerly Ford&#x27;s. GM plans R$1.4 billion of investment on top of the R$10.5 billion already earmarked for Brazil for 2024–2028. Price was not disclosed, and closing is reportedly expected in H1 2027 pending approvals including CADE.</p><a class="read" href="https://www.regionalmedianews.com/news/national/business/gm-agrees-to-buy-brazil-factory-invest-1-4-billion-reais/" target="_blank" rel="noopener noreferrer">Read at Reuters</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">Reuters · 19 Dec</span></div><h3>CATL sues Pentagon over Chinese military company list</h3><p>CATL sued in federal court in Washington on 17 December to be removed from the Pentagon&#x27;s 1260H list, calling the designation arbitrary and a due-process violation. It says several US auto and energy partners have ended or declined deals since the listing. The label bars direct Pentagon contracts and from 2027 restricts purchases via third parties; other firms have had mixed court results.</p><a class="read" href="https://www.freemalaysiatoday.com/category/business/2026/12/18/chinese-battery-firm-catl-sues-us-over-military-designation" target="_blank" rel="noopener noreferrer">Read at Reuters</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Launches</span><span class="meta">Reuters · 19 Dec</span></div><h3>JAC recalls over 25,000 Maextro EVs over brake pedal flaw</h3><p>JAC is recalling 25,321 Maextro vehicles in China (S800, V800, V680) after regulators found a design flaw in the pedal bracket. Pedals will be replaced free with a redesigned part, with service starting 19 December.</p><a class="read" href="https://www.nst.com.my/world/world/2026/12/1602304/chinas-jac-recalls-over-25000-maextro-evs-due-brake-pedal-flaw" target="_blank" rel="noopener noreferrer">Read at Reuters</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">FOX 7 Austin · 19 Dec</span></div><h3>Texas awards Tesla $40M grant for chip facility at Giga Texas</h3><p>Texas granted Tesla $40 million from its Semiconductor Innovation Fund for a chip research and fabrication facility at Gigafactory Texas. The state puts the project at $8 billion and 500 jobs; no construction timeline has been announced.</p><a class="read" href="https://www.fox7austin.com/news/tesla-gets-40m-texas-grant-build-semiconductor-facility" target="_blank" rel="noopener noreferrer">Read at FOX 7 Austin</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">Yahoo Finance · 18 Dec</span></div><h3>New York Nissan dealer sues automaker over territory expansion</h3><p>A New York Nissan dealer is suing Nissan over the automaker&#x27;s attempt to expand its sales territory.</p><a class="read" href="https://finance.yahoo.com/small-business/articles/york-nissan-dealer-sues-automaker-000523308.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Finance</a></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">Euronews · 19 Dec</span></div><h3>European Parliament backs weaker 2035 car CO2 target</h3><p>MEPs adopted a negotiating position on 15 December (363 for, 189 against, 102 abstentions) that lowers the 2035 car CO2 cut from 100% to an effective 87.5%, with up to 7.5 points met via low-carbon steel credits. Cars running only on eligible renewable or low-carbon fuels would count as zero-emission, and small EU-made EVs would get super credits. It is not law yet: Parliament must still agree a text with governments and the Commission, and member states remain divided.</p><a class="read" href="https://www.euronews.com/2026/12/15/meps-vote-to-scrap-eus-2035-combustion-engine-ban" target="_blank" rel="noopener noreferrer">Read at Euronews</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">electrive.com · 19 Dec</span></div><h3>Geely to take 75% of Volvo&#x27;s Ghent plant</h3><p>Volvo Cars will sell 75% of its Ghent, Belgium plant to Geely Holding (40%) and Geely Auto (35%), valued at a preliminary €343 million; Volvo keeps 25%. It is also selling its Chengdu plant to Geely Auto for 1.428 billion yuan, and both sites keep building Volvo cars under contract. Closing is expected in June 2027, subject to Volvo shareholder approval and regulatory clearances.</p><a class="read" href="https://www.electrive.com/2026/12/18/geely-acquires-volvos-chengdu-plant-and-majority-stake-in-ghent-factory/" target="_blank" rel="noopener noreferrer">Read at electrive.com</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">Reuters · 18 Dec</span></div><h3>EU and UK expected to delay post-Brexit EV tariffs by two years</h3><p>Sources told Reuters the EU and UK are expected to agree on Monday to a two-year delay of the post-Brexit EV rules of origin, avoiding 10% tariffs due in January. Carmakers could use supplier declarations until end-2028, with some high-volume makers allowed accounting segregation for batteries through 2029. One industry source said the delay only pushes the same problem to late 2028.</p><a class="read" href="https://uk.news.yahoo.com/eu-uk-expected-agree-two-161327150.html" target="_blank" rel="noopener noreferrer">Read at Reuters</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">electrive.com · 18 Dec</span></div><h3>EMP and Foxconn set up joint venture for Polish EV plant</h3><p>State-backed ElectroMobility Poland and Foxconn have established a joint venture to advance the planned electric car factory in Jaworzno, southern Poland.</p><a class="read" href="https://www.electrive.com/2026/12/18/emp-and-foxconn-establish-joint-venture-for-polish-ev-plant/" target="_blank" rel="noopener noreferrer">Read at electrive.com</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">EVs &amp; batteries</span><span class="meta">electrive.com · 18 Dec</span></div><h3>Dürr and UniverCell to test dry coating for battery cells</h3><p>Plant engineer Dürr and German cell maker UniverCell agreed a development partnership on dry coating of electrodes. The project is scheduled to run for around six months.</p><a class="read" href="https://www.electrive.com/2026/12/18/durr-and-univercell-test-dry-coating-for-battery-cells/" target="_blank" rel="noopener noreferrer">Read at electrive.com</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>EU nations deadlocked on future of car industry</h3><p>The Economic Times reports EU member states are deadlocked over the future of the car industry.</p><div class="meta">Europe · The Economic Times · 19 Dec · summary only</div></li><li><h3>German car industry: job cuts at VW, BMW and others through 2030</h3><p>aktien.news reports on job cuts planned by German carmakers such as VW and BMW up to 2030.</p><div class="meta">Europe · aktien.news · 18 Dec · summary only</div></li><li><h3>BYD discusses its future in Szeged with Hungarian government</h3><p>Hungary Today reports BYD held talks with the Hungarian government about its future in Szeged.</p><div class="meta">Europe · Hungary Today · 19 Dec · summary only</div></li><li><h3>Mercedes-Benz India cuts prices of imported cars</h3><p>Mercedes-Benz India cut prices of imported cars by up to Rs 65 lakh, reportedly following the India-EU trade deal.</p><div class="meta">Worldwide · MorungExpress · 18 Dec · summary only</div></li><li><h3>Canada&#x27;s zero-emission vehicle sales up 46%</h3><p>Statistics Canada data show annual sales of zero-emission vehicles rose 46% last summer, per CTV News.</p><div class="meta">Worldwide · CTV News · 18 Dec · summary only</div></li><li><h3>Mazda&#x27;s China-built EV exports reach 70,000</h3><p>CarNewsChina reports Mazda&#x27;s China-built EV exports hit 70,000 after a December surge.</p><div class="meta">Worldwide · CarNewsChina.com · 19 Dec · summary only</div></li><li><h3>Driverless Tesla Cybercab crashes in Round Rock</h3><p>KEYE reports a driverless Tesla Cybercab crashed on RM 620 in Round Rock, Texas; no one was hurt.</p><div class="meta">Worldwide · KEYE · 19 Dec · summary only</div></li><li><h3>Tesla loses ground in California DMV Autopilot marketing fight</h3><p>Bloomberg reports Tesla faltered in its California DMV dispute over Autopilot marketing.</p><div class="meta">Worldwide · Bloomberg · 19 Dec · summary only</div></li><li><h3>JSW Group enters electric commercial vehicles with AMPSTAR</h3><p>JSW Group is entering the electric commercial vehicle market with AMPSTAR, investing ₹2,500 crore in a Maharashtra plant.</p><div class="meta">Worldwide · LiveChennai · 19 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
