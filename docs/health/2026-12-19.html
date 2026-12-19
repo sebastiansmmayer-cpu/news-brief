@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Health brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Saturday, 19 December · Morning</div>
+  <h1>Health brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Rapid weight loss cost men twice the protein share in a small study.</span></li><li class="top"><span class="n">2</span><span>Four days of high-fat eating primed inflammation for weeks in mice.</span></li><li class="top"><span class="n">3</span><span>US men reportedly eat 90–100 g protein daily; fiber is the real gap.</span></li><li class="top"><span class="n">4</span><span>Unapproved injectable peptides are spreading among young men and boys.</span></li><li class="top"><span class="n">5</span><span>A new study warns of a risky mistake among GLP-1 users.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">ScienceDaily · 18 Dec</span></div><h3>Rapid weight loss costs more protein, small study finds</h3><p>In a controlled study of 18 men with obesity, protein made up 8.5% of weight lost on a very-low-calorie diet versus 4.2% on a moderate low-calorie diet. Protein loss fell as weight loss continued, suggesting the body adapts. Authors suggest gradual loss may better preserve muscle, but the sample is small and all male.</p><a class="read" href="https://www.sciencedaily.com/releases/2026/12/261216074037.htm" target="_blank" rel="noopener noreferrer">Read at ScienceDaily</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">ScienceDaily · 18 Dec</span></div><h3>A few days of high-fat eating primes inflammation for weeks</h3><p>UCSF researchers (Nature) found mice fed a high-fat diet for four days had amplified skin inflammation, even at normal weight. The effect persisted weeks later, linked to memory T cells in the skin, and lung inflammation also rose. This is mouse data, so human relevance is unproven.</p><a class="read" href="https://www.sciencedaily.com/releases/2026/12/261215075919.htm" target="_blank" rel="noopener noreferrer">Read at ScienceDaily</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">The Times of India · 19 Dec</span></div><h3>Most Americans already eat more protein than the RDA, reports say</h3><p>Reports say US men average 90–100 g of protein a day, while only about 5–6% meet the fiber goal. Outlets attribute it to Harvard, but a search traced the figure to Stanford and NHANES survey data, so the attribution is unclear. Practical point: for most people fiber, not protein, is the bigger gap.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-3">Supplements</span><span class="meta">CBC News · 18 Dec</span></div><h3>Unapproved injectable peptides gain traction among men and boys</h3><p>A Canadian survey reported 13.4% of adolescents and young adults had used peptides, and an IPED survey of 294 men found younger users reported more anxiety, acne and hair loss. The products are unapproved, sold as research chemicals, and sterility isn&#x27;t assured. Researcher Stuart Phillips calls the evidence behind the claims essentially empty.</p><a class="read" href="https://ca.news.yahoo.com/many-injectable-peptides-arent-approved-090024802.html" target="_blank" rel="noopener noreferrer">Read at CBC News</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">Health policy</span><span class="meta">New York Post · 18 Dec</span></div><h3>GLP-1 users may be making a dangerous mistake, study says</h3><p>Per the headline, a new study flags a risky mistake among GLP-1 drug users. Details were not available from the feed, so see the original for specifics.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">Harvard T.H. Chan School of Public Health · 18 Dec</span></div><h3>Tree nuts linked to lower diabetes risk</h3><p>Harvard T.H. Chan School of Public Health reports an association between tree nut intake and lower type 2 diabetes risk. Observational links don&#x27;t prove cause; details come from the summary only.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sleep &amp; recovery</span><span class="meta">SBU News · 18 Dec</span></div><h3>Stony Brook co-leads $11.9M study on sleep health in adults with chronic conditions</h3><p>Stony Brook will co-lead an $11.9 million study to improve sleep health in adults with chronic conditions. It is a funding announcement; no results yet.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Fish, chicken or beef: which protein is best for your brain?</h3><p>EatingWell compares protein sources for brain health. Snippet only.</p><div class="meta">EatingWell · 18 Dec · summary only</div></li><li><h3>A type of sugar linked to 28% higher mortality</h3><p>A study reports 28% higher mortality tied to one type of sugar. Likely observational; details not in the snippet.</p><div class="meta">Audacy · 18 Dec · summary only</div></li><li><h3>Common food compound may counteract stress-driven cancer growth</h3><p>SciTechDaily reports a compound found in many foods may counter stress-driven cancer growth, likely preclinical.</p><div class="meta">SciTechDaily · 18 Dec · summary only</div></li><li><h3>January workout frequency may decide long-term fitness habits</h3><p>Athletech News looks at how January workout frequency shapes lasting habits.</p><div class="meta">Athletech News · 18 Dec · summary only</div></li><li><h3>Top five nutraceutical trends for 2027</h3><p>Industry view of supplement trends for 2027, of interest for what&#x27;s coming in supplements.</p><div class="meta">Nutraceutical Business Review · 18 Dec · summary only</div></li><li><h3>Healthspan over lifespan in aging discussion</h3><p>Nutrition leaders discuss prioritizing healthspan over lifespan.</p><div class="meta">citybuzz - · 18 Dec · summary only</div></li><li><h3>AI flags PTSD risk from a single question</h3><p>University of Cincinnati study says AI can flag patient PTSD risk from one question.</p><div class="meta">University of Cincinnati · 18 Dec · summary only</div></li><li><h3>Young girls absorb diet culture on TikTok, Israeli study finds</h3><p>An Israeli study finds young girls take in diet culture on TikTok without realizing it.</p><div class="meta">The Jerusalem Post · 19 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
