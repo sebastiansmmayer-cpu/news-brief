@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crypto brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Saturday, 19 December · Morning</div>
+  <h1>Crypto brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Chainalysis: record $10B in crypto thefts in 2026, 86% tied to North Korea.</span></li><li class="top"><span class="n">2</span><span>US finalizes rule allowing crypto in retirement plans.</span></li><li class="top"><span class="n">3</span><span>Bitcoin devs drop Tripwire from the Waystone quantum-upgrade plan.</span></li><li class="top"><span class="n">4</span><span>JPMorgan calls bitcoin sentiment extremely bearish as IBIT shorts hit a record.</span></li><li class="top"><span class="n">5</span><span>Reuters: analysts expect bitcoin to stay subdued in 2027.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-8">Hacks &amp; security</span><span class="meta">Decrypt · 18 Dec</span></div><h3>Crypto thefts hit a record $10 billion in 2026, mostly North Korea</h3><p>Chainalysis counts over $10 billion stolen in 2026, more than double 2025&#x27;s $4.34 billion. A $6.4 billion October hack on Binance makes up about 65% of it, and suspected North Korean actors are tied to roughly 86% (about $8 billion). Attackers increasingly target wealthy wallets, and Chainalysis says the real total is likely higher.</p><a class="read" href="https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea" target="_blank" rel="noopener noreferrer">Read at Decrypt</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">DeFi &amp; tech</span><span class="meta">The Block · 19 Dec</span></div><h3>Bitcoin devs revise &#x27;Waystone&#x27; quantum plan, drop Tripwire</h3><p>Developers dropped Tripwire, a mechanism that would eventually have disabled the P-521 curve, after community pushback. The new P2MR output type supports several signature schemes, including a hash-based post-quantum option. Separately, four dormant addresses moved about 2,038 BTC (~$92 million), one of which had held 500 BTC since 2011.</p><a class="read" href="https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197" target="_blank" rel="noopener noreferrer">Read at The Block</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">Reuters · 18 Dec</span></div><h3>Reuters: Bitcoin likely to stay subdued in 2027 after a painful 2026</h3><p>Analysts and industry executives expect macroeconomic and cybersecurity risks to keep weighing on bitcoin next year after a bruising 2026. Reuters&#x27; piece is by Hannah Lang.</p><a class="read" href="https://www.msn.com/en-us/news/other/bitcoin-likely-to-remain-subdued-next-year-after-a-painful-2026/ar-AA2jSY2O" target="_blank" rel="noopener noreferrer">Read at Reuters</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">The Motley Fool · 18 Dec</span></div><h3>US finalizes rule allowing crypto in retirement plans</h3><p>The US government finalized a rule that opens retirement plans to new investments, including crypto. The Motley Fool piece cautions that this doesn&#x27;t mean investors should buy in.</p><a class="read" href="https://www.msn.com/en-us/news/other/the-us-government-just-finalized-a-rule-allowing-crypto-in-retirement-plans-heres-what-crypto-investors-need-to-know/ar-AA2jUvgz" target="_blank" rel="noopener noreferrer">Read at The Motley Fool</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Exchanges &amp; companies</span><span class="meta">Cointelegraph · 18 Dec</span></div><h3>Bitget gets Dubai license for spot and margin trading</h3><p>Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.</p><a class="read" href="https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Exchanges &amp; companies</span><span class="meta">Cointelegraph · 18 Dec</span></div><h3>OKX credits regulated derivatives for European volume surge</h3><p>OKX attributes its European volume growth to regulated derivatives. Coinbase and Kraken have also expanded regulated derivatives offerings in Europe as exchanges compete for traders there.</p><a class="read" href="https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">DeFi &amp; tech</span><span class="meta">The Motley Fool · 18 Dec</span></div><h3>Bitcoin&#x27;s post-quantum upgrade moves forward amid quantum fears</h3><p>Bitcoin developers continue a sweeping post-quantum upgrade. Concerns that quantum computers could crack Bitcoin&#x27;s cryptography added to the recent sell-off.</p><a class="read" href="https://www.fool.com/investing/2026/12/18/bitcoins-post-quantum-upgrade-continues-to-move-forward-but-is-it-a-case-of-too-little-too-late/" target="_blank" rel="noopener noreferrer">Read at The Motley Fool</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>JPMorgan: Bitcoin in &#x27;extreme bearish territory&#x27; as IBIT shorts hit record</h3><p>JPMorgan sees bearish positioning in bitcoin, with short interest on BlackRock&#x27;s IBIT at a record.</p><div class="meta">Benzinga · 18 Dec · summary only</div></li><li><h3>Strategy holds 853,500 BTC</h3><p>Yahoo Finance asks whether Strategy can keep growing its bitcoin holdings, now at 853,500 BTC.</p><div class="meta">Yahoo Finance · 18 Dec · summary only</div></li><li><h3>EU hits Kyrgyzstan with first country-wide crypto ban</h3><p>Bitcoin News reports the EU imposed its first country-wide crypto ban, on Kyrgyzstan.</p><div class="meta">Bitcoin News · 18 Dec · summary only</div></li><li><h3>IRS gives foreign crypto investors tax relief on staking rewards</h3><p>Bloomberg Tax reports the IRS eased tax treatment of staking rewards for foreign investors.</p><div class="meta">Bloomberg Tax · 18 Dec · summary only</div></li><li><h3>Bitcoin spot ETFs end six-day outflow streak</h3><p>TradingView reports a $12.55 million net inflow ending six days of outflows.</p><div class="meta">TradingView · 19 Dec · summary only</div></li><li><h3>Crypto ETFs lose $842.6M as Bitcoin outflows resume</h3><p>Crypto News reports crypto ETFs lost $842.6 million as bitcoin outflows resumed.</p><div class="meta">Crypto News · 19 Dec · summary only</div></li><li><h3>Gala Games Ethereum bridge exploited for about $5.8 million</h3><p>PeckShield says 3.5 billion GALA were minted without authorization and nearly 3,000 ETH (~$4.6 million) went to Tornado Cash.</p><div class="meta">Moomoo · 19 Dec · summary only</div></li><li><h3>FBI ties fake startup CITA Lab to record $6.3B Binance heist</h3><p>Dealroom reports the FBI linked a fake startup to the record Binance theft.</p><div class="meta">Dealroom · 19 Dec · summary only</div></li><li><h3>SEC scraps 20-year-old order protection rule</h3><p>The Crypto Times says the move eases the path for tokenized stock trading.</p><div class="meta">The Crypto Times · 19 Dec · summary only</div></li><li><h3>Bitcoin unrealized losses hit $400 billion</h3><p>Chosun reports unrealized losses at double the 2022 peak.</p><div class="meta">조선일보 · 19 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
