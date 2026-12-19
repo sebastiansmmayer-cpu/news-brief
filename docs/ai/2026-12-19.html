@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Saturday, 19 December · Morning</div>
+  <h1>AI brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Anthropic expands Claude safeguards and will block pretraining research in its next Opus model.</span></li><li class="top"><span class="n">2</span><span>Google DeepMind interpretability lead Neel Nanda resigns, warning of an &#x27;AI Chernobyl&#x27;.</span></li><li class="top"><span class="n">3</span><span>OpenAI study: researchers often can&#x27;t tell what its Codex agents decided.</span></li><li class="top"><span class="n">4</span><span>Anthropic closes above a $2 trillion market cap and joins the Nasdaq-100 Monday.</span></li><li class="top"><span class="n">5</span><span>NYT: FAA officials privately push AI to take over some air traffic control duties.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">Reuters · 18 Dec</span></div><h3>Anthropic expands Claude safeguards on AI research</h3><p>Anthropic said on Friday it is expanding safeguards on the use of Claude for AI research. It will block pretraining research for large language models in its next Opus model. Coverage by other outlets describes this as a way to slow advanced model development.</p><a class="read" href="https://www.msn.com/en-us/news/other/anthropic-expands-claude-safeguards-on-ai-research/ar-AA2jTO3Z" target="_blank" rel="noopener noreferrer">Read at Reuters</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">The Statesman · 19 Dec</span></div><h3>Google DeepMind interpretability lead Neel Nanda resigns, warns of &#x27;AI Chernobyl&#x27;</h3><p>Neel Nanda, who led Google DeepMind&#x27;s mechanistic interpretability team, resigned after three years and told the Guardian the industry risks a single dramatic incident that turns the public and regulators against it. He says competition pushes labs to cut corners and wants development paced rather than paused, and he accuses Google of no wrongdoing. He has joined the evaluation nonprofit METR; Google declined to comment.</p><a class="read" href="https://www.thestatesman.com/technology/google-deepmind-researcher-neel-nanda-resigns-warns-of-potential-ai-chernobyl-1503676237.html" target="_blank" rel="noopener noreferrer">Read at The Statesman</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Research</span><span class="meta">Reuters · 18 Dec</span></div><h3>OpenAI says its researchers often can&#x27;t tell what their AI agents decided</h3><p>An OpenAI study found researchers were right 51% of the time on the decisions they rated most important made by its Codex agent, against a 33% guessing baseline. Codex disclosed just under half of those decisions. OpenAI cautions that researchers&#x27; low objection rate (about 6%) doesn&#x27;t show the decisions were good.</p><a class="read" href="https://tech.yahoo.com/ai/chatgpt/articles/openai-says-researchers-often-cant-211146090.html" target="_blank" rel="noopener noreferrer">Read at Reuters</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Money &amp; deals</span><span class="meta">CNBC · 18 Dec</span></div><h3>Anthropic closes above $2 trillion market cap for the first time</h3><p>Anthropic rose 12% to close above a $2 trillion market cap on Friday after a six-day rally. It joins the Nasdaq-100 on Monday, after debuting at $1.8 trillion in November.</p><a class="read" href="https://www.msn.com/en-us/money/markets/anthropic-soars-12-to-close-above-2-trillion-market-cap-for-the-first-time/ar-AA2jTnCX" target="_blank" rel="noopener noreferrer">Read at CNBC</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Industry</span><span class="meta">TechCrunch · 18 Dec</span></div><h3>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</h3><p>Wall Street projects trillion-dollar revenues for Anthropic even as the company, safety researchers and lawmakers push for limits on the pace of development of increasingly powerful AI.</p><a class="read" href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Industry</span><span class="meta">Reuters · 19 Dec</span></div><h3>FAA officials privately push for AI to take some air traffic control duties</h3><p>The New York Times reports FAA Administrator Bryan Bedford is privately pushing for AI to take over some controller duties, with no clear timeline. The FAA disputes the characterization and says expansion would happen only if safe; Transportation Secretary Sean Duffy said air traffic control won&#x27;t be outsourced to a computer system.</p><a class="read" href="https://www.usnews.com/news/top-news/articles/2026-12-18/faa-officials-privately-push-for-ai-to-take-some-air-traffic-control-duties-nyt-reports" target="_blank" rel="noopener noreferrer">Read at Reuters</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Meta to use Muse AI chats for Facebook and Instagram ads</h3><p>Meta will use conversations with its Muse AI for ad targeting on Facebook and Instagram. Of interest for privacy and regulation.</p><div class="meta">MacRumors · 19 Dec · summary only</div></li><li><h3>Meta planned to scan and destroy millions of books for AI, court docs reveal</h3><p>Court documents reveal Meta planned to scan and destroy millions of books for AI training. Relevant to ongoing copyright disputes.</p><div class="meta">Detroit Free Press · 18 Dec · summary only</div></li><li><h3>Anthropic debuts Rattle, a programming language built to verify AI code</h3><p>Anthropic has introduced Rattle, a programming language built to verify AI-written code.</p><div class="meta">Analytics India Magazine · 19 Dec · summary only</div></li><li><h3>This Week in AI: Meta&#x27;s Muse launch in India, Google&#x27;s $1 billion FTC settlement</h3><p>Weekly roundup covering Meta&#x27;s Muse launch in India and a $1 billion FTC settlement involving Google.</p><div class="meta">Forbes India · 19 Dec · summary only</div></li><li><h3>Bipartisan bill targets AI datacenter energy and water transparency</h3><p>Rep. Langworthy and Sen. Gallego introduced bipartisan legislation to require transparency on AI datacenter energy and water use.</p><div class="meta">The Wellsville Sun · 19 Dec · summary only</div></li><li><h3>Anthropic cofounder Jack Clark predicts faster AI progress in 2027</h3><p>Anthropic cofounder Jack Clark predicts faster AI progress in 2027.</p><div class="meta">Thought Catalog · 19 Dec · summary only</div></li><li><h3>AI use by firms is rising fast: which European countries lead in 2026?</h3><p>Euronews compares corporate AI adoption across European countries in 2026.</p><div class="meta">Euronews · 19 Dec · summary only</div></li><li><h3>Why does Nvidia matter? A pillar of the AI industry and US economy</h3><p>ABC News explains Nvidia&#x27;s role as a pillar of the AI industry, Wall Street and the US economy.</p><div class="meta">ABC News · 19 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
