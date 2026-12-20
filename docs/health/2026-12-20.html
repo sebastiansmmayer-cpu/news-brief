@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Health brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Sunday, 20 December · Morning</div>
+  <h1>Health brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Creatine at 3–5 g daily remains the best-supported supplement for muscle gain.</span></li><li class="top"><span class="n">2</span><span>Observational Korean data link magnesium intake to muscle mass about as strongly as protein.</span></li><li class="top"><span class="n">3</span><span>A small study of adults over 65 ties resistance sessions to a post-workout irisin surge.</span></li><li class="top"><span class="n">4</span><span>Short bursts of vigorous daily activity were linked to 28% lower dementia risk in UK Biobank data.</span></li><li class="top"><span class="n">5</span><span>A protein-rich breakfast shows benefits in small studies, with no large adult trial yet.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-3">Supplements</span><span class="meta">The Australian · 19 Dec</span></div><h3>What creatine does to your body and the dose doctors recommend</h3><p>Typical guidance is a steady 3–5 g a day; Harvard Health says higher loading doses add no advantage and only stress the kidneys. One meta-analysis of 35 studies found 1.1–1.5 kg more lean mass when combined with resistance training. Daily use is considered safe for healthy adults, but people with kidney disease should ask a doctor first. (Summary draws on general creatine coverage, not the original article.)</p><a class="read" href="https://www.harvardhealth.org/exercise-and-fitness/what-is-creatine-potential-benefits-and-risks-of-this-popular-supplement" target="_blank" rel="noopener noreferrer">Read at The Australian</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">Yahoo Health · 19 Dec</span></div><h3>Magnesium may matter for muscle about as much as protein</h3><p>In a study of Korean adults, accounting for magnesium intake made the links of protein and vitamin D with sarcopenia only marginal. Inflammation (CRP) explained about 7% of the magnesium–muscle mass link. It is cross-sectional, so causation is unproven, and the &#x27;as protective as protein&#x27; framing is stronger than the evidence; protein stays the priority for growth.</p><a class="read" href="https://www.mindbodygreen.com/articles/this-overlooked-mineral-may-be-just-as-important-as-protein-for-muscle-health-and-strength" target="_blank" rel="noopener noreferrer">Read at Yahoo Health</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Training &amp; muscle</span><span class="meta">Yahoo Health · 19 Dec</span></div><h3>Strength training triggers brain-boosting hormone irisin</h3><p>30 adults over 65 did 12 weeks of lifting three times weekly at 80% of 1RM. Each session spiked irisin, a muscle-released hormone tied to brain health, though resting levels did not rise. The study is small and I could only find secondary reports, so treat the memory link cautiously.</p><a class="read" href="https://www.mindbodygreen.com/articles/strength-training-triggers-brain-boosting-hormone-study-finds-for-cognitive-health" target="_blank" rel="noopener noreferrer">Read at Yahoo Health</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Longevity</span><span class="meta">SciTechDaily · 20 Dec</span></div><h3>Two minutes of intense daily movement linked to 28% lower dementia risk</h3><p>UK Biobank data on about 31,000 non-exercisers followed ~7 years linked roughly 2 minutes a day of vigorous incidental activity (e.g. brisk stairs) to 28% lower dementia risk, and ~5 minutes to about 50%. It is observational, so it shows association only, and it doesn&#x27;t replace regular exercise.</p><a class="read" href="https://scitechdaily.com/just-2-minutes-of-intense-daily-movement-may-cut-dementia-risk-by-28/" target="_blank" rel="noopener noreferrer">Read at SciTechDaily</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">The Washington Post · 19 Dec</span></div><h3>New research on a surprising benefit of a high-protein breakfast</h3><p>The Washington Post column is paywalled, so only its headline is known. Related recent work: a small Danish study found a protein-rich breakfast raised fullness and concentration, and a conference study in teens linked it to better overall diet quality. Evidence is limited and small-scale.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Early resistance training adds muscle nuclei in growing male rats</h3><p>A rat study found resistance training early in life increased muscle nuclei, which may support later muscle growth. Animal data, so human relevance is unproven.</p><div class="meta">Bioengineer.org · 20 Dec · summary only</div></li><li><h3>A twist on strength training may boost word recall and focus</h3><p>Coverage says a variation of strength training improved word recall and focus. Likely related to the instability-training study below.</p><div class="meta">MindBodyGreen · 19 Dec · summary only</div></li><li><h3>Instability resistance training may improve focus and word recall in older adults</h3><p>Reported study in older adults links resistance training on unstable surfaces to better focus and word recall.</p><div class="meta">gadget.qoo10.co.id · 19 Dec · summary only</div></li><li><h3>Harvard study: some ultraprocessed foods may be healthier choices</h3><p>A Harvard study suggests ultraprocessed foods are not all equal, and some may be better choices than others.</p><div class="meta">KBZK News · 19 Dec · summary only</div></li><li><h3>Eating pattern linked to better memory in older women</h3><p>A study links a particular eating pattern to better memory in older women; it&#x27;s an association, not proof.</p><div class="meta">MindBodyGreen · 19 Dec · summary only</div></li><li><h3>Food linked to fewer depression symptoms</h3><p>A study reports a food linked to fewer depression symptoms; observational findings.</p><div class="meta">DailyVoice.com · 19 Dec · summary only</div></li><li><h3>Muscle: an organ of health, not just strength</h3><p>An article argues muscle supports overall health beyond strength, relevant to training for longevity.</p><div class="meta">The Sumter Item · 19 Dec · summary only</div></li><li><h3>Vivid &#x27;what if&#x27; thoughts may contribute to posttraumatic stress</h3><p>A study finds vivid counterfactual thoughts may feed posttraumatic stress reactions, relevant to stress management.</p><div class="meta">PsyPost · 19 Dec · summary only</div></li><li><h3>Dave Asprey reaches VO2 max of 50 with minimal cardio</h3><p>A profile of a biohacker&#x27;s VO2 max, a key fitness marker; a single anecdote, so limited evidence.</p><div class="meta">BoxLife Magazine · 19 Dec · summary only</div></li><li><h3>Doctor&#x27;s top exercise for women over 50</h3><p>A doctor recommends one key exercise for women over 50; general advice with benefits and how-to.</p><div class="meta">Runner&#x27;s World · 20 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
