@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Health brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Monday, 21 December · Morning</div>
+  <h1>Health brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Fast weight loss cost more body protein than moderate dieting in a small male study.</span></li><li class="top"><span class="n">2</span><span>NZ intercepted $6m of unapproved peptides; users reported kidney injuries and hospitalisations.</span></li><li class="top"><span class="n">3</span><span>Smartwatch calorie estimates can be off by roughly 15–25%; heart rate is more reliable.</span></li><li class="top"><span class="n">4</span><span>Lancet Public Health analysis tied low fruit intake to over seven million deaths in 2023.</span></li><li class="top"><span class="n">5</span><span>GLP-1s, protein and fiber drove 2026 nutrition trends; vitamin D gaps flagged in users.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">Men&#x27;s Journal · 20 Dec</span></div><h3>Losing weight too fast may cost more protein, small study finds</h3><p>A Curtin University and Rowett Institute study followed 18 men with obesity in a controlled residential setting, comparing fasting, very-low-calorie and moderate low-calorie diets. Protein made up 8.5% of weight lost on the very-low-calorie diet versus 4.2% on the moderate one, which could affect muscle and organs. The sample was small and male-only, and no one used GLP-1 drugs, so for a bulker or cutter it suggests a gradual deficit protects lean mass better.</p><a class="read" href="https://www.mensjournal.com/health/losing-weight-fast-protein-loss-men-study" target="_blank" rel="noopener noreferrer">Read at Men&#x27;s Journal</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Supplements</span><span class="meta">1News · 21 Dec</span></div><h3>NZ stops $6m of unapproved peptides at the border in three months</h3><p>Border agencies stopped about 1,443 parcels with over 65,000 units of unapproved peptide products between September and November, worth more than NZ$6 million. Officials say there are no quality checks and safety is unknown; users in New Zealand reported vomiting and kidney injuries needing hospital care, and Australia has seen serious liver damage. Medsafe has issued safety alerts on these products in May and November.</p><a class="read" href="https://www.1news.co.nz/2026/12/21/around-6m-of-unapproved-peptides-seized-at-border-in-three-months/" target="_blank" rel="noopener noreferrer">Read at 1News</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Longevity</span><span class="meta">Health.com · 20 Dec</span></div><h3>Smartwatch workout metrics may be less accurate than they look</h3><p>Health.com reports a smartwatch may be getting a key workout metric wrong; the original article could not be reached, so the details here come from related coverage. A Florida International University study found calorie estimates off by roughly 15–25%, with errors growing at higher body fat, while heart rate was far more reliable. Treat calorie burn as a rough guide rather than a number to eat to.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">Fox News · 20 Dec</span></div><h3>Low fruit intake tied to millions of deaths in Lancet Public Health analysis</h3><p>Fox News covers a global analysis of 15 dietary risk factors across 200+ countries from 1990 to 2023, which linked low fruit intake to more than seven million deaths in 2023. High sodium and low whole grains also contributed. These are population-level associations, not proof for any individual, and a Stanford nutrition scientist advises adding foods rather than cutting groups.</p><a class="read" href="https://www.foxnews.com/health/skipping-one-everyday-food-could-raise-disease-risk-study-warns" target="_blank" rel="noopener noreferrer">Read at Fox News</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Training &amp; muscle</span><span class="meta">BoxLife Magazine · 20 Dec</span></div><h3>Muscle loss with age: a squat-while-brushing tip, with caveats</h3><p>The article claims muscle shrinks 2–5% per decade from the 30s and cites a King&#x27;s College London researcher recommending squats, ideally single-leg, during tooth brushing. I could not confirm the percentage or the brushing advice from a primary source, and the article itself says the framing runs ahead of the published findings. The related King&#x27;s cycling study found older masters cyclists kept muscle and strength better than expected.</p><a class="read" href="https://boxlifemagazine.com/fight-age-related-muscle-loss-resistance-training/" target="_blank" rel="noopener noreferrer">Read at BoxLife Magazine</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">Nutrition Insight · 21 Dec</span></div><h3>Nutrition Insight: GLP-1s, protein, fiber and longevity defined 2026</h3><p>The year-end review says GLP-1 drugs pushed demand for protein- and fiber-rich products and healthy-longevity foods, and notes debate over the new 2025–2030 US Dietary Guidelines&#x27; focus on protein and saturated fat. Related 2026 coverage flags vitamin D deficiency in GLP-1 users and recommends resistance training alongside the drugs. It is an industry trend piece, not new research.</p><a class="read" href="https://www.nutritioninsight.com/news/2026-review-glp-1-protein-fiber-longevity.html" target="_blank" rel="noopener noreferrer">Read at Nutrition Insight</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>4-week diet reported to lower biological age by about 4 years</h3><p>A Korean outlet reports a four-week dietary change that reversed biological age by roughly four years. No details on study size or design were available, so treat it cautiously.</p><div class="meta">The Korea Daily · 20 Dec · summary only</div></li><li><h3>Frequent energy drink use linked to mental health symptoms in Norwegian students</h3><p>A study of Norwegian students links frequent energy drink use to more mental health symptoms. It is an association and does not show cause.</p><div class="meta">Bioengineer.org · 21 Dec · summary only</div></li><li><h3>Daily blueberries examined for depression in older adults</h3><p>SciTechDaily reports on whether eating blueberries every day could help older adults with depression. Details on the evidence were not available from the snippet.</p><div class="meta">SciTechDaily · 20 Dec · summary only</div></li><li><h3>Vegetable-rich diets, especially leafy greens, linked to lower dementia risk</h3><p>PsyPost reports an association between vegetable-heavy diets, particularly leafy greens, and lower dementia risk.</p><div class="meta">PsyPost · 20 Dec · summary only</div></li><li><h3>Neighborhood tree cover may be linked to happiness in later life</h3><p>News-Medical reports that even modest tree cover near home may matter for happiness in older age.</p><div class="meta">News-Medical · 21 Dec · summary only</div></li><li><h3>Toddler ultra-processed food intake linked to anxiety, aggression and hyperactivity</h3><p>A report links higher ultra-processed food intake in toddlers to behavioural and emotional problems. It is an association.</p><div class="meta">gadget.qoo10.co.id · 20 Dec · summary only</div></li><li><h3>The basic movement that gets hard with age, and how to train it now</h3><p>Nine.com.au covers a basic everyday movement people struggle with when older and how to improve it earlier.</p><div class="meta">Nine.com.au · 20 Dec · summary only</div></li><li><h3>Vingegaard brings back strength training for the 2027 Tour</h3><p>Cyclist Jonas Vingegaard is reportedly returning to strength training in preparation for the 2027 Tour de France.</p><div class="meta">KarloBag.eu · 20 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
