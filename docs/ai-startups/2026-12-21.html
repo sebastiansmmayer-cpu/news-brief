@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI startups brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Monday, 21 December · Morning</div>
+  <h1>AI startups brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Indian AI startups raised about $1.6B in 2026, nearly double last year.</span></li><li class="top"><span class="n">2</span><span>Early-stage AI valuations in India more than tripled to $50.5M on average.</span></li><li class="top"><span class="n">3</span><span>upGrad made its first venture bet: Rs 38 crore in Lymph Labs.</span></li><li class="top"><span class="n">4</span><span>LionsBot raised $84.4M and Dalpha $35M Series A.</span></li><li class="top"><span class="n">5</span><span>Current Research Labs seeks $200M at a $2.5B valuation.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">Press Trust of India · 20 Dec</span></div><h3>upGrad invests Rs 38 crore in medical AI startup Lymph Labs</h3><div class="about"><div><b>Lymph Labs</b> · builds an AI medical evidence platform for doctors; healthcare; India</div></div><p>Skilling company upGrad has invested Rs 38 crore (about $4M) in Lymph Labs, its first venture investment. Lymph Labs is a deep-tech startup building a medical evidence platform for doctors. The deal was reported by several outlets (Inc42, Economic Times, PTI).</p><a class="read" href="https://www.msn.com/en-in/news/other/upgrad-invests-rs-38-crore-in-medical-ai-startup-lymph-labs-its-first-venture-investment/ar-AA2k0Wv6" target="_blank" rel="noopener noreferrer">Read at Press Trust of India</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">NDTV · 20 Dec</span></div><h3>India&#x27;s AI startups raised $1.6 billion in 2026</h3><p>Indian AI startups raised about $1.6 billion in 2026, nearly double the prior year. Most of the capital goes to a handful of large companies, leaving smaller startups with a tougher fundraising environment.</p><a class="read" href="https://www.msn.com/en-in/news/other/indias-ai-startups-raised-16-billion-in-2026-heres-what-2027-may-bring/ar-AA2k0QYD" target="_blank" rel="noopener noreferrer">Read at NDTV</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Valuation &amp; IPO</span><span class="meta">Mint · 20 Dec</span></div><h3>Investors chase India&#x27;s AI startups as valuations soar</h3><p>The average post-money valuation of early-stage AI startups in India has more than tripled this year versus 2025, from $15.65 million to $50.54 million. Funding for early-stage startups is also rising.</p><a class="read" href="https://www.livemint.com/companies/start-ups/investors-chase-india-s-ai-startups-as-funding-and-valuations-soar-11797319539581.html" target="_blank" rel="noopener noreferrer">Read at Mint</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Europe</span><span class="meta">Sifted · 21 Dec</span></div><h3>European scaleups that haven&#x27;t raised since 2021-22 and their 2027 plans</h3><p>Sifted looks at European scaleups that have not raised new money since 2021-22 and what they plan for 2027.</p><a class="read" href="https://sifted.eu/articles/european-scaleups-havent-raised-since-2021-22-what-are-2027-plans/" target="_blank" rel="noopener noreferrer">Read at Sifted</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">Moneycontrol · 20 Dec</span></div><h3>AI deals keep Indian VCs busy in a year-end funding sprint</h3><p>Investors including Lightspeed, Peak XV, Elevation, General Catalyst and Sparrow Capital are lining up over half a dozen AI bets, spanning SMB finance, healthcare, edtech, wealthtech and stock trading.</p><a class="read" href="https://www.moneycontrol.com/news/business/startup/ai-deals-keep-vcs-busy-as-investors-line-up-over-half-a-dozen-bets-in-year-end-funding-sprint-14108124.html" target="_blank" rel="noopener noreferrer">Read at Moneycontrol</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Dalpha raises $35M Series A for AI that predicts human behaviour</h3><div class="about"><div><b>Dalpha</b> · builds AI that predicts human behaviour; South Korea</div></div><p>Seoul-area startup Dalpha raised a $35M (KRW 47B) Series A, bringing total funding to KRW 60.3B.</p><div class="meta">Dealroom · 20 Dec · summary only</div></li><li><h3>AI cooking robot startup Aniai raises $15M Series A</h3><div class="about"><div><b>Aniai</b> · AI cooking robots; robotics/food service</div></div><p>Aniai raised a $15M Series A from DI Dongil and set up a robotics joint venture with it to mass-produce cooking robots.</p><div class="meta">Wowtale · 21 Dec · summary only</div></li><li><h3>Singapore&#x27;s LionsBot lands $84.4M for AI cleaning robots</h3><div class="about"><div><b>LionsBot</b> · AI cleaning robots; Singapore</div></div><p>LionsBot raised $84.4M for its AI-powered cleaning robots.</p><div class="meta">Asia Tech Review · 21 Dec · summary only</div></li><li><h3>Tera AI raises $24M to teach machines to navigate anywhere</h3><div class="about"><div><b>Tera AI</b> · navigation AI for machines/robots</div></div><p>Tera AI raised $24M for navigation technology for machines.</p><div class="meta">Cyprus Shipping News · 21 Dec · summary only</div></li><li><h3>Sablefell raises $7M pre-seed for AI cyber defenses for critical infrastructure</h3><div class="about"><div><b>Sablefell</b> · AI cyber defense for critical infrastructure; security</div></div><p>Sablefell raised a $7M pre-seed round to build AI cyber defenses for critical infrastructure.</p><div class="meta">Pulse 2.0 · 21 Dec · summary only</div></li><li><h3>Current Research Labs seeks $200M at $2.5B valuation</h3><div class="about"><div><b>Current Research Labs</b> · AI research startup</div></div><p>Current Research Labs is reportedly seeking $200M at a $2.5B valuation.</p><div class="meta">TechnoSports · 21 Dec · summary only</div></li><li><h3>Hercules raises A$62M Series A to challenge enterprise SaaS</h3><div class="about"><div><b>Hercules</b> · AI-based alternative to enterprise SaaS; Australia</div></div><p>Australian startup Hercules raised A$62M in Series A funding aiming to challenge enterprise SaaS.</p><div class="meta">Quasa.io · 20 Dec · summary only</div></li><li><h3>IndiGo Ventures invests in Mukesh Bansal&#x27;s NuPlay AI</h3><div class="about"><div><b>NuPlay AI</b> · agentic AI for enterprises, founded by Mukesh Bansal; India</div></div><p>IndiGo&#x27;s VC arm invested in NuPlay AI, an agentic AI company, to expand AI use in airline operations.</p><div class="meta">Entrackr · 21 Dec · summary only</div></li><li><h3>Diabetes-focused startup bags $17M Series B</h3><p>A diabetes-focused digital health startup raised a $17M Series B, per MobiHealthNews&#x27; funding briefs.</p><div class="meta">MobiHealthNews · 21 Dec · summary only</div></li><li><h3>Takt raises Series A for warehouse data management platform</h3><div class="about"><div><b>Takt</b> · warehouse data management platform; robotics/logistics</div></div><p>Takt raised a Series A for a warehouse data management platform.</p><div class="meta">The Robot Report · 20 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
