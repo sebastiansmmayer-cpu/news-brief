@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Monday, 21 December · Morning</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>US may delay 50% Canada auto tariffs beyond Jan. 1 if talks progress.</span></li><li class="top"><span class="n">2</span><span>Volvo sells Ghent and Chengdu plants to Geely, keeps contract production.</span></li><li class="top"><span class="n">3</span><span>Hyundai and GM reportedly scrap joint platform and EV van plans.</span></li><li class="top"><span class="n">4</span><span>Wells Fargo sees Tesla robotaxis at 17% of US rideshare by 2030.</span></li><li class="top"><span class="n">5</span><span>JLR sues to block BYD Ti7&#x27;s Australian launch in February.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">The Detroit News · 21 Dec</span></div><h3>Automakers in the dark on possible 50% Canada tariffs, hope for delay</h3><p>The US could delay its planned 50% tariff on Canadian vehicles beyond Jan. 1 if trade talks progress, US Ambassador Pete Hoekstra said. Detroit&#x27;s automakers GM, Ford and Stellantis are pressing for a deal, while Canada&#x27;s PM Carney says talks are &quot;almost there&quot; and will continue over the holidays. Carmakers say they lack clarity on how parts content and exemptions would be treated.</p><a class="read" href="https://www.usnews.com/news/us/articles/2026-12-17/trump-could-delay-50-tariffs-on-canadian-vehicles-us-ambassador-says" target="_blank" rel="noopener noreferrer">Read at The Detroit News</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">BigGo Finance · 21 Dec</span></div><h3>Hyundai reportedly cuts R&amp;D after GM joint development collapses</h3><p>Reports say Hyundai has ended joint vehicle development with GM, including a North American electric van and a shared platform meant for 800,000 vehicles a year by 2028. Hyundai is reported to be cutting R&amp;D spending as a result, while Chinese rivals close in. The original report comes from Maeil Business; neither company has formally confirmed a cancellation.</p><a class="read" href="https://www.autoblog.com/news/hyundai-and-gm-scrap-plans-for-800000-vehicles-a-year" target="_blank" rel="noopener noreferrer">Read at BigGo Finance</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Autonomous</span><span class="meta">Moomoo · 21 Dec</span></div><h3>Wells Fargo: Tesla robotaxis could take 17% of US rideshare by 2030</h3><p>Wells Fargo expects Tesla to overtake Waymo in US robotaxi rides by 2028 and reach a 17% share of the rideshare market by 2030. It sees Uber&#x27;s share falling from 69% to 54%.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-8">Launches</span><span class="meta">EV Central · 21 Dec</span></div><h3>BYD Ti7 set for Australia in Feb 2027 as JLR sues to block it</h3><p>BYD&#x27;s Ti7 is confirmed for an Australian launch in February 2027. Jaguar Land Rover has started legal action in the Federal Court to try to stop it.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">Yicai Global · 21 Dec</span></div><h3>JAC ordered to recall over 25,000 Maextro vehicles</h3><p>Chinese regulators ordered JAC to recall more than 25,000 Maextro vehicles, and the carmaker&#x27;s shares slipped on the news.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-6">Tech &amp; software</span><span class="meta">Digitimes · 21 Dec</span></div><h3>Tesla&#x27;s Terafab R&amp;D investment surges to US$8 billion</h3><p>Tesla&#x27;s Terafab R&amp;D investment has reportedly surged to US$8 billion.</p><div class="nolink">No free link, summary only</div></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Paul Tan&#x27;s Automotive News · 21 Dec</span></div><h3>Volvo hands Ghent and Chengdu plants to Geely</h3><p>Volvo Cars is selling a 75% stake in its Ghent (Belgium) plant to Geely entities for a preliminary €343m and its Chengdu plant to a Geely Auto unit for about 1.43bn yuan. Volvo will keep building cars at both under contract manufacturing and says it wants a leaner footprint of five dedicated plants. Proceeds are meant to fund a new Geely-developed model and access to Geely technology; approvals are still pending.</p><a class="read" href="https://www.electrive.com/2026/12/18/geely-acquires-volvos-chengdu-plant-and-majority-stake-in-ghent-factory/" target="_blank" rel="noopener noreferrer">Read at Paul Tan&#x27;s Automotive News</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">Modern Diplomacy · 21 Dec</span></div><h3>Brussels capped Chinese hybrids and opened its factory gates</h3><p>An opinion piece argues that Brussels capped Chinese hybrid imports while opening the door to Chinese factories in Europe.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">Korea JoongAng Daily · 21 Dec</span></div><h3>Korean carmakers hit by sales slide in Europe</h3><p>Korean carmakers face falling sales in Europe, and talks on an auto parts act have stalled.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">Blick · 21 Dec</span></div><h3>Chinese cars conquer Switzerland, rivals suffer</h3><p>Chinese cars are winning market share in Switzerland, while competing brands are suffering.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-1">EVs &amp; batteries</span><span class="meta">Financial Times · 21 Dec</span></div><h3>MoD in talks to save UK £200m battery plant with drone orders</h3><p>The UK Ministry of Defence is in talks to rescue a £200m UK battery facility with drone orders.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-1">EVs &amp; batteries</span><span class="meta">Tempo.co · 21 Dec</span></div><h3>Indonesian forest nickel ends up in Volkswagen EVs</h3><p>A report traces how nickel mined in Indonesian forests ends up in Volkswagen&#x27;s EVs.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Tom Lee Calls Tesla A ‘Granny Shot’ As Musk Sees Used Model S And X Outpricing New Ones</h3><p>Tom Lee calls Tesla a &#x27;granny shot&#x27;, and Musk expects used Model S and X to be priced above new ones.</p><div class="meta">Worldwide · Yahoo Finance · 21 Dec · summary only</div></li><li><h3>Tesla&#x27;s Year-End Delivery Report Is Expected in About 2 Weeks. History Says What Happened to the Stock After the Last 5.</h3><p>Tesla&#x27;s year-end delivery report is due in about two weeks; the article looks at past stock reactions.</p><div class="meta">Worldwide · Nasdaq · 21 Dec · summary only</div></li><li><h3>BB Stock Has Outrun Mag7 In 2026 – BlackBerry CEO Says QNX Has ‘Right Product At The Right Time’ As 300M Cars Milestone Nears</h3><p>BlackBerry&#x27;s CEO says QNX is the right product at the right time as it nears 300 million cars.</p><div class="meta">Worldwide · TradingView · 21 Dec · summary only</div></li><li><h3>Hyundai Motor, Kia shares rally on hydrogen bus launch, robotics optimism</h3><p>Hyundai and Kia shares rallied on a hydrogen bus launch and robotics optimism.</p><div class="meta">Worldwide · KED Global · 21 Dec · summary only</div></li><li><h3>Kriselnde Autoindustrie: Warum Arbeitnehmer jetzt gute Chancen auf dem Jobmarkt haben</h3><p>Amid the German auto industry&#x27;s crisis, workers reportedly have good chances on the job market.</p><div class="meta">Europe · Echo24.de · 21 Dec · summary only</div></li><li><h3>BYD’s Denza Z sportscar sets fastest EV lap record, outdoing Porsche</h3><p>BYD&#x27;s Denza Z sports car set the fastest EV lap record, ahead of Porsche.</p><div class="meta">Worldwide · The Driven · 21 Dec · summary only</div></li><li><h3>Hyundai Mobis’ Business Restructuring Wins Broad Support From Securities Analysts</h3><p>Analysts broadly support Hyundai Mobis&#x27;s business restructuring.</p><div class="meta">Worldwide · Businesskorea · 21 Dec · summary only</div></li><li><h3>&quot;It pisses me off:&quot; Tesla drivers not happy having to wait while other EV owners use &quot;their&quot; Supercharger network</h3><p>Tesla owners complain about waiting at Superchargers now shared with other EV brands.</p><div class="meta">Worldwide · The Driven · 21 Dec · summary only</div></li><li><h3>Tesla Model S Hits 1,000,000 km on 1 Battery Swap</h3><p>A Tesla Model S reportedly reached 1,000,000 km with one battery swap.</p><div class="meta">Worldwide · shattered.io · 21 Dec · summary only</div></li><li><h3>Tesla app Cybercab Banish drop off flow</h3><p>Tesla&#x27;s app shows a Cybercab &#x27;Banish&#x27; drop-off flow.</p><div class="meta">Worldwide · Teslarati · 21 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
