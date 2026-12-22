@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Tuesday, 22 December · Morning</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>EU and UK suspend EV tariffs on each other&#x27;s exports for two years.</span></li><li class="top"><span class="n">2</span><span>Congress passed a 15-year ban on Chinese-linked vehicles; Trump&#x27;s signature is pending.</span></li><li class="top"><span class="n">3</span><span>Chinese brands doubled European sales to 160,311 cars in November, nearly 14% share.</span></li><li class="top"><span class="n">4</span><span>Ifo says German carmakers plan the deepest job cuts; employment barometer fell to 93.4.</span></li><li class="top"><span class="n">5</span><span>Ford could raise US prices in 2027 because of tariff costs.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">CBS News · 22 Dec</span></div><h3>Congress passes ban on Chinese vehicles in US; bill awaits Trump&#x27;s signature</h3><p>The Connected Vehicle Security Act passed the House 405-7 on 17 December and bars connected vehicles tied to China, Russia, Iran and North Korea, effectively banning Chinese cars until at least 2042. Chinese-linked software is restricted from model year 2027 and hardware from 2030. The UAW and GM back it, while Beijing calls it protectionist; Trump&#x27;s signature was still pending in the sources found.</p><a class="read" href="https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/" target="_blank" rel="noopener noreferrer">Read at CBS News</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">Ford Authority · 22 Dec</span></div><h3>Ford could raise prices in 2027 due to tariff impact</h3><p>Ford may raise vehicle prices in 2027 because of tariff costs.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">Gasgoo · 22 Dec</span></div><h3>Jan–Nov automaker sales rankings: BYD, SAIC and Geely lead the top 10</h3><p>BYD, SAIC and Geely lead the January–November sales ranking of Chinese automakers.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Gasgoo · 22 Dec</span></div><h3>BYD&#x27;s Uzbekistan plant hits 50,000-unit capacity; flash charging rollout in 2027</h3><p>A BYD executive said its Uzbekistan plant has reached 50,000 units of capacity and that flash charging will roll out in 2027.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-6">Tech &amp; software</span><span class="meta">Gasgoo · 22 Dec</span></div><h3>Toyota plans to establish Toyota Robotics in January 2027</h3><p>Toyota plans to set up a company called Toyota Robotics in January 2027.</p><div class="nolink">No free link, summary only</div></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">The Guardian · 21 Dec</span></div><h3>EU and UK agree to suspend tariffs on each other&#x27;s EV exports</h3><p>The EU and UK agreed to suspend the tariffs on each other&#x27;s EV exports that the Brexit trade deal would otherwise have required. The two-year delay was hailed by the European car industry, which is battling Chinese rivals. Other outlets report the 10% duty would otherwise have applied from January.</p><a class="read" href="https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit" target="_blank" rel="noopener noreferrer">Read at The Guardian</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">Electric Vehicles · 21 Dec</span></div><h3>Chinese brands double Europe sales in November ahead of hybrid quota</h3><p>Chinese brands registered 160,311 cars in Europe in November, more than double a year earlier and nearly 14% share, per Dataforce. They took over 41% of the plug-in hybrid market, partly by front-loading shipments before the EU hybrid import quota began on 1 December. The analyst expects the quota to start biting around February.</p><a class="read" href="https://eletric-vehicles.com/general/chinese-brands-double-europe-sales-in-november-ahead-of-hybrid-quota/" target="_blank" rel="noopener noreferrer">Read at Electric Vehicles</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">onvista · 21 Dec</span></div><h3>Ifo: German firms plan more job cuts, especially in the auto industry</h3><p>The Ifo employment barometer fell to 93.4 in December from 94.7, with the auto industry planning the largest staff reductions. Causes cited include Chinese competition and high energy and labor costs. Ifo expects the cuts to continue into early 2027.</p><a class="read" href="https://onvista.de/news/2026/12-21-ifo-unternehmen-wollen-mehr-stellen-abbauen-vor-allem-in-der-autoindustrie-0-20-26595263" target="_blank" rel="noopener noreferrer">Read at onvista</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">Stern · 22 Dec</span></div><h3>German carmakers in delivery chaos: how could this happen?</h3><p>Stern examines delivery problems at German carmakers. Only the headline was available, so details are not summarized.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">Businesskorea · 22 Dec</span></div><h3>EU &#x27;Made in Europe&#x27; talks stall, prolonging uncertainty for Korean carmakers</h3><p>Talks on the EU&#x27;s &#x27;Made in Europe&#x27; rules have stalled, prolonging uncertainty for Korean carmakers selling in Europe.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Tesla robotaxi logs 16.77M miles, 17M unconfirmed</h3><p>A tracker reports Tesla&#x27;s robotaxi fleet has logged about 16.77 million miles; the 17 million figure is unconfirmed.</p><div class="meta">Worldwide · shattered.io · 22 Dec · summary only</div></li><li><h3>Tesla awarded $40 million Texas chip grant for Austin site</h3><p>Tesla received a $40 million Texas chip grant for its Austin site.</p><div class="meta">Worldwide · Community Impact Newspaper · 22 Dec · summary only</div></li><li><h3>Tesla adds two Powerwall production lines at Gigafactory Nevada</h3><p>Tesla is adding two Powerwall production lines at Gigafactory Nevada.</p><div class="meta">Worldwide · R&amp;D World · 22 Dec · summary only</div></li><li><h3>Subaru debuts two North America-bound BEVs in Japan</h3><p>Subaru showed two North America-bound BEVs in Japan for the first time, including a three-row SUV with 424 hp; a Japan launch is undecided.</p><div class="meta">Worldwide · BigGo Finance · 22 Dec · summary only</div></li><li><h3>Toyota&#x27;s $100 million electric forklift factory</h3><p>Toyota is building a $100 million electric forklift factory in the US.</p><div class="meta">Worldwide · Electrek · 22 Dec · summary only</div></li><li><h3>Korean auto parts suppliers struggle with idle capacity despite EV growth</h3><p>Korean auto parts suppliers face idle capacity even as EV sales grow.</p><div class="meta">Worldwide · Chosunbiz · 22 Dec · summary only</div></li><li><h3>Tesla Model Y average purchase price falls in Korea as Ioniq 5, EV6 get pricier</h3><p>In Korea, the Tesla Model Y&#x27;s average purchase price fell by 22.14 million won while the Ioniq 5 and EV6 got more expensive.</p><div class="meta">Worldwide · Businesskorea · 22 Dec · summary only</div></li><li><h3>POSCO Future M ships first domestic LFP cathode material</h3><p>POSCO Future M shipped its first domestic LFP cathode material and is pushing into the energy-storage market.</p><div class="meta">Worldwide · Money Today · 22 Dec · summary only</div></li><li><h3>Philippines courts EV makers with P60B incentive package as sales more than double</h3><p>The Philippines is offering a P60 billion incentive package to attract EV makers as EV sales more than doubled.</p><div class="meta">Worldwide · Howl.link · 22 Dec · summary only</div></li><li><h3>Chinese automaker Jaecoo again accused of misleading advertising</h3><p>Jaecoo faces new misleading-advertising accusations in Vietnam after an earlier wheel-dropping incident.</p><div class="meta">Worldwide · Vietnam.vn · 22 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
