@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Health brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Tuesday, 22 December · Morning</div>
+  <h1>Health brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Muscle loss with age linked to 42% higher dementia risk.</span></li><li class="top"><span class="n">2</span><span>Slower dieting cost men 40% less body protein in small trial.</span></li><li class="top"><span class="n">3</span><span>Short vigorous bursts tied to 50% lower dementia risk.</span></li><li class="top"><span class="n">4</span><span>Experts question US guidance that doubles protein advice.</span></li><li class="top"><span class="n">5</span><span>Urolithin A VO2 max gain not significant versus placebo.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-5">Longevity</span><span class="meta">ScienceDaily · 21 Dec</span></div><h3>Losing muscle with age linked to 42% higher dementia risk</h3><p>Curtin University researchers reviewed more than 80 studies and found age-related muscle loss (sarcopenia) was linked to a 42% higher dementia risk. Obesity before 65 was tied to 9% higher risk, but after 65 to 17% lower risk, so body weight alone is a poor indicator. These are observational pooled data, so they show association, not cause; staying strong through exercise and good nutrition is the practical takeaway.</p><a class="read" href="https://www.sciencedaily.com/releases/2026/12/261215075926.htm" target="_blank" rel="noopener noreferrer">Read at ScienceDaily</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">News-Medical · 21 Dec</span></div><h3>Slower weight loss meant 40% less body protein lost in men</h3><p>A small residential study of 18 men with obesity found those on a moderate low-calorie diet lost 0.38 kg of body protein versus 0.63 kg on a very-low-calorie diet, about 40% less (Clinical Nutrition). Protein intake was matched, and protein loss was estimated by nitrogen balance, which can&#x27;t show whether it came from muscle. Total fat-free mass loss did not differ significantly, so the evidence is suggestive only.</p><a class="read" href="https://www.news-medical.net/news/20261221/Men-who-lost-weight-more-slowly-lost-4025-less-body-protein.aspx" target="_blank" rel="noopener noreferrer">Read at News-Medical</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Longevity</span><span class="meta">Yahoo Health · 21 Dec</span></div><h3>Short bursts of vigorous daily activity linked to 50% lower dementia risk</h3><p>A British Journal of Sports Medicine study linked about 4.5 minutes a day of vigorous activity in short bursts to a modeled 50% lower dementia risk in adults who don&#x27;t exercise regularly; about 2 minutes was tied to 28% lower. It is observational, so reverse causation is possible, and the authors call the findings preliminary. Practical takeaway: brief hard efforts like fast stair climbing may help non-exercisers.</p><a class="read" href="https://health.yahoo.com/wellness/fitness/exercise/articles/scientists-5-minutes-vigorous-daily-005453163.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Health</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">Health policy</span><span class="meta">PBS NewsHour · 22 Dec</span></div><h3>Experts wary of US guidance that roughly doubles protein advice</h3><p>The US dietary guidance from January 2026 recommends 1.2 to 1.6 g protein per kg of body weight, up to double the old advice. Experts note many Americans already eat enough, and Tufts&#x27; Dariush Mozaffarian says extra protein mainly helps people doing strength training. The story was recirculated today; the underlying coverage dates from January.</p><a class="read" href="https://www.pbs.org/newshour/health/why-nutrition-experts-are-wary-of-new-federal-dietary-guidelines-that-advise-doubling-protein" target="_blank" rel="noopener noreferrer">Read at PBS NewsHour</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Supplements</span><span class="meta">BoxLife Magazine · 21 Dec</span></div><h3>Urolithin A claim: 1,000 mg/day and VO2 max gains</h3><p>The article cites a roughly 10% higher peak VO2 with 1,000 mg/day urolithin A. The underlying 2022 trial (88 untrained adults aged 40-64, 4 months) compared it with placebo, and the VO2 gain was significant within the group but not versus placebo (p = 0.058). Treat the &#x27;beats exercise alone&#x27; framing with caution.</p><a class="read" href="https://boxlifemagazine.com/urolithin-a-boosts-exercise-aging/" target="_blank" rel="noopener noreferrer">Read at BoxLife Magazine</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Healthy diets cut heart and diabetes risk regardless of processing</h3><p>Reported finding that healthy dietary patterns lowered heart disease and diabetes risk even when processed foods were included.</p><div class="meta">Healthline · 21 Dec · summary only</div></li><li><h3>100% fruit juice may contain more sugar than assumed</h3><p>A study reportedly finds fruit juice is not as low in sugar as many believe.</p><div class="meta">IOL · 21 Dec · summary only</div></li><li><h3>Eating fish linked to lower depression risk</h3><p>A scientific study suggests eating fish may help lower depression risk.</p><div class="meta">Purdue Exponent · 21 Dec · summary only</div></li><li><h3>Guidelines on exercise for heart health</h3><p>Mass General Brigham published guidance on exercise for heart health.</p><div class="meta">Mass General Brigham · 21 Dec · summary only</div></li><li><h3>Resistance programmes give small leg-strength edge during chemotherapy</h3><p>A review found a small lower-limb strength advantage from programmes containing resistance training during chemotherapy.</p><div class="meta">Bioengineer.org · 21 Dec · summary only</div></li><li><h3>Vitamin D3 study in infants shows equivocal results</h3><p>A vitamin D3 study in infants produced equivocal results.</p><div class="meta">SupplySide Supplement Journal · 21 Dec · summary only</div></li><li><h3>Lemon juice skincare can cause blisters and skin reactions</h3><p>Warning that lemon juice used on skin can cause painful blisters and reactions.</p><div class="meta">Yahoo Health · 21 Dec · summary only</div></li><li><h3>AI chatbot firms blocking independent mental-health risk tests</h3><p>A study finds AI chatbot companies are blocking independent testing for mental health risks.</p><div class="meta">The Decoder · 21 Dec · summary only</div></li><li><h3>Estée Lauder and Stanford study why skin ages differently</h3><p>The two organisations are investigating skin ageing at a molecular level.</p><div class="meta">Personal Care Insights · 21 Dec · summary only</div></li><li><h3>Hard cheeses may not hurt the heart after all</h3><p>Reported research suggests hard cheeses may not harm heart health.</p><div class="meta">StudyFinds · 21 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
