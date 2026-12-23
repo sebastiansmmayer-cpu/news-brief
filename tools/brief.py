@@ -4,6 +4,7 @@
   python tools/brief.py show <id> [<id> ...]                -> original fields for picked ids
   python tools/brief.py publish <slug> <picks.json>         -> writes docs/ + state/
   python tools/brief.py notify <slug> <picks.json>          -> phone push (run after git push)
+  python tools/brief.py week <slug> [--days 7]              -> stories from the last N days' pages (weekly review)
 """
 from __future__ import annotations
 
@@ -22,6 +23,7 @@ from newsbrief.prepare import prepare, to_compact  # noqa: E402
 from newsbrief.state import load_state  # noqa: E402
 from newsbrief.publish import notify, publish  # noqa: E402
 from newsbrief.topic import load_topic  # noqa: E402
+from newsbrief.weekly import collect, to_compact as week_compact  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 PAYWALLS = ROOT / ".claude" / "skills" / "news-brief" / "paywalls.txt"
@@ -60,6 +62,14 @@ def cmd_notify(args) -> int:
     return 0
 
 
+def cmd_week(args) -> int:
+    from newsbrief.publish import TZ
+    stories = collect(ROOT / "docs" / args.slug, datetime.now(timezone.utc).astimezone(TZ).date(), args.days)
+    print(week_compact(stories))
+    print(f"{len(stories)} stories from the last {args.days} days of {args.slug}", file=sys.stderr)
+    return 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="brief")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -78,6 +88,10 @@ def main(argv=None) -> int:
     n.add_argument("slug")
     n.add_argument("picks")
     n.set_defaults(func=cmd_notify)
+    w = sub.add_parser("week")
+    w.add_argument("slug")
+    w.add_argument("--days", type=int, default=7)
+    w.set_defaults(func=cmd_week)
     args = ap.parse_args(argv)
     return args.func(args)
 

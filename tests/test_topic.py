@@ -53,7 +53,7 @@ def test_starter_topics_load():
     for f in files:
         t = load_topic(f)
         assert 1 <= t.max_items <= 10
-        assert t.feeds
+        assert t.feeds or t.slug.endswith("-weekly")  # weekly reviews read pages, not feeds
 
 
 def test_automotive_topic_has_sections_and_labels():

@@ -26,6 +26,7 @@ class Topic:
     deep_items: int = 3
     sections: list[str] = field(default_factory=list)  # e.g. ["Worldwide", "Europe"]; empty = one list
     labels: list[str] = field(default_factory=list)  # story labels; colour = position in this list
+    notify_as: str = ""  # push to another topic's ntfy channel (e.g. the weekly review uses "ai"); empty = own slug
 
 
 def load_topic(path: Path) -> Topic:

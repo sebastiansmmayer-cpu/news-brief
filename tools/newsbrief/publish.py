@@ -61,11 +61,13 @@ def publish(slug: str, picks_path: Path, now: datetime, root: Path) -> dict:
 def notify(slug: str, picks_path: Path, root: Path) -> int | None:
     """Send the phone push. Returns HTTP status, -1 on failure, None if no topic is configured."""
     root = Path(root)
-    ntfy = ntfy_topic_for(slug, root / "ntfy.local.toml")
-    if not ntfy:
-        print(f"warn: no ntfy topic for {slug} (set NEWSBRIEF_NTFY_{slug.upper()} or ntfy.local.toml)", file=sys.stderr)
-        return None
     topic = load_topic(root / "topics" / f"{slug}.md")
+    channel = topic.notify_as or slug
+    ntfy = ntfy_topic_for(channel, root / "ntfy.local.toml")
+    if not ntfy:
+        print(f"warn: no ntfy topic for {channel} (set NEWSBRIEF_NTFY_{channel.upper().replace('-', '_')} "
+              "or ntfy.local.toml)", file=sys.stderr)
+        return None
     topic.ntfy_topic = ntfy
     picks = json.loads(Path(picks_path).read_text(encoding="utf-8"))
     try:

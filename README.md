@@ -6,6 +6,11 @@ A daily news briefing per topic. Feeds are read by a small Python helper, and Cl
 In Claude Code, in this folder: `/news-brief ai` (or `automotive`, `crypto`, `ai-startups`, `health`).
 Each topic has its own cloud scheduled task, running daily at 08:00 Munich time. (If an evening run is ever added again, its page is saved as `<date>-evening.html`, so the morning page stays in the archive.)
 
+## Weekly AI review (Sundays 18:00)
+`/weekly-brief` builds `topics/ai-weekly.md` from the last 7 days of `ai` pages (`python tools/brief.py week ai`),
+sorted into the same three sections as the daily AI brief (Try it · Money / career · Know it), plus a Top 5 with
+"Try this week" and a "Deep dive idea". No web searches. It pushes to the `ai` phone channel (`notify_as = "ai"`).
+
 ## Add a topic
 1. Copy a file in `topics/`, for example `topics/crypto.md` to `topics/tesla.md`. The file name is the command argument.
 2. Edit `name`, `keywords`, `feeds`, `exclude`, and the text below the second `+++` (what you care about, what to skip).
