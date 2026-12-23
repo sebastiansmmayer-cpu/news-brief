@@ -1,6 +1,6 @@
 # Ideas for the news briefing
 
-*Ideas to build later. Not started. Added 2026-12-23.*
+*Ideas for the briefing. Added 2026-12-23.*
 
 **Status key:** 💡 idea · 🔨 building · ✅ done · ❌ dropped
 
@@ -26,5 +26,5 @@ Leave out everything that fits none of the three. Each story gets one line on wh
 Push it to the phone like the daily briefings. Optional: also add three lines to an "AI Radar" note in Obsidian (what changed · what I tried · what I want to try next), so I can see what I've learned over the months.
 **How:** a new cloud schedule on Sundays that reads the last 7 daily `ai` pages and writes a short summary page.
 
-## 3. Better sources for the AI topic ✅ built 2026-12-23 (OpenAI, DeepMind, Simon Willison, Ben's Bites; The Batch has no feed)
+## 3. Better sources for the AI topic ✅ built 2026-12-23 (OpenAI, DeepMind, Simon Willison, Ben's Bites; The Batch not added yet)
 **Idea:** add the original sources as feeds in `topics/ai.md`: Anthropic, OpenAI and Google DeepMind blogs, *The Batch* (Andrew Ng), *Ben's Bites*, and Simon Willison's blog. Fewer hype outlets.
