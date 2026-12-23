@@ -26,6 +26,7 @@ class Topic:
     deep_items: int = 3
     sections: list[str] = field(default_factory=list)  # e.g. ["Worldwide", "Europe"]; empty = one list
     labels: list[str] = field(default_factory=list)  # story labels; colour = position in this list
+    window_days: int = 0  # look back this many days (weekly topics); 0 = daily window (24 h, at most 72 h)
     notify_as: str = ""  # push to another topic's ntfy channel (e.g. the weekly review uses "ai"); empty = own slug
 
 

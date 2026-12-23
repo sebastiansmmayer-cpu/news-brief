@@ -87,3 +87,11 @@ def test_seen_ignores_scheme():
     st = {"last_run": None, "seen": []}
     record(st, [{"url": "https://x.com/a", "title": "Something"}], NOW)
     assert is_seen(st, {"url": "http://x.com/a", "title": "Totally different words"})
+
+
+def test_window_days_for_weekly_topics():
+    assert window_start({"last_run": None, "seen": []}, NOW, 7) == NOW - timedelta(days=7)
+    st = {"last_run": (NOW - timedelta(days=7)).isoformat(), "seen": []}
+    assert window_start(st, NOW, 7) == NOW - timedelta(days=7)  # overlap capped at 7 days
+    st = {"last_run": (NOW - timedelta(days=30)).isoformat(), "seen": []}
+    assert window_start(st, NOW, 7) == NOW - timedelta(days=7)

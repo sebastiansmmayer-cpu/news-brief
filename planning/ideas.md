@@ -28,3 +28,9 @@ Push it to the phone like the daily briefings. Optional: also add three lines to
 
 ## 3. Better sources for the AI topic ✅ built 2026-12-23 (OpenAI, DeepMind, Simon Willison, Ben's Bites; The Batch not added yet)
 **Idea:** add the original sources as feeds in `topics/ai.md`: Anthropic, OpenAI and Google DeepMind blogs, *The Batch* (Andrew Ng), *Ben's Bites*, and Simon Willison's blog. Fewer hype outlets.
+
+## 4. Claude Code weekly (Sunday) ✅ built 2026-12-23 (Sundays 18:00)
+**Idea:** every Sunday, what Boris Cherny (creator of Claude Code) is doing and building, what people built with
+Claude Code (and whether it earns money), plus new Claude Code features. Sources: news, Hacker News, GitHub
+releases, dev.to, and web searches for X and Reddit (both block feed readers).
+**How:** new topic `topics/claude-code.md` with a 7-day window (`window_days`), own phone channel.

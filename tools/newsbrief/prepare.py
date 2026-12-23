@@ -40,7 +40,7 @@ def _similar(a: set[str], b: set[str]) -> bool:
 
 def prepare(candidates: list[dict], topic: Topic, state: dict, paywalls: list[str], now: datetime) -> list[dict]:
     """Filter to fresh, unseen, non-excluded items; cluster same-story items; rank by coverage then recency."""
-    start = window_start(state, now)
+    start = window_start(state, now, topic.window_days)
     excl = re.compile(r"\b(?:" + "|".join(re.escape(e) for e in topic.exclude) + r")\b", re.I) if topic.exclude else None
     clusters: list[dict] = []  # {"words", "members"}
     for raw in candidates:

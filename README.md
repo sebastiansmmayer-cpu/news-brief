@@ -11,6 +11,12 @@ Each topic has its own cloud scheduled task, running daily at 08:00 Munich time.
 sorted into the same three sections as the daily AI brief (Try it · Money / career · Know it), plus a Top 5 with
 "Try this week" and a "Deep dive idea". No web searches. It pushes to the `ai` phone channel (`notify_as = "ai"`).
 
+## Claude Code weekly (Sundays 18:00)
+`/news-brief claude-code` covers the last 7 days (`window_days = 7` in the topic file) in three sections: what
+**Boris Cherny** (creator of Claude Code) said and built, what people **built with Claude Code** (and whether it earns
+money), and **news & features**. Feeds: Google/Bing News, Hacker News, the Claude Code GitHub releases, Simon Willison,
+dev.to. X and Reddit block feed readers, so the topic body asks for 4 fixed WebSearches instead. Own phone channel.
+
 ## Add a topic
 1. Copy a file in `topics/`, for example `topics/crypto.md` to `topics/tesla.md`. The file name is the command argument.
 2. Edit `name`, `keywords`, `feeds`, `exclude`, and the text below the second `+++` (what you care about, what to skip).

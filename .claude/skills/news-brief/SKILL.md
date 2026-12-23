@@ -11,6 +11,7 @@ Run from the repo root. Use `python3`, or `python` if `python3` is missing.
 ## Budget (hard rules; this runs daily, so tokens matter)
 - Never WebFetch a feed. Python reads feeds; you read only the compact lines it prints.
 - At most 2 gap-filling WebSearches, and at most 8 WebFetch calls per run. No subagents.
+- Exception: if the topic body has a "Search budget for this topic" paragraph, follow it instead of the 2-search rule in step 3 (the other limits stay).
 - Don't re-read files you wrote. Don't read `gather.tmp.json`; use `brief.py show` instead.
 - Keep summaries short: 3 sentences for deep picks, 1–2 for the rest and for "more" items.
 

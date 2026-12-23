@@ -52,11 +52,13 @@ def _parse(ts: str) -> datetime:
     return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
 
 
-def window_start(state: dict, now: datetime) -> datetime:
+def window_start(state: dict, now: datetime, max_days: int = 0) -> datetime:
+    """Start of the news window. max_days > 0 (weekly topics): look back that many days at most, and on a first run."""
+    default, cap = (timedelta(days=max_days),) * 2 if max_days > 0 else (DEFAULT_WINDOW, MAX_WINDOW)
     last = state.get("last_run")
     if not last:
-        return now - DEFAULT_WINDOW
-    return max(_parse(last) - OVERLAP, now - MAX_WINDOW)
+        return now - default
+    return max(_parse(last) - OVERLAP, now - cap)
 
 
 def is_seen(state: dict, item: dict) -> bool:
