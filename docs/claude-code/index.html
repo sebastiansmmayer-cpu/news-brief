@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Claude Code weekly brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Wednesday, 23 December · Evening</div>
+  <h1>Claude Code weekly brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Boris Cherny: Claude now writes nearly 100% of code merged at Anthropic.</span></li><li class="top"><span class="n">2</span><span>His team dropped long-term roadmaps: software is now faster to build than to plan.</span></li><li class="top"><span class="n">3</span><span>Boris shared a new thread on how he uses Claude Code today.</span></li><li class="top"><span class="n">4</span><span>Security: fake GitHub &quot;fixes&quot; and fake install pages target Claude Code users.</span></li><li class="top"><span class="n">5</span><span>Raycast Agents puts Claude Code in a free Mac app using your subscription.</span></li></ol></section>
+<h2 class="section-h">Boris Cherny</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Boris</span><span class="meta">The Decoder · 22 Dec</span></div><h3>Boris Cherny: &quot;We are entering the software singularity&quot;</h3><p>Why it matters: the person who built Claude Code says the bottleneck is now deciding what to build, not writing code, which is good news for non-coders with domain knowledge. In a blog essay (21 Dec), Cherny says Claude now writes nearly 100% of the code merged at Anthropic, up from a low single-digit share at launch in February 2025 and over 80% fifteen months later, and that he hasn&#x27;t written a line by hand in over a year. The Claude Code team went from 6-month roadmaps to 1-month ones and has now dropped long-term roadmaps entirely: set a goal, agree an approach, let small groups run.</p><a class="read" href="https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/" target="_blank" rel="noopener noreferrer">Read at The Decoder</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Boris</span><span class="meta">X (via Hacker News) · 23 Dec</span></div><h3>Boris Cherny posts &quot;How I use Claude Code today&quot;</h3><p>Why it matters: his own setup is the best free lesson on how to get more out of Claude Code. A new thread on X from Cherny on his current Claude Code workflow, widely shared on Hacker News on 23 Dec.</p><a class="read" href="https://twitter.com/bcherny/status/2135821781680509089" target="_blank" rel="noopener noreferrer">Read at X (via Hacker News)</a></li></ol><h2 class="section-h">Built with Claude Code</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Project</span><span class="meta">DEV Community · 23 Dec</span></div><h3>Claude Code topped a rally game&#x27;s leaderboard in half an hour</h3><p>Why it matters: a fun example of Claude Code solving a task end to end from just a link. What it is: a developer gave Claude Code a link to RallyBench, a browser rally game, and it reached #1 out of thousands of drivers in about 30 minutes; a hobby experiment, no money involved.</p><a class="read" href="https://dev.to/entrenas/i-gave-claude-code-a-link-to-a-rally-game-half-an-hour-later-it-was-1-of-thousands-of-drivers-2139" target="_blank" rel="noopener noreferrer">Read at DEV Community</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Project</span><span class="meta">Hacker News · 22 Dec</span></div><h3>Show HN: &quot;Claude Code Wrapped&quot;, a year in review built from your local logs</h3><p>Why it matters: a small, timely idea (a Spotify-Wrapped clone) that got attention because of the season, the kind of thing a non-coder could build too. What it is: a tool that reads your local Claude Code logs and shows your year in stats; for Claude Code users; the source mentions no revenue.</p><a class="read" href="https://www.ampup.ai/blog/claude-code-wrapped" target="_blank" rel="noopener noreferrer">Read at Hacker News</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Project</span><span class="meta">Hacker News · 23 Dec</span></div><h3>Show HN: Rowsurf, a local sales-prospecting workspace with Claude Code built in</h3><p>Why it matters: an example of wrapping Claude Code into a tool for a non-developer job (sales). What it is: a local workspace for building outbound lead lists with Claude Code or Codex inside; for sales and go-to-market people; no revenue figures given.</p><a class="read" href="https://www.rowsurf.com/" target="_blank" rel="noopener noreferrer">Read at Hacker News</a></li></ol><h2 class="section-h">News &amp; features</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-6">Tip</span><span class="meta">BleepingComputer · 19 Dec</span></div><h3>Fake &quot;fixes&quot; on Claude Code GitHub issues push malware</h3><p>Why it matters: never paste a command from a stranger&#x27;s GitHub comment into your terminal, even if it looks like a fix. Attackers posted 50 tailored fake fixes from 36 accounts across 45 repos, including Claude Code and Codex, telling people to run a PowerShell command that installs malware; Anthropic hid the comments and locked the thread.</p><a class="read" href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/" target="_blank" rel="noopener noreferrer">Read at BleepingComputer</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Feature</span><span class="meta">9to5Mac · 18 Dec</span></div><h3>Raycast Agents: Claude Code and Codex in one free Mac app</h3><p>Why it matters: a nicer desktop app for Claude Code that uses the subscription you already pay for. It lets you switch between Claude Code and Codex in the same chat, keeps threads locally and imports your existing projects; free for individuals, but Mac only (macOS 26, Apple silicon), Windows planned.</p><a class="read" href="https://9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex/" target="_blank" rel="noopener noreferrer">Read at 9to5Mac</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Release</span><span class="meta">OODA Loop · 21 Dec</span></div><h3>Bun 1.5 compiler cut Claude Code&#x27;s memory use by about 40%</h3><p>Why it matters: Claude Code should feel lighter on your laptop since v2.1.339. Bun (owned by Anthropic) says its new ahead-of-time compiler cut Claude Code&#x27;s memory and CPU use by about 40% (Windows: down to 239 MiB) and made startup 20% faster; the figures come from Bun, not an independent test.</p><a class="read" href="https://oodaloop.com/briefs/technology/bun-1-5-ships-experimental-aot-compiler-that-cut-claude-code-memory-by-40/" target="_blank" rel="noopener noreferrer">Read at OODA Loop</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Feature</span><span class="meta">Crypto Briefing · 23 Dec</span></div><h3>Claude Code projects can message each other on paid plans</h3><p>Why it matters: if true, your separate projects (for example the news brief and the year plan) could hand work to each other. Crypto Briefing, citing TestingCatalog, reports that Anthropic now lets Claude Code projects send messages to each other on paid plans.</p><a class="read" href="https://cryptobriefing.com/anthropic-claude-code-projects-messaging/" target="_blank" rel="noopener noreferrer">Read at Crypto Briefing</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Tip</span><span class="meta">DEV Community · 23 Dec</span></div><h3>How to stop Claude Code from reading your .env file</h3><p>Why it matters: your API keys and secrets live in .env files, and by default Claude Code can read them. A short how-to on blocking that with permission rules.</p><a class="read" href="https://dev.to/gatehousestudio1226/how-to-stop-claude-code-from-reading-your-env-file-56ji" target="_blank" rel="noopener noreferrer">Read at DEV Community</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>5 Claude Code skills that make vibe-coded apps look less vibe-coded</h3><p>Design-focused skills that make apps built with Claude Code look more polished.</p><div class="meta">News &amp; features · MakeUseOf · 23 Dec · summary only</div></li><li><h3>Fake Claude Code install pages on Bing steal passwords</h3><p>Malicious ads and pages pose as the Claude Code installer; only install from anthropic.com.</p><div class="meta">News &amp; features · GBHackers · 21 Dec · summary only</div></li><li><h3>Malicious skills found on skills.sh</h3><p>Snyk found harmful Claude Code skills on the skills.sh directory; check a skill before installing it.</p><div class="meta">News &amp; features · Snyk · 22 Dec · summary only</div></li><li><h3>Deepnote benchmark ranks Claude Code first for building data apps</h3><p>A Deepnote benchmark put Claude Code ahead of other coding agents for building data apps.</p><div class="meta">News &amp; features · Crypto Briefing · 22 Dec · summary only</div></li><li><h3><a href="https://github.com/guigulaoshi/catbox" target="_blank" rel="noopener noreferrer">Show HN: CatBox, a local AI workspace for Claude, Codex and Gemini</a></h3><p>Open-source desktop workspace that runs several coding agents side by side.</p><div class="meta">Built with Claude Code · Hacker News · 23 Dec</div></li><li><h3><a href="https://tools.imuxuan.com/agent-leak-scan/" target="_blank" rel="noopener noreferrer">Show HN: 10-second scanner for secrets leaked into Claude Code logs</a></h3><p>Offline tool that checks your Claude Code and Cursor logs for leaked keys.</p><div class="meta">Built with Claude Code · Hacker News · 23 Dec</div></li><li><h3><a href="https://dev.to/tsenart/mcp-server-for-claude-code-codex-and-cursor-to-find-bugs-and-performance-issues-3077" target="_blank" rel="noopener noreferrer">Perfloop: an MCP server that finds bugs and performance issues</a></h3><p>A remote MCP server for Claude Code, Codex and Cursor that flags bugs and slow code.</p><div class="meta">Built with Claude Code · DEV Community · 23 Dec</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
