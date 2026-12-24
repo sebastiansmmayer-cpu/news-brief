@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI startups brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Thursday, 24 December · Morning</div>
+  <h1>AI startups brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Palo Alto Networks agrees to buy AI pentesting startup Terra Security, reportedly for $550M.</span></li><li class="top"><span class="n">2</span><span>Irregular raises $200M Series B at a reported $1.5B valuation to test frontier AI models.</span></li><li class="top"><span class="n">3</span><span>Mercor&#x27;s $20B valuation makes its three 23-year-old founders paper billionaires.</span></li><li class="top"><span class="n">4</span><span>Abu Dhabi&#x27;s Open Innovation AI reportedly seeks a stake sale at about $3B valuation.</span></li><li class="top"><span class="n">5</span><span>Sarvam AI&#x27;s FY26 revenue rose 30-fold to Rs 45 crore while losses widened to Rs 366 crore.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-3">M&amp;A</span><span class="meta">Calcalist · 23 Dec</span></div><h3>Palo Alto Networks to buy AI pentesting startup Terra for a reported $550M</h3><div class="about"><div><b>Terra Security</b> · builds AI that automates penetration testing and simulated attacks; cybersecurity; Tel Aviv</div></div><p>Palo Alto Networks announced on Dec 23 that it will acquire Tel Aviv-based Terra Security, which uses AI to automate simulated cyberattacks. The price was not disclosed; the $550M figure comes from Calcalist&#x27;s reporting and is unconfirmed. Terra had raised $38M from investors including Dell Technologies Capital and Felicis, and will be folded into the Cortex platform, with closing expected in early 2027.</p><a class="read" href="https://www.calcalistech.com/ctechnews/article/cn64e4wv6" target="_blank" rel="noopener noreferrer">Read at Calcalist</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">Calcalist · 23 Dec</span></div><h3>Irregular raises $200M Series B at $1.5B valuation</h3><div class="about"><div><b>Irregular</b> · security testing and containment for frontier AI models; AI safety/security; Israel-linked (sources differ on base)</div></div><p>Irregular, formerly Pattern Labs, raised a $200M Series B led by Greenoaks with Thrive Capital, Sequoia and Redpoint, valuing it at about $1.5B. Total funding is now about $280M. The money goes to compute, containment and control infrastructure and hiring; the company tests frontier models for labs such as OpenAI, Anthropic, Google DeepMind and Meta.</p><a class="read" href="https://www.calcalistech.com/ctechnews/article/peki3qp7w" target="_blank" rel="noopener noreferrer">Read at Calcalist</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Valuation &amp; IPO</span><span class="meta">BigGo Finance · 24 Dec</span></div><h3>Mercor&#x27;s $20B round makes its three 23-year-old founders worth $4.2B each</h3><div class="about"><div><b>Mercor</b> · AI training-data and expert-contractor marketplace; AI data/labor; US</div></div><p>Mercor closed a $750M round in November at a $20B valuation, double its October 2025 level. Forbes estimates co-founders Brendan Foody, Adarsh Hiremath and Surya Midha at about $4.2B each on paper, which Mercor declined to comment on. Revenue claims are unverified, and the company faces contractor lawsuits.</p><a class="read" href="https://finance.biggo.com/news/cfd1ef10-5300-4660-bb2d-93fecb5edb5e" target="_blank" rel="noopener noreferrer">Read at BigGo Finance</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Valuation &amp; IPO</span><span class="meta">Caproasia · 23 Dec</span></div><h3>Open Innovation AI explores stake sale at about $3B valuation</h3><div class="about"><div><b>Open Innovation AI</b> · AI infrastructure software for governments, banks and telcos; enterprise AI; Abu Dhabi</div></div><p>The Financial Times reported that Abu Dhabi&#x27;s Open Innovation AI is seeking to sell a stake at roughly a $3B valuation and is also weighing an Abu Dhabi listing. It is sounding out private equity and sovereign wealth funds. No deal is confirmed and no revenue has been published.</p><a class="read" href="https://www.caproasia.com/2026/12/24/uae-abu-dhabi-based-ai-software-startup-open-innovation-ai-reviewing-stake-sale-at-3-billion-valuation-founded-in-2022-by-dr-abed-benaichouche-dr-rachid-belmeskine/" target="_blank" rel="noopener noreferrer">Read at Caproasia</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Valuation &amp; IPO</span><span class="meta">Entrackr · 23 Dec</span></div><h3>Sarvam AI&#x27;s revenue jumps 30-fold to Rs 45 crore in FY26; loss widens to Rs 366 crore</h3><div class="about"><div><b>Sarvam AI</b> · builds sovereign Indian-language AI models; foundation models; Bengaluru</div></div><p>Sarvam AI&#x27;s operating revenue reached about Rs 45 crore in the year to March 2026, from Rs 1.5 crore a year earlier. Net loss rose to about Rs 366 crore from Rs 102 crore, driven largely by GPU and infrastructure spending. Total income included roughly Rs 104 crore of other income tied to an IndiaAI Mission grant.</p><a class="read" href="https://entrackr.com/fintrackr/sarvam-ai-posts-rs-45-cr-revenue-in-fy26-losses-widen-to-rs-366-cr-12942753" target="_blank" rel="noopener noreferrer">Read at Entrackr</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">Vertical AI</span><span class="meta">Fingerlakes1 · 23 Dec</span></div><h3>Pennant raises $5M seed for AI proxy-voting assistant</h3><div class="about"><div><b>Pennant</b> · AI proxy-voting research for institutional investors; finance/compliance; US</div></div><p>Pennant, founded by two Cornell graduates who met working on BlackRock&#x27;s Aladdin platform, raised a $5M seed led by Urban Innovation Fund with Y Combinator participating. Its software turns an investor&#x27;s voting policy into recommendations that humans review, with an audit trail. It has paying customers including a major US public pension plan; no valuation was disclosed.</p><a class="read" href="https://www.fingerlakes1.com/2026/12/23/cornell-graduates-raise-5-million-for-ai-startup-that-helps-investors-vote-their-shares/" target="_blank" rel="noopener noreferrer">Read at Fingerlakes1</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Agents &amp; tools</span><span class="meta">Air Street Press · 23 Dec</span></div><h3>Avartha raises $7M seed led by Air Street for real-time AI agents</h3><div class="about"><div><b>Avartha</b> · runs real-time AI agents and voice agents on GPUs; AI infrastructure; Georgia Tech spinout, US</div></div><p>Georgia Tech spinout Avartha raised $7M led by Air Street Capital to build a full-stack platform for running AI agents in real time. Its first product is a voice agent, Ava, built on open models. The company claims up to 10x more concurrent conversations per GPU than vLLM and SGLang; this is self-reported, and the lead investor is also the source.</p><a class="read" href="https://press.airstreet.com/p/our-investment-in-avartha" target="_blank" rel="noopener noreferrer">Read at Air Street Press</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Trouble &amp; shutdowns</span><span class="meta">MLQ.ai · 24 Dec</span></div><h3>Report ties a16z to investments in AI &#x27;nudify&#x27; and sexual chatbot apps</h3><p>The Tech Transparency Project says a16z put hundreds of millions of dollars into companies whose products produce sexualized or &#x27;undressing&#x27; content, including Character.AI, Reface and Ex-Human. Apple removed some of the apps after being alerted. a16z did not respond to TTP, and some skeptics say the link to specific nudify apps is weak.</p><a class="read" href="https://mlq.ai/news/a16z-backed-ai-apps-made-sexual-and-undressing-images-watchdog-says/" target="_blank" rel="noopener noreferrer">Read at MLQ.ai</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Tarun Batchu, 18, raises $11M for AI startup</h3><p>An 18-year-old founder who built a pollution-capture machine at 12 is now building an AI startup that has raised $11M. The snippet gives no company name or investors.</p><div class="meta">Education Times · 24 Dec · summary only</div></li><li><h3>Kintai secures €250M facility as European tech deals top €348M</h3><p>Kintai secured a €250M facility in a day when European tech deals totaled €348M, per the headline. No further detail was available.</p><div class="meta">n24.com.tr · 23 Dec · summary only</div></li><li><h3>Korean defense AI startup Newtype raises pre-Series A</h3><p>Newtype Industries raised a pre-Series A round, bringing its total to $1.5M, and is expanding into the US and Europe. A small round, but it shows defense AI interest.</p><div class="meta">Dealroom · 24 Dec · summary only</div></li><li><h3>Elephantech&#x27;s ¥11B Series F gets ~¥7B second close led by Globis</h3><p>Globis led a roughly ¥7B second close of Elephantech&#x27;s ¥11B Series F round.</p><div class="meta">Unite.AI · 24 Dec · summary only</div></li><li><h3>Unacademy co-founders set up Longshot Capital for AI and deeptech bets</h3><p>Unacademy&#x27;s co-founders have set up Longshot Capital to invest in AI and deeptech startups.</p><div class="meta">TradingView · 24 Dec · summary only</div></li><li><h3>18-year-old Burnaby founder lands Y Combinator backing for AI startup</h3><p>An 18-year-old founder from Burnaby, Canada, has won Y Combinator backing for an AI startup.</p><div class="meta">Techcouver · 23 Dec · summary only</div></li><li><h3>Accel, Lightspeed and Matrix back Oolka&#x27;s Series B</h3><p>Law firm Shardul Amarchand Mangaldas advised Accel, Lightspeed India Partners and Matrix Partners on Oolka&#x27;s Series B round.</p><div class="meta">BW Legal World · 23 Dec · summary only</div></li><li><h3>Outmarket&#x27;s insurance AI platform reaches 30 of the top-100 brokers</h3><p>Outmarket&#x27;s insurance AI platform is now used by 30 of the top-100 brokers, per the headline.</p><div class="meta">FinanceX Magazine · 24 Dec · summary only</div></li><li><h3>Hyderabad tech funding surges 67% in 2026</h3><p>Tech funding in Hyderabad rose 67% in 2026, outpacing other major hubs, per the headline.</p><div class="meta">The Times of India · 24 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
