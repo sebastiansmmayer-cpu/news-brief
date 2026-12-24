@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crypto brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Thursday, 24 December · Morning</div>
+  <h1>Crypto brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Ukraine signs MiCA-style crypto law with 18% tax from July 2027.</span></li><li class="top"><span class="n">2</span><span>China drafts ban extending Bitcoin mining curbs to hardware makers.</span></li><li class="top"><span class="n">3</span><span>About $9B of Bitcoin options expire on Christmas Day.</span></li><li class="top"><span class="n">4</span><span>Bitcoin is up 7% this week, yet Fear &amp; Greed sits at 10.</span></li><li class="top"><span class="n">5</span><span>Bitcoin near $47,600; 2027 cycle faces rate-hike and quantum risks.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">Cointelegraph · 23 Dec</span></div><h3>Ukraine signs crypto law: licensing for providers, 18% tax on gains from July 2027</h3><p>President Zelenskyy signed a law creating a crypto regulatory framework aligned with the EU’s MiCA, requiring service providers to get authorization. Individuals pay 18% income tax plus a 5% military levy on net annual crypto profits; crypto-to-crypto swaps are exempt and losses can be carried forward. Main provisions apply from July 1, 2027, with further amendments expected by March 2027 under an IMF program.</p><a class="read" href="https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Exchanges &amp; companies</span><span class="meta">Bitcoin.com News · 24 Dec</span></div><h3>China moves to extend Bitcoin mining ban to hardware makers</h3><p>China’s NDRC published a draft notice on Dec. 22 that would widen the definition of crypto mining to cover importing, manufacturing, selling, repairing and modifying mining machines, plus running mining pools. It does not address exports explicitly and sets no penalties or start date; comments are open until Jan. 21, 2027. Bitmain, MicroBT and Canaan would be most exposed, while China holds roughly 12–13% of global hashrate per cited estimates.</p><a class="read" href="https://news.bitcoin.com/mining/china-moves-expand-bitcoin-mining-ban-hardware-manufacturers/" target="_blank" rel="noopener noreferrer">Read at Bitcoin.com News</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">Los Angeles Times · 23 Dec</span></div><h3>Battered Bitcoin braces for $9 billion Christmas options expiry</h3><p>Bitcoin traders are bracing for one last bout of turbulence in a bruising year, with about $9 billion of options set to expire on Christmas Day. Liquidity is thinning over the holidays, which could amplify moves.</p><a class="read" href="https://www.latimes.com/business/story/2026-12-23/battered-bitcoin-braces-for-9-billion-christmas-options-expiry" target="_blank" rel="noopener noreferrer">Read at Los Angeles Times</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">24/7 Wall St. · 23 Dec</span></div><h3>Bitcoin is up 7% this week, yet sentiment remains in extreme fear</h3><p>Bitcoin is up 7% this week, but the Fear &amp; Greed Index has dropped to 10. The article explains what the index measures and why fear lingers despite the rebound.</p><a class="read" href="https://247wallst.com/investing/cryptocurrency/2026/12/23/bitcoin-is-recovering-why-is-crypto-market-sentiment-still-in-extreme-fear/" target="_blank" rel="noopener noreferrer">Read at 24/7 Wall St.</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Bitcoin</span><span class="meta">CNBC · 23 Dec</span></div><h3>Bitcoin’s four-year cycle faces a test in 2027 as rate-hike bets and quantum fears weigh</h3><p>Investors weigh a possible rebound against bets on Fed rate hikes and concerns about quantum computing. Together these challenge the traditional four-year cycle and institutional demand in 2027.</p><a class="read" href="https://www.msn.com/en-us/money/economy/bitcoin-s-four-year-cycle-faces-a-major-test-in-2027-as-rate-hikes-quantum-concerns-challenge-institutional-demand/ar-AA2kdhhk" target="_blank" rel="noopener noreferrer">Read at CNBC</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>UAE investors pull stake in Trump family-linked crypto firm</h3><p>UAE investors are pulling their stake in a crypto firm linked to the Trump family, per PBS.</p><div class="meta">PBS · 23 Dec · summary only</div></li><li><h3>US Treasury finalizes rules letting smaller stablecoin issuers choose state oversight</h3><p>The US Treasury finalized rules allowing smaller stablecoin issuers to opt for state-level oversight.</p><div class="meta">Hokanews · 24 Dec · summary only</div></li><li><h3>Bitcoin ETFs snap two-day outflow streak as BlackRock draws $58.7M</h3><p>US Bitcoin ETFs ended a two-day outflow streak, with BlackRock’s fund drawing $58.7M.</p><div class="meta">Crypto News · 24 Dec · summary only</div></li><li><h3>Bitcoin’s quantum-security plans face a $1 fee for small balances</h3><p>Proposed quantum-protection measures for Bitcoin could carry a fee of about $1 for small balances.</p><div class="meta">CoinDesk · 24 Dec · summary only</div></li><li><h3>EU crypto sanctions will hit exchanges Brussels never named</h3><p>EU crypto sanctions are reported to affect exchanges that Brussels did not name explicitly.</p><div class="meta">CryptoRank · 23 Dec · summary only</div></li><li><h3>Companies that spent two years buying Bitcoin became sellers</h3><p>Market Talk reports that firms which accumulated Bitcoin for two years have turned into sellers.</p><div class="meta">Moomoo · 24 Dec · summary only</div></li><li><h3>SOL Strategies has sold 35% of its Solana tokens since September</h3><p>The company sold 35% of its Solana holdings since September to keep its lenders paid.</p><div class="meta">CoinDesk · 24 Dec · summary only</div></li><li><h3>Tom Lee defends $188M BitMine pay package as Ethereum losses hit $11B</h3><p>BitMine’s Tom Lee defended a $188M pay package while the firm’s Ethereum losses reached $11B.</p><div class="meta">Crypto News · 24 Dec · summary only</div></li><li><h3>Strategy: only 11% of $629.5M raised went into Bitcoin ahead of Dec. 28 report</h3><p>Only about 11% of the $629.5M raised flowed into Bitcoin; a report is due Dec. 28.</p><div class="meta">AktienCheck.de · 24 Dec · summary only</div></li><li><h3>Bitcoin holds near $47,600 as quantum-security push expands to banks</h3><p>Bitcoin held near $47,600 while the quantum-security debate reached the banking sector.</p><div class="meta">Investing.com · 24 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
