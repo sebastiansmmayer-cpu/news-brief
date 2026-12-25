@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Friday, 25 December · Morning</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Ford says recalled Escape and Bronco Sport SUVs can leak carbon monoxide while moving.</span></li><li class="top"><span class="n">2</span><span>Tesla delivered its first Cybercab to a private buyer in Austin.</span></li><li class="top"><span class="n">3</span><span>Stellantis&#x27;s slump is weakening Europe against Chinese carmakers.</span></li><li class="top"><span class="n">4</span><span>Tesla plans thousands of new Giga Berlin jobs for Cybercab production.</span></li><li class="top"><span class="n">5</span><span>German top firms&#x27; revenue rose 3%, but carmakers drag profits.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">Reuters · 25 Dec</span></div><h3>Ford warns carbon monoxide leak in recalled Bronco Sport and Escape can occur while moving</h3><p>Ford said on Dec. 24 that exhaust gas leaking into the cabin of recalled Escape and Bronco Sport SUVs can happen while the vehicles are moving, not only while idling, and told drivers to seek medical help if they feel faint. The recall covers about 704,000 US vehicles (2020-2022 Escape, 2021-2024 Bronco Sport) plus about 94,000 abroad, caused by a cracked catalytic converter inlet cone. NHTSA is aware of two potentially related deaths, and lawsuits are mounting; the fix is still under development.</p><a class="read" href="https://money.usnews.com/investing/news/articles/2026-12-24/ford-warns-gas-leak-tied-to-2-deaths-on-bronco-escape-suvs-can-also-occur-while-moving" target="_blank" rel="noopener noreferrer">Read at Reuters</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Autonomous</span><span class="meta">CleanTechnica · 25 Dec</span></div><h3>Tesla delivers first customer Cybercab, which drove itself to the buyer</h3><p>Tesla delivered its first Cybercab to a private buyer in Austin on Dec. 23; the $29,990 two-seater drove itself to the buyer&#x27;s home. The contract limits it to personal, non-commercial use, requires a $299 monthly subscription for it to drive, and the car has no onboard charger. Tesla issued no press release, so details come from executive posts and press coverage.</p><a class="read" href="https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/" target="_blank" rel="noopener noreferrer">Read at CleanTechnica</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">Aju Press · 25 Dec</span></div><h3>Honda and Nissan eye capital tie-up, possible integration</h3><p>Aju Press reports Honda and Nissan are looking at a capital tie-up and possible integration. Only the headline was available; details are unconfirmed.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">VOCO News · 25 Dec</span></div><h3>China&#x27;s auto industry profits fall 26% in first 10 months</h3><p>Profits of China&#x27;s auto industry dropped 26% in the first 10 months of the year to 286.67 billion yuan, according to the report. This points to the margin pressure in the market.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-8">Launches</span><span class="meta">CarNewsChina · 25 Dec</span></div><h3>Volkswagen launches China-developed ID. Era 9X in Vietnam</h3><p>VW launched the ID. Era 9X in Vietnam, its first China-developed EV exported. GlobalChinaEV lists the price from about $116,600.</p><div class="nolink">No free link, summary only</div></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">The Times · 25 Dec</span></div><h3>Stellantis woes weaken Europe&#x27;s fight against Chinese carmakers</h3><p>The Times argues Stellantis&#x27;s troubles weaken Europe&#x27;s position against Chinese rivals. Related coverage says Stellantis shares are down over 70% this year, its European share fell to 14.8% in Q3, and Chinese brands took most of Europe&#x27;s market growth. Stellantis is also filling plants with Chinese-brand cars such as Leapmotor.</p><a class="read" href="https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html" target="_blank" rel="noopener noreferrer">Read at The Times</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">Yahoo Finanzen · 25 Dec</span></div><h3>Germany&#x27;s top companies grew in 2026, but auto crisis weighs on profit and jobs</h3><p>An EY analysis of Germany&#x27;s 100 largest listed firms (ex banks and insurers) shows nine-month revenue up 3% to €1.57 trillion, while EBIT fell 0.4% to €109 billion. EY sees carmakers as the drag: until they regain profitability, the overall figures will barely improve.</p><a class="read" href="https://www.tagesspiegel.de/wirtschaft/dpa-ey-analyse-deutsche-top-konzerne-wachsen-besonders-eine-branche-hemmt-16451934.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Finanzen</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Benzinga · 25 Dec</span></div><h3>Tesla plans thousands of new jobs at Giga Berlin for Cybercab</h3><p>Plant manager André Thierig told dpa that Giga Berlin expects a four-digit number of new hires, on top of about 13,000 staff. Tesla plans about €3 billion for a new hall targeting up to 1 million Cybercabs a year from 2029. The grid connection is a constraint, and EU type approval for a driverless vehicle remains open.</p><a class="read" href="https://www.benzinga.com/markets/eurozone/26/12/64328785/tesla-plans-thousands-of-new-jobs-in-germanys-giga-berlin-facility-as-elon-musk-ramps-up-cybercab-ambitions" target="_blank" rel="noopener noreferrer">Read at Benzinga</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">SWR · 24 Dec</span></div><h3>Bundeskartellamt clears Tesla&#x27;s planned takeover of machine builder EMAG</h3><p>Germany&#x27;s competition authority gave the green light for Tesla to take over machine-tool maker EMAG, per SWR. Only the headline was available.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">MOZ.de · 25 Dec</span></div><h3>ArcelorMittal Eisenhüttenstadt: steel credits for the auto industry</h3><p>MOZ reports on the company&#x27;s position on steel credits for the auto industry at its Eisenhüttenstadt site. Only the headline was available.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>BYD starts Yuan UP assembly in Uzbekistan, plans to double capacity</h3><p>BYD began assembling the Yuan UP in Uzbekistan and plans to double capacity there.</p><div class="meta">Worldwide · GlobalChinaEV · 24 Dec · summary only</div></li><li><h3>BYD to hold vehicle intelligence event on Dec. 27</h3><p>BYD is teasing a city-driving upgrade for its driver-assistance system.</p><div class="meta">Worldwide · CnEVPost · 25 Dec · summary only</div></li><li><h3>BYD to open 3,000th highway flash-charging station</h3><p>The station in northeast China highlights cold-weather charging performance.</p><div class="meta">Worldwide · CnEVPost · 25 Dec · summary only</div></li><li><h3>Honda Cars India to raise prices by up to ₹29,000 from January</h3><p>Honda&#x27;s India unit will raise vehicle prices from January.</p><div class="meta">Worldwide · Business Standard · 24 Dec · summary only</div></li><li><h3>Türkiye&#x27;s auto industry ready for &#x27;Made in EU&#x27; rules, minister says</h3><p>Turkey&#x27;s industry minister says its auto sector is ready for the EU&#x27;s planned &#x27;Made in EU&#x27; rules.</p><div class="meta">Europe · TRT World · 24 Dec · summary only</div></li><li><h3>KfW pushes for tougher stance on China</h3><p>The German state bank KfW is reported to favour a harder line toward China.</p><div class="meta">Europe · Unternehmen-Heute · 24 Dec · summary only</div></li><li><h3>LG, LS battery materials partnership bears fruit in US</h3><p>Korean battery materials partnership shows results in the US.</p><div class="meta">Worldwide · THE ELEC · 25 Dec · summary only</div></li><li><h3>Battery makers ramp up US energy-storage push as AI power demand surges</h3><p>Battery makers are shifting toward US stationary storage on AI-driven power demand.</p><div class="meta">Worldwide · Korea Times · 25 Dec · summary only</div></li><li><h3>Musk puts cars at 5% of Tesla revenue</h3><p>Report on Musk&#x27;s framing of cars as a small share of Tesla&#x27;s future revenue.</p><div class="meta">Worldwide · shattered.io · 24 Dec · summary only</div></li><li><h3>Wall Street expects Tesla to deliver about 479,600 vehicles in Q4</h3><p>That figure would make 2026 a record delivery year for Tesla, per the article.</p><div class="meta">Worldwide · Motley Fool · 25 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
