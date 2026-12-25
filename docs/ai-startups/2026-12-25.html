@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI startups brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Friday, 25 December · Morning</div>
+  <h1>AI startups brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Amazon to buy Decart&#x27;s tech and team in a reported $7.5B deal.</span></li><li class="top"><span class="n">2</span><span>Factory acquires browser-agent startup Composite to extend its coding agents.</span></li><li class="top"><span class="n">3</span><span>Ellipsis Health raises $70M Series B; SuperDial raises $38.5M.</span></li><li class="top"><span class="n">4</span><span>Korean defense AI startup NewType raises pre-Series A, heads to Finland.</span></li><li class="top"><span class="n">5</span><span>Sarvam&#x27;s parent Axonwise gets Rs 250 crore under India&#x27;s RDI Fund.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-3">M&amp;A</span><span class="meta">Times of Israel · 24 Dec</span></div><h3>Amazon to acquire Decart&#x27;s technology and team in a reported $7.5B deal</h3><div class="about"><div><b>Decart</b> · builds AI inference-optimization software and real-time generative video models; Israel</div></div><p>Amazon announced on Nov 23 that it will acquire Decart&#x27;s technology and hire its team; the price is reported at about $7.5 billion and was not disclosed by Amazon. The core asset is the Decart Optimization Stack, which speeds up AI workloads on Nvidia GPUs, Google TPUs and Amazon&#x27;s Trainium chips, and it will work with Annapurna Labs. Haaretz says it is an IP-and-talent deal rather than a purchase of the company, and Anthropic had reportedly been in talks to buy Decart earlier.</p><a class="read" href="https://www.timesofisrael.com/amazon-to-buy-israeli-startup-decart-for-a-reported-7-5-billion-tapping-ai-talent/" target="_blank" rel="noopener noreferrer">Read at Times of Israel</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">M&amp;A</span><span class="meta">The Next Web · 24 Dec</span></div><h3>AI coding startup Factory acquires browser-agent maker Composite</h3><div class="about"><div><b>Factory</b> · builds Droid AI coding agents for software teams; developer tools; San Francisco</div><div><b>Composite</b> · builds a browser agent that automates repetitive tasks; productivity automation</div></div><p>Factory, maker of the Droid coding agents, bought Composite, a browser-automation startup, on Dec 23; terms were not disclosed. Composite&#x27;s agent carries out repetitive browser tasks with the user&#x27;s approval, and Factory wants Droids to work beyond code, such as reproducing and checking bug fixes in a browser. Composite had raised a $5.6M seed round, and Factory raised $200M at a $5B valuation in September.</p><a class="read" href="https://thenextweb.com/news/factory-acquires-composite-browser-agent-droids" target="_blank" rel="noopener noreferrer">Read at The Next Web</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">Vertical AI</span><span class="meta">Healthtech Rounds · 24 Dec</span></div><h3>Ellipsis Health raises $70M Series B; SuperDial raises $38.5M Series B</h3><div class="about"><div><b>Ellipsis Health</b> · builds Sage, an AI voice care manager; healthcare; San Francisco</div><div><b>SuperDial</b> · AI voice agents for insurance payer calls; healthcare revenue cycle; San Francisco</div></div><p>Ellipsis Health&#x27;s $70M Series B was co-led by CVS Health Ventures and Salesforce, with Khosla Ventures among others; it builds Sage, an AI voice agent for patient engagement and care management. SuperDial raised $38.5M in Series B and debt financing led by N47, with SignalFire and venture debt from Customers Bank. SuperDial&#x27;s AI makes payer calls for healthcare revenue-cycle teams.</p><a class="read" href="https://healthtechrounds.substack.com/p/healthtech-rounds-10-ellipsis-health" target="_blank" rel="noopener noreferrer">Read at Healthtech Rounds</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">Seoul Economic Daily · 24 Dec</span></div><h3>Korean defense AI startup NewType Industries raises pre-Series A</h3><div class="about"><div><b>NewType Industries</b> · builds AI for artillery command from radio voice reports; defense; South Korea</div></div><p>NewType raised an undisclosed pre-Series A round with Strong Ventures among the investors, bringing total funding to 2.2 billion won (about $1.7M). Its BARBARA software turns radio voice reports into digital information to speed commanders&#x27; decisions. It is setting up a Finnish branch to enter Europe and has run demonstrations for the US military through a US subsidiary.</p><a class="read" href="https://en.sedaily.com/business/2026/12/25/defense-ai-startup-newtype-industries-raises-pre-series-a" target="_blank" rel="noopener noreferrer">Read at Seoul Economic Daily</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">Let&#x27;s Data Science · 24 Dec</span></div><h3>Sarvam AI&#x27;s parent Axonwise approved for Rs 250 crore under India&#x27;s RDI Fund</h3><div class="about"><div><b>Sarvam AI</b> · builds Indian-language foundation models; enterprise AI; Bengaluru</div></div><p>India picked 23 startups for the second RDI Fund cohort, committing Rs 1,214 crore. Sarvam&#x27;s parent Axonwise got Rs 250 crore for a project valued at Rs 3,150 crore, the largest award. The support comes as loans, equity or a mix, and reports don&#x27;t say what the money will fund.</p><a class="read" href="https://letsdatascience.com/news/india-selects-23-projects-including-sarvams-axonwise-for-sec-7a046e62" target="_blank" rel="noopener noreferrer">Read at Let&#x27;s Data Science</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Friend CEO raises AI pendant price, says investors aren&#x27;t concerned</h3><div class="about"><div><b>Friend</b> · sells an AI companion pendant; consumer hardware; US</div></div><p>Per the headline, Friend&#x27;s CEO raised the price of the company&#x27;s AI pendant and says investors are unbothered.</p><div class="meta">The American Bazaar · 24 Dec · summary only</div></li><li><h3>Former OpenAI and Google talent raise $1M for South African AI coding startup HyperDev</h3><div class="about"><div><b>HyperDev</b> · AI coding startup; developer tools; South Africa</div></div><p>HyperDev raised $1M; its team includes former OpenAI and Google staff.</p><div class="meta">Tech Build Africa · 24 Dec · summary only</div></li><li><h3>Krafton joins KRW 47 billion AI startup funding round</h3><p>Game maker Krafton is taking part in a KRW 47 billion funding round for an AI startup.</p><div class="meta">AD HOC NEWS · 25 Dec · summary only</div></li><li><h3>Metafin raises INR 150 crore Series B for rural solar lending</h3><div class="about"><div><b>Metafin</b> · finances rural solar installations; fintech and energy; India</div></div><p>Metafin raised INR 150 crore (about $16M) to scale solar lending in rural India.</p><div class="meta">The Fintech Times · 25 Dec · summary only</div></li><li><h3>ArchOS seeks seed financing for construction-ready AI design</h3><div class="about"><div><b>ArchOS</b> · AI for construction-ready architectural design; China</div></div><p>ArchOS is looking for seed funding for AI that makes architectural designs construction-ready.</p><div class="meta">36Kr · 25 Dec · summary only</div></li><li><h3>PropsMadness raises €1.5M seed for player analytics</h3><div class="about"><div><b>PropsMadness</b> · player analytics for sports betting</div></div><p>PropsMadness raised a €1.5M seed round for player analytics.</p><div class="meta">Betting Startups · 24 Dec · summary only</div></li><li><h3>Desert Ant Labs announces seed round</h3><div class="about"><div><b>Desert Ant Labs</b> · early-stage startup</div></div><p>Desert Ant Labs announced a seed round.</p><div class="meta">App Developer Magazine · 24 Dec · summary only</div></li><li><h3>Glorang raises KRW 9B for Podo, an AI assistant for parents</h3><div class="about"><div><b>Glorang</b> · makes Podo, an AI assistant for parents; South Korea</div></div><p>Glorang raised KRW 9B (about $6.7M) for Podo, an AI assistant for parents.</p><div class="meta">AI Funding Tracker · 24 Dec · summary only</div></li><li><h3>BionIT Labs raises €6.7M to bring its bionic hand to robots</h3><div class="about"><div><b>BionIT Labs</b> · builds bionic hands; robotics and prosthetics</div></div><p>BionIT Labs raised a €6.7M Series A SAFE to bring its bionic hand technology to robots.</p><div class="meta">AI Funding Tracker · 24 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
