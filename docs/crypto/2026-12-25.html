@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crypto brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Friday, 25 December · Morning</div>
+  <h1>Crypto brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Bitcoin rebounded to near $50,000 on lower oil and easing quantum fears.</span></li><li class="top"><span class="n">2</span><span>ProPublica traced $366M from World Liberty to Trump-linked wallets.</span></li><li class="top"><span class="n">3</span><span>Bitcoin ETFs took in $281.7M on Christmas Eve, led by Fidelity and BlackRock.</span></li><li class="top"><span class="n">4</span><span>21Shares and ProShares will close eight small crypto ETFs in January.</span></li><li class="top"><span class="n">5</span><span>China&#x27;s draft would extend its mining ban to rig makers; comments close Jan. 21.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">Business Upturn · 25 Dec</span></div><h3>Bitcoin nears $50,000 in holiday rebound as oil slips and quantum fears ease</h3><p>Bitcoin rose about 5.8% in a session to roughly $49,500–$49,760 on Dec. 25, up about 9% on the week. Sources tie the move to lower oil prices, a tech rebound, easing quantum-computing worries, short liquidations and an extended US-China trade truce. Analysts doubt it lasts: spot ETF flows remain weak and Bitcoin is down over 40% this year.</p><a class="read" href="https://businessupturn.com/usa/money/cryptocurrency/bitcoin-rebounds-nearly-6-to-50-000-quantum-fears-ease-and-investors-return-to-crypto/" target="_blank" rel="noopener noreferrer">Read at Business Upturn</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">ProPublica · 25 Dec</span></div><h3>ProPublica traces $366 million in crypto from World Liberty to Trump family wallets</h3><p>ProPublica says $366 million moved from World Liberty Financial to wallets it links to Trump and his sons, including over $256 million to the president. It matched transaction dates and amounts to public disclosures; the wallets are unlabeled, so ownership is its inference. World Liberty&#x27;s lawyers say a token purchase does not buy influence, and ProPublica did not establish that any payment was illegal.</p><a class="read" href="https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial" target="_blank" rel="noopener noreferrer">Read at ProPublica</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">The Block · 24 Dec</span></div><h3>The year in data: 5 charts that show how crypto changed in 2026</h3><p>US spot Bitcoin ETFs ended 2026 negative after over $6 billion of November outflows, their worst month yet. Stablecoin supply peaked above $300 billion in May and fell to about $280 billion by November. Kalshi hit a record $124.6 billion monthly volume, tokenized stocks passed $4 billion, and Strategy holds 855,000 BTC.</p><a class="read" href="https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672" target="_blank" rel="noopener noreferrer">Read at The Block</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">ETFs &amp; institutions</span><span class="meta">crypto.news · 25 Dec</span></div><h3>Bitcoin ETFs draw $281.7M on Christmas Eve as Fidelity leads</h3><p>US spot Bitcoin ETFs took in $281.7 million on Dec. 24, led by Fidelity&#x27;s FBTC ($140.8M) and BlackRock&#x27;s IBIT ($135.7M), per Farside Investors. That lifted the shortened week to about +$7.6 million after earlier outflows; Ethereum ETFs ended the week ahead of Bitcoin.</p><a class="read" href="https://crypto.news/bitcoin-etfs-281m-christmas-eve-inflows/" target="_blank" rel="noopener noreferrer">Read at crypto.news</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">ETFs &amp; institutions</span><span class="meta">crypto.news · 24 Dec</span></div><h3>21Shares and ProShares to close eight US crypto ETFs in January</h3><p>21Shares will stop trading six funds on Jan. 4, and ProShares is closing two Bitcoin/Ether funds (BETE, BETH). The eight hold about $24 million combined, which coverage attributes to weak demand.</p><a class="read" href="https://crypto.news/21shares-proshares-close-eight-us-crypto-etfs/" target="_blank" rel="noopener noreferrer">Read at crypto.news</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">CoinDesk · 25 Dec</span></div><h3>China&#x27;s mining ban could reach factories supplying miners worldwide</h3><p>A draft NDRC notice from Dec. 22 would treat making, storing and repairing mining rigs as mining. Chinese-founded firms such as Bitmain, MicroBT and Canaan supply over 90% of global rigs, and the draft has no explicit exemption for exports. Comments are open until Jan. 21, 2027; it is not final.</p><a class="read" href="https://www.coindesk.com/id/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines" target="_blank" rel="noopener noreferrer">Read at CoinDesk</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Strategy jumps 8% as Bitcoin rebound lifts crypto stocks</h3><p>Strategy rose about 8% on Dec. 24 as Bitcoin recovered, lifting crypto-linked shares.</p><div class="meta">Yahoo Finance · 24 Dec · summary only</div></li><li><h3>Bitcoin falls 46.1% in Q4, biggest quarterly drop since Q2 2022</h3><p>Bitcoin&#x27;s Q4 decline of 46.1% is its largest quarterly drop in over three years.</p><div class="meta">TradingView · 25 Dec · summary only</div></li><li><h3>UAE investors exit Trump family crypto venture as congressional scrutiny looms</h3><p>UAE investors are reportedly leaving a Trump family crypto venture ahead of expected congressional scrutiny.</p><div class="meta">Fox News · 25 Dec · summary only</div></li><li><h3>Bitcoin&#x27;s $9 billion Christmas options expiry puts traders on edge</h3><p>A roughly $9 billion Bitcoin options expiry on Christmas Day has traders cautious.</p><div class="meta">Bloomberg · 25 Dec · summary only</div></li><li><h3>Anthropic&#x27;s Claude flags gaps in Bitcoin&#x27;s proposed quantum security upgrade</h3><p>An AI review reportedly found gaps in Bitcoin&#x27;s proposed post-quantum upgrade, adding to the quantum debate.</p><div class="meta">BitKE · 25 Dec · summary only</div></li><li><h3>Quantum protection 2027: Solana and Ethereum lead, Bitcoin without a date</h3><p>Solana and Ethereum have post-quantum plans for 2027, while Bitcoin has no timeline yet.</p><div class="meta">Bitcoin News · 25 Dec · summary only</div></li><li><h3>Crypto stocks in 2026: the typical crypto stock lost 59%</h3><p>A year-end review finds the typical crypto-related stock fell 59% in 2026.</p><div class="meta">Bitcoin News · 25 Dec · summary only</div></li><li><h3>Coinbase stock rises above $100 on Bitcoin rebound</h3><p>Coinbase shares moved above $100 as Bitcoin recovered.</p><div class="meta">AktienCheck.de · 25 Dec · summary only</div></li><li><h3>Binance warns crypto theft victims against fake asset recovery scams</h3><p>Binance cautions theft victims about fraudulent &#x27;recovery&#x27; services.</p><div class="meta">Crypto News · 25 Dec · summary only</div></li><li><h3>Dutch court sentences Bitcoin laundering defendant to 36 months</h3><p>A Dutch court gave a Bitcoin laundering defendant 36 months; 5.48 BTC moved nine days after release.</p><div class="meta">TradingView · 25 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
