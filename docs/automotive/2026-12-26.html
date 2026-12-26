@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Saturday, 26 December · Morning</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>US Congress passes a 15-year ban on Chinese-linked cars.</span></li><li class="top"><span class="n">2</span><span>Honda replaces its CEO after a record annual operating loss.</span></li><li class="top"><span class="n">3</span><span>Volvo sells 75% of its Ghent plant to Geely for €343m.</span></li><li class="top"><span class="n">4</span><span>EU states still haven&#x27;t agreed on the car CO2 revision.</span></li><li class="top"><span class="n">5</span><span>EU electric car registrations hit a record 300,000 in November.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">CBS News · 26 Dec</span></div><h3>US Congress passes bill to keep Chinese cars out of the market for at least 15 years</h3><p>The Connected Vehicle Security Act of 2026 would bar Chinese-linked cars and their software and hardware from the US until at least 2042, and was sent to President Trump; a signature was not confirmed in the reporting. It builds on a January 2025 Commerce rule covering connected vehicles from model year 2027. Non-Chinese brands with more than 25% Chinese ownership could also be blocked.</p><a class="read" href="https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/" target="_blank" rel="noopener noreferrer">Read at CBS News</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">The Japan Times · 26 Dec</span></div><h3>Honda replaces CEO Mibe with Mahito Shikama after record operating loss</h3><p>Honda will name Mahito Shikama, 49, CEO from April 1, 2027; Toshihiro Mibe becomes chairperson. Honda posted its first annual operating loss since listing (¥414.3bn, about $2.6bn) for the year to March 2026, blamed mainly on EV-related losses and tariffs. It has cancelled some planned North American EV models and reportedly plans 15 new hybrids.</p><a class="read" href="https://www.japantimes.co.jp/business/2026/12/10/companies/honda-ceo-replace/" target="_blank" rel="noopener noreferrer">Read at The Japan Times</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">Japan Wire by Kyodo News · 26 Dec</span></div><h3>Honda weighs acquiring a small stake in Nissan</h3><p>Kyodo News reports Honda is considering taking a small stake in Nissan. No further details were available in the feed.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">联合早报 · 26 Dec</span></div><h3>Toyota&#x27;s global sales fall 7% in November, down 22% in China</h3><p>Toyota&#x27;s worldwide sales dropped 7% in November, with China plunging 22%.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">CarSauce · 26 Dec</span></div><h3>Toyota to build 10 million cars in 2027, more than half hybrids</h3><p>CarSauce reports Toyota plans 10 million vehicles in 2027, with hybrids making up over half.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">Yahoo News UK · 25 Dec</span></div><h3>Ford issues advisory on recalled SUVs after two deaths linked to carbon monoxide leaks</h3><p>Ford issued an advisory for recalled SUVs (Bronco and Escape per other reports) after two deaths linked to carbon monoxide leaks.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-7">Autonomous</span><span class="meta">The Detroit News · 26 Dec</span></div><h3>Aboard a driverless Tesla Cybercab in Austin</h3><p>The Detroit News reports on rides in Tesla&#x27;s driverless Cybercab in Austin, alongside a comparison with Waymo in Texas.</p><div class="nolink">No free link, summary only</div></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Automotive World · 26 Dec</span></div><h3>Volvo sells control of Ghent plant to Geely in €343m deal</h3><p>Volvo Cars agreed on 18 December to sell 75% of its Ghent plant company to Geely entities (Geely Holding 40%, Geely Auto 35%) for a preliminary €343m and keep 25%. Volvo would keep building cars there under contract, and the plant would become a multi-brand hub. Closing is expected in June 2027, pending approvals; Volvo is also selling its Chengdu plant to Geely Auto.</p><a class="read" href="https://www.automotiveworld.com/news/volvo-cars-hands-ghent-and-chengdu-plants-to-geely/" target="_blank" rel="noopener noreferrer">Read at Automotive World</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">ACEA · 21 Dec</span></div><h3>ACEA urges EU governments to agree soon on the car CO2 revision</h3><p>The carmakers&#x27; association says member states have not yet agreed on the Industrial Accelerator Act or the revision of the car CO2 rules. It calls for a compromise soon.</p><a class="read" href="https://www.acea.auto/press-release/automotive-package-acea-reiterates-importance-of-reaching-a-compromise-soon/" target="_blank" rel="noopener noreferrer">Read at ACEA</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">electrive · 22 Dec</span></div><h3>EU sees record 300,000+ new electric cars registered in November</h3><p>Battery-electric registrations topped 300,000 in a month for the first time, per ACEA data. Reuters, citing ACEA, put EU battery-electric share at 21% (UK 26%, Norway 98%), with total EU sales up 2.1% to almost 900,000.</p><a class="read" href="https://electrive.com/2026/12/22/record-300000-new-electric-cars-registered-last-month" target="_blank" rel="noopener noreferrer">Read at electrive</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Tech &amp; software</span><span class="meta">Business Insider Deutschland · 26 Dec</span></div><h3>Mercedes CEO Källenius on Chinese competition: &#x27;We have to adapt&#x27;</h3><p>In an interview, Mercedes-Benz chief Ola Källenius says the company must adapt to competition from China.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">The Telegraph · 25 Dec</span></div><h3>Carmakers &#x27;weaponising jobs&#x27; in China row, says charging boss</h3><p>The Telegraph quotes a charging-industry chief accusing carmakers of using job threats in the dispute over Chinese competition.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">dukagjini.com · 26 Dec</span></div><h3>Fading brand loyalty puts Chinese carmakers on Spanish shoppers&#x27; radar</h3><p>Spanish car buyers are increasingly open to Chinese brands as loyalty to established makes fades.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>GM and Toyota head for a tight US sales race as 2026 ends</h3><p>Motor1 says the two are close in the race for the 2026 US sales lead.</p><div class="meta">Worldwide · Motor1.com · 26 Dec · summary only</div></li><li><h3>Japanese automakers turn to Chinese parts; imports up 70% to ¥2.88 trillion</h3><p>BigGo Finance reports Japan&#x27;s imports of Chinese parts jumped 70% as carmakers struggle to compete with China.</p><div class="meta">Worldwide · BigGo Finance · 26 Dec · summary only</div></li><li><h3>Suzuki outperforms Japanese peers as India focus pays off</h3><p>Kyodo says Suzuki is doing better than Japanese rivals thanks to India, amid a China slump.</p><div class="meta">Worldwide · Japan Wire by Kyodo News · 26 Dec · summary only</div></li><li><h3>Hyundai lines up Ioniq 4 and Ioniq 7 electric SUVs for 2027</h3><p>EV Powered reports Hyundai plans two new electric SUVs for 2027.</p><div class="meta">Worldwide · EV Powered · 26 Dec · summary only</div></li><li><h3>Global automakers tap China&#x27;s NEV capabilities to reach overseas markets</h3><p>China.org.cn says foreign carmakers use China&#x27;s new-energy vehicle know-how to expand abroad.</p><div class="meta">Worldwide · China.org.cn · 26 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
