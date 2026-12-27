@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Sunday, 27 December · Morning</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>China&#x27;s auto industry profits fell about 28.5%, hit by a price war.</span></li><li class="top"><span class="n">2</span><span>Honda asked Nissan to invest in a Japanese EV battery venture.</span></li><li class="top"><span class="n">3</span><span>Renault is recalling over 2,000 Alpine EVs over fire risk.</span></li><li class="top"><span class="n">4</span><span>Argentina bill would ban China-built EVs and hybrids for ten years.</span></li><li class="top"><span class="n">5</span><span>Toyota targets near-record 10 million vehicles in 2027.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">blue News · 27 Dec</span></div><h3>China&#x27;s auto industry profits fall by nearly 30%</h3><p>Reports on 27 December say profits in China&#x27;s auto industry dropped by about 28.5%. German outlet n-tv ties the slump to a price war that is eating into the export boom. Our search could not locate the underlying official release, so the exact period is unconfirmed.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-1">EVs &amp; batteries</span><span class="meta">Yahoo Finance · 27 Dec</span></div><h3>Honda asks Nissan to invest in Japan EV battery venture</h3><p>Honda has asked Nissan to take a stake in a Japanese EV battery venture, according to a report carried by Yahoo Finance. Details such as the size of the stake were not in the headline. We could not find a second source.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">CarNewsChina.com · 27 Dec</span></div><h3>Argentina bill would ban China-built EVs and hybrids for 10 years</h3><p>A bill in Argentina would bar China-built EVs and hybrids for ten years. CarNewsChina says it would hit Ford, GM and Tesla, which build or source vehicles in China.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Yahoo Finance · 27 Dec</span></div><h3>Toyota targets near-record 10 million vehicles output in 2027</h3><p>Toyota is aiming for output of about 10 million vehicles in 2027, close to a record, according to Yahoo Finance.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">CNBC · 27 Dec</span></div><h3>China&#x27;s lookalike cars force Western automakers to fight on two fronts</h3><p>CNBC reports that Chinese lookalike vehicles are pushing Western automakers into a fight on two fronts.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">헤럴드경제 · 26 Dec</span></div><h3>China&#x27;s auto exports hit 10 million</h3><p>Herald Business reports that China&#x27;s auto exports have reached 10 million vehicles, reshaping the global car market.</p><div class="nolink">No free link, summary only</div></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">NZZ · 27 Dec</span></div><h3>NZZ asks whether Volkswagen will be sold to China or broken up</h3><p>Swiss daily NZZ discusses whether Volkswagen could end up sold to Chinese buyers or broken into parts. A search found no concrete offer; related coverage describes an economist&#x27;s suggestion rather than a deal.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">IANS LIVE · 27 Dec</span></div><h3>Renault recalls over 2,000 Alpine electric cars over fire risk</h3><p>Renault is recalling more than 2,000 Alpine electric cars worldwide because of a fire risk, per IANS. The story was carried by two outlets.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-8">Launches</span><span class="meta">Motor1.com · 27 Dec</span></div><h3>New Dacia Spring revealed</h3><p>Dacia has unveiled an updated Spring, Europe&#x27;s very cheap EV, according to Motor1.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-8">Launches</span><span class="meta">Motor1.com · 27 Dec</span></div><h3>New Alfa Romeo SUV coming soon</h3><p>Motor1 summarises what is known about an upcoming Alfa Romeo SUV.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-8">Launches</span><span class="meta">Motor1.com · 27 Dec</span></div><h3>Porsche&#x27;s iconic sports car won&#x27;t go electric</h3><p>Motor1 reports that Porsche&#x27;s iconic sports car will not go fully electric.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Tesla Cybercab reaches first private customer, with a caveat</h3><p>CarBuzz reports Tesla&#x27;s self-driving Cybercab has reached its first private customer, with a major caveat.</p><div class="meta">Worldwide · CarBuzz · 27 Dec · summary only</div></li><li><h3>Indonesia opens EV battery plant, starts HPAL smelter construction</h3><p>Indonesia&#x27;s president inaugurated an EV battery plant and began construction of an HPAL smelter, per the cabinet secretariat.</p><div class="meta">Worldwide · Sekretariat Kabinet Republik Indonesia · 27 Dec · summary only</div></li><li><h3>GM has recalled 80,000 cars in 2026</h3><p>Motor1 tallies about 80,000 vehicles recalled by GM in 2026.</p><div class="meta">Worldwide · Motor1.com · 27 Dec · summary only</div></li><li><h3>Toyota plans a big leap with solid-state batteries</h3><p>Trending Topics says Toyota, the hybrid leader, is planning a major move into solid-state batteries.</p><div class="meta">Worldwide · www.trendingtopics.eu · 27 Dec · summary only</div></li><li><h3>Toyota&#x27;s next affordable car could come in four versions</h3><p>Motor1 reports Toyota&#x27;s next affordable car could have four different versions.</p><div class="meta">Worldwide · Motor1.com · 26 Dec · summary only</div></li><li><h3>Carmakers are dropping rear badges</h3><p>AOL.co.uk reports that carmakers are moving away from rear badges; covered by two outlets.</p><div class="meta">Europe · AOL.co.uk · 26 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
