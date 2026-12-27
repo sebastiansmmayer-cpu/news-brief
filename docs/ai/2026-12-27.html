@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Sunday, 27 December · Morning</div>
+  <h1>AI brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Japanese automakers plan hands-free AI driving models from fiscal 2027; Toyota follows in 2028.</span></li><li class="top"><span class="n">2</span><span>SK hynix began early mass production of 8-layer HBM4E memory, ahead of Samsung.</span></li><li class="top"><span class="n">3</span><span>Anthropic, OpenAI and others are reportedly drafting a US dangerous-incident reporting framework for early 2027.</span></li><li class="top"><span class="n">4</span><span>Amazon is reportedly in talks to let OpenAI and Meta shopping agents into its store.</span></li><li class="top"><span class="n">5</span><span>AI-assisted hackers reportedly breached settlement accounts at over 50 Chinese payment firms.</span></li></ol></section>
+<h2 class="section-h">Know it</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-8">Automotive</span><span class="meta">The Japan Times · 27 Dec</span></div><h3>Japanese automakers plan AI hands-free driving from fiscal 2027</h3><p>Why it matters: end-to-end AI driving is moving into series production, which will shape the type-approval questions you deal with. Nissan is preparing an Elgrand minivan with end-to-end AI as early as fiscal 2027 (from April 2027), and Honda plans a Level 2++ Vezel using an outside firm&#x27;s system. Toyota&#x27;s own AI is due in mass-production vehicles from 2028; Level 2++ allows hands-free driving, but the driver must stay ready to take over.</p><a class="read" href="https://www.japantimes.co.jp/business/2026/12/27/companies/japan-carmakers-ai-driving-systems/" target="_blank" rel="noopener noreferrer">Read at The Japan Times</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Chips &amp; trade</span><span class="meta">The Korea Times · 27 Dec</span></div><h3>SK hynix starts mass production of 8-layer HBM4E</h3><p>Why it matters: memory supply is a key bottleneck for AI hardware, and this signals the next Nvidia generation&#x27;s timing. SK hynix says it started mass production of a 32GB 8-layer HBM4E (over 16 Gbps per pin, over 20% better power efficiency than HBM4), ahead of its early-2027 plan. An analyst says it looks aimed at commercial samples, with large-volume supply tied to Nvidia&#x27;s Rubin Ultra, likely from the second half of 2027; Samsung targets the first half of 2027.</p><a class="read" href="https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e" target="_blank" rel="noopener noreferrer">Read at The Korea Times</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">DeAI · 27 Dec</span></div><h3>AI labs reportedly working with White House on incident reporting</h3><p>Why it matters: US reporting rules for AI incidents could become a model for compliance requirements elsewhere. The Information reportedly says Anthropic, OpenAI and other labs are working with the administration on a framework for reporting dangerous incidents, likely launching early next year. In October the White House said incident notification is &#x27;not optional&#x27;, but no enforcement mechanism was named; the details are secondhand and unverified.</p><a class="read" href="https://www.deai.org/news/anthropic-unintended-actions-white-house" target="_blank" rel="noopener noreferrer">Read at DeAI</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Industry</span><span class="meta">Ecomdaily (citing FT) · 27 Dec</span></div><h3>Amazon in talks to let OpenAI and Meta shopping agents into its store</h3><p>Why it matters: it shows who will control AI-driven shopping and the ad money attached to it. The FT reports Amazon is talking to OpenAI and Meta about letting their agents in, with data sharing, commissions and control of ads unresolved; no deal is confirmed. Amazon had earlier blocked some such agents and on Dec 21 named Instinct as its first outside integration.</p><a class="read" href="https://ecomdaily.com/news/amazon-in-talks-to-let-openai-and-meta-shopping-agents-into-its-store-with-customer-data-and-commissions-still-unsettled-ft-reports/" target="_blank" rel="noopener noreferrer">Read at Ecomdaily (citing FT)</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">Security Affairs (citing Caixin/Reuters) · 27 Dec</span></div><h3>AI-assisted hack hits over 50 Chinese payment firms</h3><p>Why it matters: it is a concrete case of AI-assisted attacks on business software, relevant to anyone running their own tools. Caixin reports attackers altered code in ERP software (mostly Kingdee and Yonyou) and sent bank transfer orders; one firm lost several million yuan. Figures rest on anonymous sources and no AI tool was named.</p><a class="read" href="https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html" target="_blank" rel="noopener noreferrer">Read at Security Affairs (citing Caixin/Reuters)</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Meta&#x27;s news licensing bills revealed: over $100M a year</h3><p>Meta&#x27;s AI news licensing costs were reported for the first time, at over $100 million a year, with one outlet&#x27;s annual fee at $15.59 million.</p><div class="meta">Know it · BigGo Finance · 27 Dec · summary only</div></li><li><h3>China&#x27;s daily token usage passes 1.2 quadrillion</h3><p>A National Data Administration official says China&#x27;s daily AI token usage has passed 1.2 quadrillion, more than doubling in six months.</p><div class="meta">Know it · Global Times · 27 Dec · summary only</div></li><li><h3>Anthropic offers up to $295,000 for data center community managers</h3><p>Anthropic is advertising data center community manager roles with pay up to $295,000, a sign of its infrastructure build-out.</p><div class="meta">Money / career · MLQ.ai · 27 Dec · summary only</div></li><li><h3><a href="https://www.msn.com/en-us/money/general/openai-has-a-new-plan-to-change-how-your-office-works/ar-AA2knZIf" target="_blank" rel="noopener noreferrer">OpenAI hiring to lead new AI Transformation Academy</a></h3><p>OpenAI is hiring a $405,000 leader for its new AI Transformation Academy, which will train executives and schools.</p><div class="meta">Money / career · TheStreet on MSN · 26 Dec</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
