@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Claude Code weekly brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Sunday, 27 December · Evening</div>
+  <h1>Claude Code weekly brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>No new Boris Cherny posts or interviews found this week, only a 36Kr headline.</span></li><li class="top"><span class="n">2</span><span>Claude Code hooks can miss most file changes with the common Edit/Write matcher.</span></li><li class="top"><span class="n">3</span><span>A Claude Code hook can block .env secrets from leaking.</span></li><li class="top"><span class="n">4</span><span>Builders used Claude Code for an NFC tag setup, an Mars animation series and an open-source app feature.</span></li><li class="top"><span class="n">5</span><span>Skill Advisor 1.3.0 launched to manage Agent Skills.</span></li></ol></section>
+<h2 class="section-h">Boris Cherny</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Boris</span><span class="meta">36Kr · 25 Dec</span></div><h3>The Father of Claude Code returns: expert guidance on using AI</h3><p>Why it matters: it is the only Boris Cherny coverage found this week. The 36Kr piece, headlined as his return with expert guidance on mastering AI usage, was only available as a headline, so no details are confirmed. No free link was found.</p><div class="nolink">No free link, summary only</div></li></ol><h2 class="section-h">Built with Claude Code</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Project</span><span class="meta">XDA Developers · 26 Dec</span></div><h3>Writer uses Claude Code to add a missing feature to an open-source app</h3><p>Why it matters: shows a non-expert modifying existing software to fit his needs. The author had Claude Code dig through the source of the open-source app Foqos, which already exposed actions to Apple&#x27;s Shortcuts app, to add the feature he was missing.</p><a class="read" href="https://www.xda-developers.com/used-claude-code-to-add-the-one-feature-my-favorite-open-source-app-was-missing/" target="_blank" rel="noopener noreferrer">Read at XDA Developers</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Project</span><span class="meta">XDA Developers on MSN · 25 Dec</span></div><h3>A $1 NFC tag that controls a whole productivity setup, built with Claude Code</h3><p>Why it matters: a cheap, copyable hardware-plus-software idea. The author used Claude Code to wire a $1 NFC sticker to his productivity setup. No revenue mentioned.</p><a class="read" href="https://www.msn.com/en-us/technology/hardware-and-devices/i-used-claude-code-to-make-a-1-nfc-tag-control-my-entire-productivity-setup/ar-AA2kmxDf" target="_blank" rel="noopener noreferrer">Read at XDA Developers on MSN</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Project</span><span class="meta">DEV Community: claudecode · 27 Dec</span></div><h3>Animated Mars series made in code: 14 episodes in 9 days</h3><p>Why it matters: shows a content-production pipeline run by agents. &#x27;Dusty &amp; Vela&#x27; uses three.js models, text-to-speech voices and sourced Mars facts; Claude Code agents write it and an old Windows laptop renders it. No revenue mentioned.</p><a class="read" href="https://dev.to/k2wispp/i-make-an-animated-mars-series-in-code-14-episodes-in-9-days-47ed" target="_blank" rel="noopener noreferrer">Read at DEV Community: claudecode</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Project</span><span class="meta">XDA Developers on MSN · 26 Dec</span></div><h3>Someone built a mini-Clawd that acts out what Claude is doing</h3><p>Why it matters: a fun example of a small desk gadget built with Claude Code. Per the XDA headline, it acts out what Claude is doing.</p><a class="read" href="https://www.msn.com/en-in/news/other/someone-used-claude-code-to-make-a-mini-clawd-that-acts-out-what-claude-is-doing/ar-AA2kqgZb" target="_blank" rel="noopener noreferrer">Read at XDA Developers on MSN</a></li></ol><h2 class="section-h">News &amp; features</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-6">Tip</span><span class="meta">XDA Developers · 27 Dec</span></div><h3>4 non-coding jobs Claude Code does for an XDA writer</h3><p>Why it matters: practical ideas for using Claude Code for everyday work. The article notes most Anthropic-measured sessions are about code, but the author uses it for four tasks that have nothing to do with code and says they save hours weekly.</p><a class="read" href="https://www.xda-developers.com/claude-code-jobs-that-have-nothing-to-do-with-code-and-they-save-hours-every-week/" target="_blank" rel="noopener noreferrer">Read at XDA Developers</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Tip</span><span class="meta">DEV Community: claudecode · 27 Dec</span></div><h3>Edit/Write hooks miss most file changes in Claude Code</h3><p>Why it matters: if you use hooks as safety checks, they may not fire. The author asked Claude to change three files and the hook fired once; he reports it could not see 2,356 of 2,789 file changes with the common Edit/Write matcher.</p><a class="read" href="https://dev.to/ji_ai/claude-code-editwrite-hooks-cant-see-2356-of-2789-file-changes-3hh3" target="_blank" rel="noopener noreferrer">Read at DEV Community: claudecode</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Tip</span><span class="meta">DEV Community: claudecode · 27 Dec</span></div><h3>A Claude Code hook that blocks .env secrets from leaking</h3><p>Why it matters: a simple safety net for anyone building with Claude Code. The hook denied 3 of 3 hand-made tool calls carrying a .env value; one false positive, a public test hash, was fixed with one allow line.</p><a class="read" href="https://dev.to/agentshipped/a-claude-code-env-hook-3-of-3-hand-made-leaks-denied-2993" target="_blank" rel="noopener noreferrer">Read at DEV Community: claudecode</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Release</span><span class="meta">DEV Community: claudecode · 27 Dec</span></div><h3>Skill Advisor 1.3.0 released to find and manage Agent Skills</h3><p>Why it matters: easier management of skills. The free MIT-licensed app, released 27 Dec 2026, helps find, check, install and manage Agent Skills for AI coding agents.</p><a class="read" href="https://dev.to/spanobserver/skill-advisor-130-find-check-and-manage-your-agent-skills-f3p" target="_blank" rel="noopener noreferrer">Read at DEV Community: claudecode</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3><a href="https://wccftech.com/four-retired-macs-claude-code-server-rack/" target="_blank" rel="noopener noreferrer">One Developer’s Primary MacBook Got Overwhelmed With 40 Coding Sessions, So He Pulled Out Four Retired Macs To Make A Closed-Lid Server Rack For Claude Code</a></h3><p>Developer turned four retired Macs into a closed-lid SSH server rack after 40 coding sessions overwhelmed his main MacBook.</p><div class="meta">Built with Claude Code · Wccftech · 26 Dec</div></li><li><h3>Claude AI adds 16 combat shortcuts to Final Fantasy VII Rebirth</h3><p>Claude-made shortcuts for the game; a human-built Shader Injector 3.0 does the remastering.</p><div class="meta">Built with Claude Code · Wccftech · 26 Dec · summary only</div></li><li><h3><a href="https://dev.to/kanye_westye/3-deterministic-zero-dependency-guardrails-for-claude-code-openclaw-codex-cli-measured-in-4kn5" target="_blank" rel="noopener noreferrer">3 Deterministic Zero-Dependency Guardrails for Claude Code, OpenClaw &amp; Codex CLI (Measured in 26–202 ms)</a></h3><p>Three zero-dependency guardrails for Claude Code and similar agents, measured at 26–202 ms.</p><div class="meta">News &amp; features · DEV Community: claudecode · 27 Dec</div></li><li><h3><a href="https://dev.to/wow_liu/how-to-cut-claude-code-coding-agent-token-spend-by-50-80-prompt-cache-affinity-two-tier-4m34" target="_blank" rel="noopener noreferrer">How to Cut Claude Code &amp; Coding Agent Token Spend by 50–80% (Prompt Cache Affinity + Two-Tier Subagents)</a></h3><p>Guide to cutting coding-agent token spend by 50–80% via prompt-cache affinity and two-tier subagents.</p><div class="meta">News &amp; features · DEV Community: claudecode · 27 Dec</div></li><li><h3><a href="https://dev.to/gatehousestudio1226/my-claude-code-agents-said-every-review-passed-20-lines-were-never-reviewed-l5m" target="_blank" rel="noopener noreferrer">My Claude Code agents said every review passed. 20 lines were never reviewed.</a></h3><p>Author found review agents reported all checks passed while 20 changed lines were never reviewed.</p><div class="meta">News &amp; features · DEV Community: claudecode · 27 Dec</div></li><li><h3><a href="https://dev.to/hippo0913/claude-code-meltdowns-moments-that-drove-me-crazy-1492" target="_blank" rel="noopener noreferrer">Claude Code Meltdowns: Moments That Drove Me Crazy</a></h3><p>Author lists six recurring Claude Code failure modes, such as editing wrong files and leaking secrets.</p><div class="meta">News &amp; features · DEV Community: claudecode · 27 Dec</div></li><li><h3><a href="https://www.desmoinesregister.com/press-release/story/167022/hproxy-opens-a-free-mcp-server-and-proxy-api-for-ai-agents-with-a-claude-code-plugin-and-a-gemini-cli-extension/" target="_blank" rel="noopener noreferrer">HProxy Opens a Free MCP Server and Proxy API for AI Agents, With a Claude Code Plugin and a Gemini CLI Extension</a></h3><p>HProxy launched a free MCP server and proxy API with a Claude Code plugin and a Gemini CLI extension.</p><div class="meta">News &amp; features · The Des Moines Register · 24 Dec</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
