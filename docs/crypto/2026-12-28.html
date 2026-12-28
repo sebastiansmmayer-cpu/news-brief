@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crypto brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Monday, 28 December · Morning</div>
+  <h1>Crypto brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Mt. Gox moved about 34,358 BTC ($1.66B) to fresh wallets after six months.</span></li><li class="top"><span class="n">2</span><span>Bitcoin fell below $48,500 as China chip curbs hit risk appetite.</span></li><li class="top"><span class="n">3</span><span>Holiday hacks hit a record: at least 13 projects attacked, $8M+ lost.</span></li><li class="top"><span class="n">4</span><span>Nomura reportedly selling its Laser Digital crypto unit to Marex.</span></li><li class="top"><span class="n">5</span><span>79 jurisdictions committed to crypto tax data sharing, starting in 2027.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-7">Exchanges &amp; companies</span><span class="meta">The Block · 28 Dec</span></div><h3>Mt. Gox moves $1.66B of bitcoin to fresh wallets after six-month pause</h3><p>Mt. Gox moved about 34,358 BTC (~$1.66B) late Sunday in two batches, per Arkham Intelligence, its first moves since June 2. The recipient wallets quickly forwarded the coins to other fresh addresses, and the purpose is unconfirmed. The trustee says repayments are largely complete, but many creditors haven&#x27;t finished required procedures; the repayment deadline is Oct. 31, 2027.</p><a class="read" href="https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896" target="_blank" rel="noopener noreferrer">Read at The Block</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">CoinDesk · 28 Dec</span></div><h3>Bitcoin slips under $48,500 as Trump clears way for China chip curbs</h3><p>Bitcoin fell about 1.9% to roughly $48,300 after Trump said he would let a chip export-control bill become law without signing it. The measure tightens oversight of advanced semiconductors shipped to China, and outlets tie the dip to a selloff in Asian chip stocks. China has warned of countermeasures; year-end positioning may also play a part.</p><a class="read" href="https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs" target="_blank" rel="noopener noreferrer">Read at CoinDesk</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">Cointelegraph · 28 Dec</span></div><h3>Bitcoin gives back Christmas rally; mining difficulty set for first yearly decline</h3><p>Bitcoin is down about 4% from its Christmas Day high of $50,681 and sits below its realized price of roughly $49,490, a level analysts see as key for recovery. It has fallen between Christmas and New Year&#x27;s in seven of the past 10 years, and Glassnode attributes the rally to thin holiday volume. Mining difficulty dropped 5.94% on Sunday, putting it on track for its first calendar-year decline (-14.6% so far).</p><a class="read" href="https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Hacks &amp; security</span><span class="meta">Cointelegraph · 28 Dec</span></div><h3>Holiday hacks hit record high: at least 13 crypto projects attacked over Christmas</h3><p>At least 13 projects were hit on Dec. 24-26 with over $8M in estimated losses, including Antarctic Wallet (~$2.65M) and Butter Network (up to $4.32M). Coinbase confirmed an exploit but hasn&#x27;t disclosed losses. Banks in India, Cambodia, Singapore and Malaysia also suspended or restricted digital services.</p><a class="read" href="https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Exchanges &amp; companies</span><span class="meta">Crypto News · 28 Dec</span></div><h3>Nomura reportedly to sell its entire Laser Digital crypto unit to Marex</h3><p>Per Nikkei, Nomura plans to sell its full stake in Swiss-based Laser Digital to UK group Marex, citing capital charges on crypto holdings and trading losses. The unit had already halted most trading. Terms and timing are undisclosed and there is no primary announcement from either company.</p><a class="read" href="https://crypto.news/nomura-sell-laser-digital-crypto-subsidiary-marex/" target="_blank" rel="noopener noreferrer">Read at Crypto News</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">Crypto Briefing · 27 Dec</span></div><h3>79 jurisdictions commit to sharing crypto tax data, first exchanges in 2027</h3><p>The OECD&#x27;s crypto reporting framework (CARF) now has 79 committed jurisdictions: 46 start exchanging data in 2027 (covering 2026 activity), 27 in 2028 and six in 2029. The US is in the 2029 group. Exchanges must identify customers&#x27; tax residence and report annual totals.</p><a class="read" href="https://cryptobriefing.com/79-jurisdictions-crypto-tax-data-sharing-2027/" target="_blank" rel="noopener noreferrer">Read at Crypto Briefing</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">Crypto News · 28 Dec</span></div><h3>El Salvador plans to end $1M crypto citizenship program after limited uptake</h3><p>The EU Commission&#x27;s visa report says El Salvador told it in July it would end the Freedom Visa program by end of December 2026, with fewer than ten passports issued. The move protects its visa-free EU access. The Salvadoran government had not publicly announced the closure as of Dec. 26.</p><a class="read" href="https://crypto.news/el-salvador-end-crypto-citizenship-program/" target="_blank" rel="noopener noreferrer">Read at Crypto News</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Hacks &amp; security</span><span class="meta">Cointelegraph · 27 Dec</span></div><h3>The $10B question: where is crypto safe after 2026?</h3><p>A record year of crypto thefts exposed weaknesses in exchanges and hardware wallets. AI is changing both attacks and defenses.</p><a class="read" href="https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Bitcoin slips under $50,000 as China chip curbs dent appetite</h3><p>Bloomberg reports bitcoin fell below $50,000 as China chip curbs dented risk appetite.</p><div class="meta">Bloomberg · 28 Dec · summary only</div></li><li><h3>HPP mainnet to shut down in February as Ethereum L2 moves to Base</h3><p>The HPP Ethereum layer-2 will shut its mainnet in February and move to Base.</p><div class="meta">Crypto News · 28 Dec · summary only</div></li><li><h3>Kyobo Life verifies stablecoin insurance payout framework on Solana and Ethereum</h3><p>Korean insurer Kyobo Life tested a framework for paying insurance claims in stablecoins on Solana and Ethereum.</p><div class="meta">Cryptonews.net · 28 Dec · summary only</div></li><li><h3>South Korea to add quantum-hacking resilience to crypto listing reviews</h3><p>South Korea will factor quantum-hacking resilience into crypto listing reviews and plans legislation.</p><div class="meta">Bloomingbit · 28 Dec · summary only</div></li><li><h3>Hundreds of thousands of euros lost to crypto fraud over Christmas</h3><p>German-language local report on crypto scams that cost victims several hundred thousand euros over the holidays.</p><div class="meta">Gailtal Journal · 28 Dec · summary only</div></li><li><h3>Bitcoin mining difficulty falls for the first time at a year&#x27;s end</h3><p>German-language report that mining difficulty is dropping heading into year-end.</p><div class="meta">Cryptopolitan · 28 Dec · summary only</div></li><li><h3>Bitcoin cratered almost 50% in 2026: headwinds for 2027</h3><p>Looks at the headwinds bitcoin faces in 2027 after a near-50% drop this year.</p><div class="meta">South Florida Reporter · 28 Dec · summary only</div></li><li><h3>Analyst Ben Cowen: bitcoin may be near its bear-market bottom, but another dip is possible</h3><p>Analyst view that bitcoin could be near a bear-market bottom while history warns of another possible dip.</p><div class="meta">TradingView · 28 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
