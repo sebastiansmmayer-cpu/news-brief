@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Health brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Monday, 28 December · Morning</div>
+  <h1>Health brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>ACSM&#x27;s first strength-training update in 17 years puts consistency, at least twice weekly, first.</span></li><li class="top"><span class="n">2</span><span>Salt substitutes lower blood pressure, yet US adult use fell from 5.4% to 2.5%.</span></li><li class="top"><span class="n">3</span><span>Creatine may raise strength even without exercise, a new study reports.</span></li><li class="top"><span class="n">4</span><span>Even one weekly strength session may build strength, per a large unreviewed preprint.</span></li><li class="top"><span class="n">5</span><span>Lecithin from eggs and soy is linked to lower cognitive-decline risk in observational data.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Training &amp; muscle</span><span class="meta">Yahoo Health / MindBodyGreen · 27 Dec</span></div><h3>ACSM update: twice-weekly training for all major muscle groups is the key rule</h3><p>The American College of Sports Medicine&#x27;s first strength-training update in 17 years draws on 137 systematic reviews covering over 30,000 people. Its firmest advice is to train all major muscle groups at least twice a week; equipment and fine details like set structure matter much less. Per one cited meta-analysis, with equal weekly sets more frequent training adds little, so weekly volume matters more. Details here come from news summaries, not the position stand itself.</p><a class="read" href="https://health.yahoo.com/wellness/fitness/exercise/articles/strength-training-rule-matters-most-010800821.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Health / MindBodyGreen</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">ScienceDaily · 27 Dec</span></div><h3>Hardly anyone uses salt substitutes to lower blood pressure</h3><p>Salt substitutes, which swap some sodium for potassium, were used by 5.4% of US adults in 2013-14 but only 2.5% by March 2020. Among eligible adults, use ranged 2.3-5.1%, even in people with hard-to-control blood pressure. The analysis relies on self-reported use and is preliminary. People with kidney disease or on potassium-affecting medication should check with a clinician first.</p><a class="read" href="https://www.sciencedaily.com/releases/2026/12/261221080327.htm" target="_blank" rel="noopener noreferrer">Read at ScienceDaily</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Supplements</span><span class="meta">ScienceAlert · 27 Dec</span></div><h3>Creatine can increase strength even without exercise, study finds</h3><p>A new study reports that creatine, one of the most popular supplements for muscle recovery and preserving muscle mass, can increase strength even without exercise. The summary available gave no study size or population, so evidence strength is unclear. The practical value for people already training is likely modest.</p><a class="read" href="https://www.msn.com/en-us/news/other/popular-supplement-can-increase-strength-even-without-exercise-study-finds/ar-AA2kpcqG" target="_blank" rel="noopener noreferrer">Read at ScienceAlert</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Training &amp; muscle</span><span class="meta">Outside · 28 Dec</span></div><h3>Even one strength session a week could make a difference</h3><p>A preprint analysing about 15,000 people in a Dutch personal-training program found one short weekly workout (six machine exercises, one set each) produced strength gains. It is retrospective company data and not yet peer-reviewed. Twice-weekly training is generally still more effective for maximising gains.</p><a class="read" href="https://www.outsideonline.com/health/training-performance/ultra-minimalist-strength-workout-research/" target="_blank" rel="noopener noreferrer">Read at Outside</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Nutrition</span><span class="meta">Medical News Today · 27 Dec</span></div><h3>Eggs and soybeans: lecithin intake linked to lower cognitive-decline risk</h3><p>A Chinese Medical Journal study linked higher dietary lecithin, found in egg yolks and soybeans, to better cognition scores on the MoCA. The association is observational and does not show cause and effect; an expert said clinical evidence is still needed.</p><a class="read" href="https://www.medicalnewstoday.com/articles/lecithin-from-eggs-soybeans-may-help-protect-aging-brain-health" target="_blank" rel="noopener noreferrer">Read at Medical News Today</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Tofu and soybeans linked to lower chronic kidney disease risk</h3><p>Reported association between soy foods and lower kidney disease risk; details were not in the feed snippet.</p><div class="meta">AOL.com · 28 Dec · summary only</div></li><li><h3>Six popular yogurts ranked by protein content</h3><p>Dietitians rank six popular yogurts by protein per serving, useful for hitting protein targets.</p><div class="meta">EatingWell · 28 Dec · summary only</div></li><li><h3>Is it better to walk faster or walk longer?</h3><p>Report on whether walking pace or duration matters more for health.</p><div class="meta">BGNES · 28 Dec · summary only</div></li><li><h3>How to know when less is more in strength training</h3><p>Advice piece on when reducing training volume can help progress and recovery.</p><div class="meta">CTV News · 27 Dec · summary only</div></li><li><h3>Brain biomarkers may improve depression treatment</h3><p>New study uses brain biomarkers to guide depression treatment.</p><div class="meta">The Brighter Side of News · 27 Dec · summary only</div></li><li><h3>Apple adds Health Age in iOS 27.3</h3><p>Apple&#x27;s iOS 27.3 adds a body-age score from Apple Watch data.</p><div class="meta">Pasquale Pillitteri · 27 Dec · summary only</div></li><li><h3>NPR publishes five-day resistance training guide for 2027</h3><p>NPR launched a five-day resistance training guide for the new year.</p><div class="meta">Dosya Haber · 27 Dec · summary only</div></li><li><h3>5-minute 30-20-10 bodyweight micro workout</h3><p>A short bodyweight session aimed at building muscle in brief bursts.</p><div class="meta">Men&#x27;s Health · 27 Dec · summary only</div></li><li><h3>Three brain changes in midlife, new research says</h3><p>Research identifies three changes in the brain during midlife.</p><div class="meta">MindBodyGreen · 27 Dec · summary only</div></li><li><h3>Is there a link between mental health and being organized?</h3><p>Explores a possible link between organization habits and mental health.</p><div class="meta">Park Hills Daily Journal · 28 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
