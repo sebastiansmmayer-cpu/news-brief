@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Monday, 28 December · Morning</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>EU and UK delay stricter EV battery origin rules, avoiding a 10% tariff.</span></li><li class="top"><span class="n">2</span><span>Ford&#x27;s 4.38 million-vehicle trailer-module recall is the year&#x27;s largest.</span></li><li class="top"><span class="n">3</span><span>BYD&#x27;s Stella Li urges the US to let Chinese carmakers compete.</span></li><li class="top"><span class="n">4</span><span>Leapmotor passes 1 million sales and targets 1.4 million for 2027.</span></li><li class="top"><span class="n">5</span><span>Chinese carmaker profits fall 28.5% despite record exports.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">Just Auto · 28 Dec</span></div><h3>Ford&#x27;s 4.38 million-vehicle trailer-module recall is the largest of 2026</h3><p>The recall covers 2021-2026 F-150, Super Duty, Ranger, Expedition, Navigator, Maverick and Transit models over a software fault in the Integrated Trailer Module that can disable trailer lighting and braking. Ford says it knows of no related accidents or injuries, and the fix is a free software update. Ford has led the industry in recalls this year with more than 15 million vehicles.</p><a class="read" href="https://www.just-auto.com/news/ford-recall-4-38-million-us-vehicles/" target="_blank" rel="noopener noreferrer">Read at Just Auto</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">ANI News · 28 Dec</span></div><h3>BYD executive urges US to let Chinese carmakers compete</h3><p>BYD Executive Vice President Stella Li said in a CBS &#x27;60 Minutes&#x27; interview that the US should compete with Chinese makers rather than restrict them, and suggested BYD could invest in local production. Tariffs above 125% already keep BYD cars out of the US, and connected-vehicle software restrictions on Chinese-linked vehicles take effect on 1 January 2027.</p><a class="read" href="https://www.aninews.in/news/business/us-should-allow-chinese-carmakers-to-compete-instead-of-imposing-curbs-byd-executive20261228110902/" target="_blank" rel="noopener noreferrer">Read at ANI News</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">Gasgoo · 28 Dec</span></div><h3>Leapmotor passes 1 million sales in 2026, targets 1.4 million in 2027</h3><p>Leapmotor reached its 1 million vehicle target for 2026 ahead of schedule and set a 2027 goal of 1.4 million. Overseas exports exceeded 220,000 vehicles this year, and it named Xu Jun as its first rotating CEO.</p><a class="read" href="https://autonews.gasgoo.com/articles/news/leapmotor-hits-2026-sales-target-of-1-million-vehicles-ahead-of-schedule-2137427312253337601" target="_blank" rel="noopener noreferrer">Read at Gasgoo</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Tech &amp; software</span><span class="meta">Yicai Global / CnEVPost · 28 Dec</span></div><h3>BYD rolls out free city-navigation driver assistance update to about 3 million cars</h3><p>BYD began its largest driver-assistance OTA update on 27 December, adding free city navigation to its camera-based God&#x27;s Eye C system in China. It stays Level 2, so drivers must keep supervising, and rollout continues in batches through February.</p><a class="read" href="https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/" target="_blank" rel="noopener noreferrer">Read at Yicai Global / CnEVPost</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Autonomous</span><span class="meta">Yahoo Finance · 28 Dec</span></div><h3>Longtime Tesla bear Whitney Tilson turns bullish after Cybercab rides</h3><p>Investor Whitney Tilson called the Cybercab &#x27;this decade&#x27;s iPhone&#x27; after rides in Dallas and judged it cheaper than Waymo, Lyft and Uber. He still names safety as the main risk, and Musk replied &#x27;Believe the exponential&#x27;. Tesla stock is heading for an annual loss.</p><a class="read" href="https://finance.yahoo.com/markets/stocks/articles/tesla-bear-whitney-tilson-turns-033611081.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Finance</a></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">EU Today / Yahoo Finance · 28 Dec</span></div><h3>EU and UK delay stricter EV battery origin rules, avoiding a 10% tariff</h3><p>The EU and UK agreed on 21 December to postpone the stricter post-Brexit rules of origin for electric vehicles and batteries, averting a 10% tariff due on 1 January 2027. Carmakers can keep using 2026 supplier declarations until the end of 2028, and a battery-allocation method runs to the end of 2029. ACEA welcomed the relief, while Germany&#x27;s VDA said it does not go far enough and trucks and buses are not covered.</p><a class="read" href="https://finance.yahoo.com/economy/policy/articles/no-electric-car-tariffs-now-180328881.html" target="_blank" rel="noopener noreferrer">Read at EU Today / Yahoo Finance</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">Yahoo Nachrichten · 28 Dec</span></div><h3>Chinese carmaker profits fall 28.5% despite export boom, raising pressure on German makers</h3><p>China&#x27;s industry profits from January to November fell 28.5% year on year to about 314 billion yuan, while exports rose to about 10.3 million vehicles. German outlets say this does not ease the pressure on VW, BMW and Mercedes, since weak Chinese demand hits their sales there and exports bring more competition to Europe.</p><a class="read" href="https://de.nachrichten.yahoo.com/gewinneinbruch-um-28-5-prozent-061100190.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Nachrichten</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">MarketScreener / InsideEVs · 28 Dec</span></div><h3>Stellantis and Chinese carmakers push production expansion in Europe</h3><p>Stellantis has started building the Leapmotor B10 in Spain and is preparing further models, partly to avoid EU tariffs on Chinese-built EVs. BYD&#x27;s Hungarian plant is running and other Chinese brands are using spare capacity at European plants.</p><a class="read" href="https://insideevs.com/news/812617/leapmotor-begins-european-production-stellantis/" target="_blank" rel="noopener noreferrer">Read at MarketScreener / InsideEVs</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">AktienCheck · 28 Dec</span></div><h3>China&#x27;s profit slump brings Volkswagen no relief</h3><p>Weak profits at Chinese carmakers do not ease conditions for VW. The group&#x27;s China joint ventures earned a small profit before depreciation in the first nine months and deliveries there fell by about 600,000 year on year.</p><a class="read" href="https://aktiencheck.de/artikel/china-autobauer-gewinneinbruch-vw-bmw-mercedes" target="_blank" rel="noopener noreferrer">Read at AktienCheck</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">tagesschau.de · 28 Dec</span></div><h3>ARD-Börse asks where the German car industry is heading</h3><p>Tagesschau&#x27;s market programme reviews the outlook for Germany&#x27;s car industry after a difficult year. Summary only; no free link found.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>DAX dividends: Allianz and Telekom overtake carmakers</h3><p>Allianz and Deutsche Telekom now lead DAX dividend payouts, displacing the automakers that topped the list before.</p><div class="meta">Europe · AktienCheck.de · 28 Dec · summary only</div></li><li><h3>Larger cars displace hundreds of thousands of city parking spaces</h3><p>Spiegel reports on how the growing size of passenger cars is taking up parking space in German cities.</p><div class="meta">Europe · Spiegel · 28 Dec · summary only</div></li><li><h3>First private Cybercab priced at $29,990 plus $299 a month</h3><p>A report describes pricing for the first privately offered Tesla Cybercab.</p><div class="meta">Worldwide · shattered.io · 28 Dec · summary only</div></li><li><h3>China auto industry restructuring: state-owned groups consolidate, laggards exit</h3><p>A year-end review describes accelerated integration of state-owned carmakers, with leading players consolidating.</p><div class="meta">Worldwide · Moomoo · 28 Dec · summary only</div></li><li><h3>BYD and Geely compete in new-energy light trucks</h3><p>The two Chinese makers are opening a second front in the new-energy light truck market.</p><div class="meta">Worldwide · 36Kr · 28 Dec · summary only</div></li><li><h3>Hyundai Motor Group wins most IIHS Top Safety awards for third year</h3><p>Hyundai Motor Group again earned the most IIHS safety awards of any automaker group.</p><div class="meta">Worldwide · Businesskorea · 28 Dec · summary only</div></li><li><h3>Ford widens warning over exhaust leaks in some SUVs</h3><p>Ford expanded its warning on exhaust leaks affecting certain SUVs.</p><div class="meta">Worldwide · Claims Journal · 28 Dec · summary only</div></li><li><h3>Japanese exporters including Toyota face Bank of Japan rate shift</h3><p>A rate shift at the Bank of Japan could weigh on exporters such as Toyota.</p><div class="meta">Worldwide · Yahoo Finance · 28 Dec · summary only</div></li><li><h3>Analyst pushes back on claim Tesla car sales will be a &#x27;rounding error&#x27;</h3><p>Gary Black disputed a bull&#x27;s view that car sales will shrink in importance as Musk bets on Optimus and robotaxis.</p><div class="meta">Worldwide · Yahoo Finance · 28 Dec · summary only</div></li><li><h3>BYD&#x27;s EV surge challenges US automakers while tariffs keep it out</h3><p>BYD&#x27;s growth is pressuring US makers even as tariffs keep its cars out of America.</p><div class="meta">Worldwide · SSBCrack · 28 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
