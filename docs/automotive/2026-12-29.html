@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Tuesday, 29 December · Morning</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Italy asks Stellantis to update its national plan before a January 22 meeting.</span></li><li class="top"><span class="n">2</span><span>EU &#x27;Made in Europe&#x27; car rules exclude Türkiye, prompting protests.</span></li><li class="top"><span class="n">3</span><span>US Congress passes a ban on Chinese-linked cars through 2042; BYD offers to build locally.</span></li><li class="top"><span class="n">4</span><span>Ford faces wrongful-death suits over a 704,000-SUV carbon monoxide recall.</span></li><li class="top"><span class="n">5</span><span>Leapmotor passes one million sales and targets 1.4 million in 2027.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">CarNewsChina · 29 Dec</span></div><h3>BYD offers to build cars in the US as Congress backs ban through 2042</h3><p>BYD executive Stella Li told CBS&#x27;s 60 Minutes the company would build in the US if invited. The Connected Vehicle Security Act passed the Senate unanimously and the House 405–7; it awaits President Trump&#x27;s signature. It would bar vehicles tied to China and three other countries from 2027 for 15 years, renewable, with possible Commerce Department exceptions.</p><a class="read" href="https://carnewschina.com/2026/12/29/byd-offers-to-build-cars-in-america-as-ban-to-2042-awaits-trumps-signature/" target="_blank" rel="noopener noreferrer">Read at CarNewsChina</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">Fox Business · 29 Dec</span></div><h3>Ford hit by wrongful-death suits over carbon monoxide recall of 704,000 SUVs</h3><p>Two Ohio families sued after two students died in a parked 2021 Bronco Sport. The recall covers 704,152 Escapes and Bronco Sports with a cracked catalytic converter inlet cone, and no permanent fix is expected before August 2027. Ford faces at least seven suits tied to the recall and does not comment on litigation.</p><a class="read" href="https://www.foxbusiness.com/lifestyle/ford-sued-over-bronco-sport-carbon-monoxide-deaths-after-704k-recall" target="_blank" rel="noopener noreferrer">Read at Fox Business</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">Mexico Business News · 29 Dec</span></div><h3>Toyota-Nissan talks could reshape Mexico&#x27;s auto industry</h3><p>Toyota has reportedly approached Nissan about engine cooperation and supplying hybrid technology, though talks are preliminary and Toyota says it is not considering a stake. Neither firm has announced changes to Mexican operations; suppliers could be affected if sourcing is coordinated.</p><a class="read" href="https://mexicobusiness.news/automotive/news/toyota-nissan-talks-could-reshape-mexicos-auto-industry" target="_blank" rel="noopener noreferrer">Read at Mexico Business News</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">CnEVPost · 29 Dec</span></div><h3>Leapmotor passes one million annual sales, targets 1.4 million in 2027</h3><p>The company says it is the first Chinese EV startup to hit that mark. Overseas sales rose more than 240% to over 220,000 units. The figure is a running total; final 2026 numbers are due January 1.</p><a class="read" href="https://cnevpost.com/2026/12/28/leapmotor-hits-1-million-annual-sales-target-eyes-1-4-million-2027/" target="_blank" rel="noopener noreferrer">Read at CnEVPost</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">AutoNext.co · 29 Dec</span></div><h3>China exported 10.3 million vehicles in 2026, but earned 28.5% less</h3><p>Chinese vehicle exports reached 10.3 million while export revenue fell 28.5%, per the report.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-6">Tech &amp; software</span><span class="meta">CarNewsChina.com · 29 Dec</span></div><h3>BYD offers free DiPilot 100 driver-assist update, taking price war to smart driving</h3><p>BYD is bringing its price war to driver assistance with a free DiPilot 100 update, putting pressure on Tesla and Xpeng.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-7">Autonomous</span><span class="meta">MSN · 29 Dec</span></div><h3>Tesla&#x27;s first private Cybercab delivery comes with limits</h3><p>Tesla has made its first private Cybercab delivery, which comes with restrictions.</p><div class="nolink">No free link, summary only</div></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Reuters via MarketScreener · 28 Dec</span></div><h3>Italy asks Stellantis to update its national plan before January talks</h3><p>Industry minister Adolfo Urso has formally asked Stellantis to revise its Italian plan ahead of a January 22 meeting, citing the strain on Europe&#x27;s car sector and possible EU rule changes. Stellantis has paused much of its Italian production and announced job cuts at Mirafiori; the government plans to present a roughly €1.4 billion support package at the meeting. Urso also repeated calls for EU alternatives to EVs and a preference for &#x27;Made in Europe&#x27; vehicles and parts.</p><a class="read" href="https://www.marketscreener.com/news/stellantis-government-asks-for-update-to-italy-plan-ahead-of-january-meeting-ce7959dbd18df62d" target="_blank" rel="noopener noreferrer">Read at Reuters via MarketScreener</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">Türkiye Today · 29 Dec</span></div><h3>EU &#x27;Made in Europe&#x27; car rules leave out Türkiye, drawing industry and Ankara protests</h3><p>Parliament&#x27;s negotiating mandate of December 17 and a Council compromise both keep Türkiye outside the automotive origin rules of the Industrial Accelerator Act. Vehicles would need EU/EFTA/UK assembly and at least 75% eligible component value. ACEA, Renault and Ford have voiced concerns, and Turkish industry says the exclusion breaches the customs union; the law is not yet final.</p><a class="read" href="https://www.turkiyetoday.com/business/eu-lawmakers-clear-way-for-made-in-europe-talks-as-turkiye-remains-excluded-3234731" target="_blank" rel="noopener noreferrer">Read at Türkiye Today</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">The Wall Street Journal · 28 Dec</span></div><h3>Chinese carmakers build EVs in Spain to avoid EU tariffs</h3><p>Spain&#x27;s established car industry, relatively low production costs and accommodating politicians are making it a magnet for Chinese brands. Local assembly lets them sidestep EU duties on China-built EVs.</p><a class="read" href="https://www.msn.com/en-us/news/other/how-chinese-carmakers-are-avoiding-europe-s-tariffs-building-evs-in-spain/ar-AA2kvmqm" target="_blank" rel="noopener noreferrer">Read at The Wall Street Journal</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Marketplace · 28 Dec</span></div><h3>German carmakers cut jobs and shift production abroad as costs climb</h3><p>BMW, Volkswagen, Porsche and Mercedes have all announced layoffs this year. High energy and labor costs and cheaper Chinese EVs are squeezing Germany&#x27;s auto industry.</p><a class="read" href="https://www.marketplace.org/story/2026/12/28/german-carmakers-cut-jobs-and-move-abroad-amid-higher-costs" target="_blank" rel="noopener noreferrer">Read at Marketplace</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Launches</span><span class="meta">ArenaEV · 29 Dec</span></div><h3>BMW ends i4 production to make way for Neue Klasse i3</h3><p>BMW has ended production of the i4, clearing the way for the Neue Klasse i3 sedan.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">The Business Times · 29 Dec</span></div><h3>BYD&#x27;s Europe expansion tests its in-house EV playbook</h3><p>BYD&#x27;s push into Europe is described as a test of its vertically integrated, in-house approach to building EVs.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>US judge closes Musk, Tesla fund created through SEC settlement</h3><p>A US judge has closed the fund set up through the SEC settlement with Musk and Tesla.</p><div class="meta">Worldwide · Reuters · 28 Dec · summary only</div></li><li><h3>BYD to invest up to HK$780 million in Horizon Robotics</h3><p>BYD is deepening its strategic cooperation with the driver-assistance chip firm.</p><div class="meta">Worldwide · Gasgoo · 29 Dec · summary only</div></li><li><h3>Tesla FSD subscription in Saudi Arabia to cost US$112 a month</h3><p>Tesla has set pricing for its FSD subscription for Saudi drivers.</p><div class="meta">Worldwide · PCMag Middle East · 29 Dec · summary only</div></li><li><h3>Tata Motors car and SUV sales top 700,000 for first time in 2026</h3><p>Tata&#x27;s Sierra has taken an 11% share of its segment.</p><div class="meta">Worldwide · Autocar Professional · 29 Dec · summary only</div></li><li><h3>28 of 50 German industry associations expect fewer jobs in 2027</h3><p>The survey is framed around what it means for VW shares, auto stocks and the DAX.</p><div class="meta">Europe · AktienCheck.de · 29 Dec · summary only</div></li><li><h3>BYD-Land Rover feud points to fiercely competitive 2027 for European car market</h3><p>Bloomberg analysis of the competitive outlook for Europe&#x27;s car market in 2027; paywalled.</p><div class="meta">Europe · Bloomberg.com · 29 Dec · summary only</div></li><li><h3>VinFast takes 39% of Philippine EV market, ranking first</h3><p>VinFast finished first in the Philippine EV market just two years after entering.</p><div class="meta">Worldwide · 파이낸셜뉴스 · 29 Dec · summary only</div></li><li><h3>Tesla&#x27;s delivery record could come down to a few thousand cars</h3><p>Whether Tesla sets a delivery record this year may hinge on a small number of vehicles.</p><div class="meta">Worldwide · Startup Fortune · 29 Dec · summary only</div></li><li><h3>China&#x27;s auto industry faces profit squeeze behind booming exports</h3><p>Analysis says even selling at a loss is getting harder despite strong export numbers.</p><div class="meta">Worldwide · economy.ac · 29 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
