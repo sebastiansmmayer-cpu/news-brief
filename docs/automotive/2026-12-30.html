@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Wednesday, 30 December · Morning</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>China reinstates EV purchase subsidies for 2027, lifting BYD and Leapmotor shares.</span></li><li class="top"><span class="n">2</span><span>Asian automakers are on track to narrowly outsell Detroit&#x27;s Big Three in the US.</span></li><li class="top"><span class="n">3</span><span>US auto tariffs are estimated to cost $103 billion over 2025–26.</span></li><li class="top"><span class="n">4</span><span>Stellantis starts Leapmotor EV output in Spain; VW Osnabrück shifts toward defense.</span></li><li class="top"><span class="n">5</span><span>Turkey threatens retaliation over EU &#x27;Made in Europe&#x27; rules excluding its cars.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">Free Malaysia Today · 30 Dec</span></div><h3>China reinstates EV purchase subsidies for 2027</h3><p>Beijing will pay new EV and plug-in hybrid buyers a 6% rebate, capped at 13,000 yuan, without requiring a trade-in; gasoline cars are dropped from eligibility and new-energy pickups are added. Shares of BYD, Xpeng and Leapmotor rose by up to about 5%. Chinese auto sales fell 22% in the first 11 months of 2026, and detailed implementation rules are still to come.</p><a class="read" href="https://www.freemalaysiatoday.com/category/business/2026/12/30/china-to-subsidise-new-ev-buyers-to-boost-sales-speed-up-shift" target="_blank" rel="noopener noreferrer">Read at Free Malaysia Today</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">AOL / Detroit News · 30 Dec</span></div><h3>Asian automakers set to outsell Detroit&#x27;s Big Three in US for first time</h3><p>Cox Automotive projects Toyota, Honda and Hyundai at about 5.95 million US sales in 2026 against 5.94 million for GM, Ford and Stellantis, a razor-thin margin. Hybrids and sub-$30,000 models help the Asian brands, while Ford faces the steepest drop at 7.3%. These are forecasts, not final totals.</p><a class="read" href="https://www.aol.com/articles/toyota-hyundai-honda-coming-detroit-211927000.html" target="_blank" rel="noopener noreferrer">Read at AOL / Detroit News</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">Motoring Chronicle · 29 Dec</span></div><h3>US auto tariffs estimated at $103 billion over two years</h3><p>Anderson Economic Group estimates automakers, workers and consumers will absorb $103 billion in vehicle and parts tariff costs across 2025 and 2026. Much of it reaches buyers through higher prices and destination fees. The figure is a projection that covers all three groups, not only automakers.</p><a class="read" href="https://motoringchronicle.com/car-tariffs-103-billion-where-buyers-pay/" target="_blank" rel="noopener noreferrer">Read at Motoring Chronicle</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">Car and Driver · 29 Dec</span></div><h3>Ford&#x27;s carbon monoxide recall widens as leak can occur while driving</h3><p>Ford now warns the carbon monoxide leak can occur while driving. It faces several class-action suits alleging it withheld information about the leaks for years.</p><a class="read" href="https://www.msn.com/en-us/autos/general/ford-s-carbon-monoxide-recall-intensifies-as-the-automaker-warns-the-leak-can-happen-while-driving/ar-AA2kyZ79" target="_blank" rel="noopener noreferrer">Read at Car and Driver</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Autonomous</span><span class="meta">Fox Business · 29 Dec</span></div><h3>Tesla to wind down Cybertruck to make room for robotaxis</h3><p>Musk said Tesla will wind down Cybertruck production at Gigafactory Texas around mid-2027 to free space for the Cybercab, which has already started production. Cybertruck sales have reportedly reached only about 70,000 units in three years.</p><a class="read" href="https://www.foxbusiness.com/markets/tesla-wind-down-cybertruck-production-texas-factory-next-year-make-room-cybercab" target="_blank" rel="noopener noreferrer">Read at Fox Business</a></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">InsideEVs · 29 Dec</span></div><h3>Stellantis to build Chinese Leapmotor EVs in Europe</h3><p>Stellantis and Leapmotor began building the B10 SUV at Zaragoza, Spain, in October through their LPMI joint venture, in which Stellantis holds 51%. The B05 is due in early 2027, and local production helps avoid EU tariffs on Chinese-built EVs. The move comes as Stellantis resets its EV strategy.</p><a class="read" href="https://insideevs.com/news/812617/leapmotor-begins-european-production-stellantis/" target="_blank" rel="noopener noreferrer">Read at InsideEVs</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">ZDFheute · 30 Dec</span></div><h3>VW&#x27;s Osnabrück plant to shift from cars to defense</h3><p>Volkswagen, Lower Saxony and investor Aurelius agreed key terms in a letter of intent, with Aurelius holding the majority; Israel&#x27;s Rafael would be the first anchor project, for air-defense components. Car production ends in 2027 and about 1,400 of 1,800 workers are to be offered jobs initially, with job security to end-2029. Final contracts and regulatory clearance are still pending.</p><a class="read" href="https://www.zdfheute.de/wirtschaft/unternehmen/vw-osnabrueck-ruestungskonzern-rafael-niedersachsen-100.html" target="_blank" rel="noopener noreferrer">Read at ZDFheute</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">Daily Sabah · 30 Dec</span></div><h3>Turkey threatens retaliation over EU &#x27;Made in Europe&#x27; rules</h3><p>Ankara says it could retaliate if Turkish-built cars are excluded from subsidies and public contracts under the EU initiative; Ford Otosan&#x27;s CEO said the firm is reviewing investment plans. EU states failed to agree on the legislation, pushing talks into 2027.</p><a class="read" href="https://www.dailysabah.com/business/automotive/turkiye-could-consider-retaliation-over-made-in-europe-ford-otosan" target="_blank" rel="noopener noreferrer">Read at Daily Sabah</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">International Business Times · 29 Dec</span></div><h3>BYD inspects Sagunto site for a Spanish plant</h3><p>A BYD delegation visited the Parc Sagunt land as it weighs sites in Spain, including Valencia and Aragón. No investment decision has been announced. Its first European plant in Hungary is due to open in 2027.</p><a class="read" href="https://mx.ibtimes.com/byd-sagunto-electric-vehicle-factory-9544" target="_blank" rel="noopener noreferrer">Read at International Business Times</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Briefs Finance · 29 Dec</span></div><h3>BYD&#x27;s Hungary plant faces permit delays</h3><p>Permit delays are reported at BYD&#x27;s Hungarian EV plant, according to the headline. No further detail was available.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Ford Recalls Another 777,000 Trucks And SUVs</h3><p>Ford is recalling another 777,000 trucks and SUVs.</p><div class="meta">Worldwide · Motor1.com · 29 Dec · summary only</div></li><li><h3>Chevy Might Kill The Blazer EV After Sales Plummet</h3><p>Chevrolet may end the Blazer EV after sales fell sharply.</p><div class="meta">Worldwide · Motor1.com · 30 Dec · summary only</div></li><li><h3>Volkswagen Delays Ontario Battery Plant</h3><p>Volkswagen is delaying its Ontario battery plant.</p><div class="meta">Worldwide · InsideEVs · 30 Dec · summary only</div></li><li><h3>Stellantis braucht Geld: Autobauer verkauft Kupfer-Anteil</h3><p>Stellantis is selling a stake in a copper business to raise cash.</p><div class="meta">Europe · Elektroauto-News · 30 Dec · summary only</div></li><li><h3>Nissan Shares Head for Worst Year Since 2008 as Woes Persist</h3><p>Nissan shares are heading for their worst year since 2008 as its problems persist.</p><div class="meta">Worldwide · Bloomberg.com · 29 Dec · summary only</div></li><li><h3>BYD Challenges US Automakers as Congress Advances 15-Year Ban</h3><p>BYD challenges US automakers as Congress advances a 15-year ban on Chinese vehicles.</p><div class="meta">Worldwide · cwibc.co.id · 30 Dec · summary only</div></li><li><h3>Chinese car industry profits plunge despite record exports</h3><p>Chinese car industry profits fell sharply despite record exports.</p><div class="meta">Worldwide · WhichCar · 30 Dec · summary only</div></li><li><h3>How VW&#x27;s crisis could reshape the global car industry</h3><p>DW looks at how Volkswagen&#x27;s crisis could reshape the global car industry.</p><div class="meta">Europe · DW.com · 30 Dec · summary only</div></li><li><h3>Honda Is Fast-Tracking Its Next Hybrids, Including The CR-V: Report</h3><p>Honda is reportedly speeding up its next hybrids, including the CR-V.</p><div class="meta">Worldwide · Motor1.com · 29 Dec · summary only</div></li><li><h3>Kia overtakes Hyundai to become the No.1 automaker in South Korea</h3><p>Kia has overtaken Hyundai as South Korea&#x27;s top-selling automaker.</p><div class="meta">Worldwide · Team-BHP · 30 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
