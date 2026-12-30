@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crypto brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Wednesday, 30 December · Morning</div>
+  <h1>Crypto brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>South Korea blocked Naver&#x27;s $11B takeover of Upbit operator Dunamu.</span></li><li class="top"><span class="n">2</span><span>Coinbase confirmed an $87.5M loss from a Solana deposit exploit.</span></li><li class="top"><span class="n">3</span><span>Bitcoin slipped near $48.7K as Treasury yields topped 5%.</span></li><li class="top"><span class="n">4</span><span>North Korea stole a record ~$7B in crypto in 2026, Seoul says.</span></li><li class="top"><span class="n">5</span><span>21Shares is closing Ethereum, Solana and Dogecoin ETFs.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-7">Exchanges &amp; companies</span><span class="meta">Reuters · 29 Dec</span></div><h3>South Korea blocks Naver&#x27;s $11 billion takeover of Dunamu</h3><p>South Korea&#x27;s antitrust regulator blocked Naver Financial&#x27;s roughly $11.3 billion stock-swap takeover of Dunamu, operator of the Upbit exchange. It cited Upbit&#x27;s roughly 70% share of local crypto trading and Naver&#x27;s 59% of simple online payments and 62% of search, plus concerns about an edge in a future won-backed stablecoin. The FTC rejected the companies&#x27; conduct commitments as inadequate; Naver and Dunamu said they regret the decision and will review it.</p><a class="read" href="https://money.usnews.com/investing/news/articles/2026-12-29/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator" target="_blank" rel="noopener noreferrer">Read at Reuters</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Hacks &amp; security</span><span class="meta">Cointelegraph · 30 Dec</span></div><h3>Coinbase confirms $87.5M loss from Christmas Day exploit</h3><p>An attacker made 298 fraudulent Solana deposits across 54 accounts by exploiting a flaw in how Coinbase verified deposits, causing an estimated $87.5M loss, about 1% of Q3 cash. Monitoring flagged the issue within eight minutes, but stopping the fake credits took 34 minutes. Coinbase says it blocked a further $16.2M, recovered about $11M in credits, and added ownership checks and an automated Solana suspension.</p><a class="read" href="https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">ETFs &amp; institutions</span><span class="meta">Cointelegraph · 29 Dec</span></div><h3>Strategy adds 2,500 BTC, but Bitcoin per share falls 5%</h3><p>Strategy added 2,500 BTC in four weeks to Dec. 27 after raising $1.61B from MSTR share sales. Only $116.2M went to Bitcoin, while about $1.17B repurchased STRC preferred stock. The diluted share count rose 5.6% against a 0.3% rise in Bitcoin holdings, so Bitcoin per share fell 5%.</p><a class="read" href="https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Markets</span><span class="meta">Investing.com · 30 Dec</span></div><h3>Bitcoin slips as Treasury yields top 5% and ETF outflows return</h3><p>Bitcoin fell about 0.4% to roughly $48,740 in Asian trading, after an intraday low near $47,709, as US Treasury yields rose above 5%. Traders also weighed a US strike on Cuba and expectations of further Fed rate increases. US spot Bitcoin ETFs saw net outflows of about $12.6M on Dec. 29, and about $1.56B net out in December so far.</p><a class="read" href="https://in.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5775728" target="_blank" rel="noopener noreferrer">Read at Investing.com</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">ETFs &amp; institutions</span><span class="meta">CoinDesk · 30 Dec</span></div><h3>21Shares to close Ethereum, Solana and Dogecoin ETFs</h3><p>21Shares will close its Ethereum Staking, Solana Staking and Dogecoin ETFs, with trading ending Jan. 28, 2027 and cash redemption on Feb. 4. The three funds held about $16M combined, and the closures bring the issuer&#x27;s January total to nine funds. It attributes them to a routine product review; its Bitcoin ETF stays open.</p><a class="read" href="https://www.chaincatcher.com/en/article/2316192" target="_blank" rel="noopener noreferrer">Read at CoinDesk</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Hacks &amp; security</span><span class="meta">Al Jazeera · 30 Dec</span></div><h3>North Korea stole a record $7bn in crypto in 2026, Seoul&#x27;s spy agency says</h3><p>South Korea&#x27;s NIS put North Korea&#x27;s 2026 crypto theft at about 9.3 trillion won (~$7B), a record. The October Binance theft, attributed by the FBI to the TraderTraitor group, made up most of it. Chainalysis separately estimated nearly $8B in 41 attacks; Pyongyang denies involvement.</p><a class="read" href="https://www.nst.com.my/world/world/2026/12/1608794/north-korea-stole-record-us7bil-cryptocurrency-2026" target="_blank" rel="noopener noreferrer">Read at Al Jazeera</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>India not ready to regulate cryptocurrencies, lawmakers&#x27; panel says</h3><p>An Indian parliamentary panel said the country is not ready for comprehensive crypto regulation and urged investor safeguards. Reports say the 30% tax and 1% TDS continue for now.</p><div class="meta">Reuters · 29 Dec · summary only</div></li><li><h3>India names CoinSwitch in $5 billion crypto foreign exchange investigation</h3><p>Indian authorities named exchange CoinSwitch in a roughly $5B crypto foreign-exchange investigation, per the headline.</p><div class="meta">CoinDesk · 30 Dec · summary only</div></li><li><h3>Coinbase director&#x27;s Bitcoin ledger links 1.117M BTC to Satoshi Nakamoto</h3><p>A Coinbase director&#x27;s ledger attributes about 1.117M BTC to Satoshi Nakamoto, per the headline; a related report says the fortune may be $1B bigger than estimated.</p><div class="meta">Crypto News · 30 Dec · summary only</div></li><li><h3>Suspected hacker sells $7.9M in Bittensor&#x27;s TAO for Ethereum</h3><p>Lookonchain says a suspected hacker sold $7.9M of TAO for Ethereum.</p><div class="meta">Crypto News · 30 Dec · summary only</div></li><li><h3>BlackRock&#x27;s Bitcoin ETF options rival four crypto exchanges</h3><p>Trading in options on BlackRock&#x27;s Bitcoin ETF is reported to rival four crypto exchanges&#x27; options volumes.</p><div class="meta">LCX Exchange · 30 Dec · summary only</div></li><li><h3>Bitcoin&#x27;s Coinbase discount hits longest streak on record</h3><p>Bitcoin&#x27;s discount on Coinbase versus other venues has hit a record streak, raising questions about US buyer demand.</p><div class="meta">Stocktwits · 30 Dec · summary only</div></li><li><h3>Ethereum weighs consensus-first fork order; Lido proposes moving quantum vote to Jan. 4</h3><p>Ethereum developers are weighing the order of upcoming fork contents, and Lido contributors proposed moving a quantum-security vote to Jan. 4.</p><div class="meta">Cryptonews.net · 30 Dec · summary only</div></li><li><h3>Korea opens door to AI agents, blockchain in finance as mega crypto deal blocked</h3><p>South Korea signaled openness to AI agents and blockchain in finance on the same day it blocked Naver&#x27;s Dunamu deal.</p><div class="meta">The Korea Herald · 30 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
