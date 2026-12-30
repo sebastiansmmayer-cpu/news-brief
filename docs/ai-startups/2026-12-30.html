@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI startups brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Wednesday, 30 December · Morning</div>
+  <h1>AI startups brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Physical Intelligence raised $1.5B at a reported $20.6B valuation.</span></li><li class="top"><span class="n">2</span><span>Ant-founded Robbyant closed an $840M Series A for embodied AI.</span></li><li class="top"><span class="n">3</span><span>Nvidia made 139 startup deals in 2026, per PitchBook.</span></li><li class="top"><span class="n">4</span><span>Michael Moritz warns AI neolabs and neoclouds face a 2027 cash squeeze.</span></li><li class="top"><span class="n">5</span><span>Dvar AI reportedly raising $5M pre-seed led by General Catalyst.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">Dealroom · 30 Dec</span></div><h3>Physical Intelligence raises $1.5B at a reported $20.6B valuation</h3><div class="about"><div><b>Physical Intelligence</b> · builds general-purpose AI models for robots; robotics foundation models; San Francisco</div></div><p>The San Francisco robotics-AI startup raised about $1.5B, led by existing investors Avenir and Lux Capital, at a reported $20.6B valuation, up from $11.5B earlier in 2026. It does not build hardware; it licenses software that runs on robots made by others. The round was reported alongside its new π1 robot model, and the valuation is not confirmed by every source.</p><a class="read" href="https://dealroom.co/news/182611-physical-intelligence-raises-1-5b-at-20-6b-to-build-robot-brains/" target="_blank" rel="noopener noreferrer">Read at Dealroom</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">Reuters via The Star · 29 Dec</span></div><h3>Ant Group-founded Robbyant raises $840M Series A</h3><div class="about"><div><b>Robbyant</b> · builds embodied-AI foundation models and robots; robotics; China, founded by Ant Group</div></div><p>Robbyant closed a 6B yuan (about $840M) Series A, its first outside round, from more than 20 strategic and financial backers the company did not name. Sources told Reuters that Lens Technology, Legend Capital, Primavera Capital and Cathay Capital took part. The money goes to embodied-AI foundation models and their commercial rollout; the valuation was not officially disclosed.</p><a class="read" href="https://www.thestar.com.my/tech/tech-news/2026/12/29/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round" target="_blank" rel="noopener noreferrer">Read at Reuters via The Star</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">TechCrunch · 29 Dec</span></div><h3>Nvidia&#x27;s biggest startup bets since 2023</h3><p>TechCrunch&#x27;s roundup says PitchBook counts 139 Nvidia startup deals in 2026, versus 67 in 2025 and 54 in 2024. Its biggest bets include OpenAI ($30B in March 2026), Anthropic (up to $10B) and reportedly Safe Superintelligence ($5B). It shows how much Nvidia&#x27;s capital shapes AI labs, chip challengers and robotics startups.</p><a class="read" href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Valuation &amp; IPO</span><span class="meta">TheStreet · 29 Dec</span></div><h3>Ex-Sequoia&#x27;s Moritz warns AI startups may struggle to raise in 2027</h3><div class="about"><div><b>Nscale</b> · provides AI cloud compute (neocloud); infrastructure; UK</div></div><p>Michael Moritz says AI neolabs and neoclouds such as Nscale face a cash squeeze in 2027. The piece suggests one group of tech giants could come out ahead.</p><a class="read" href="https://www.msn.com/en-us/news/money/ai-startups-may-find-it-much-harder-to-raise-money-in-2027/ar-AA2kydG4" target="_blank" rel="noopener noreferrer">Read at TheStreet</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Valuation &amp; IPO</span><span class="meta">Mint · 29 Dec</span></div><h3>AI startup valuations cool in the US; India&#x27;s VCs watching</h3><p>Stellaris&#x27; Alok Goyal points to fewer deals and less capital raised, a more selective funding climate. It is unclear how far cooler US early-stage valuations will carry over to India.</p><a class="read" href="https://www.livemint.com/ai/ai-startup-valuations-cool-in-the-us-and-indias-vcs-are-watching-stellaris-alok-goyal-11796901071149.html" target="_blank" rel="noopener noreferrer">Read at Mint</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">People &amp; founders</span><span class="meta">VnExpress International · 30 Dec</span></div><h3>Zheng Qinwen&#x27;s family office takes indirect stake in $1B robotics-AI startup</h3><div class="about"><div><b>Five Ages (Zhongke Fifth Era)</b> · builds AI systems that let robots perceive and act; embodied AI; China</div></div><p>The tennis star&#x27;s family firm Taomi Sports holds a small indirect stake via a Shenzhen venture partnership in Five Ages (Zhongke Fifth Era). The startup closed two rounds on Dec 21 and is valued above $1B; the family&#x27;s investments total about RMB 13M. The $1B is the startup&#x27;s valuation, not the family&#x27;s cheque.</p><a class="read" href="https://e.vnexpress.net/news/tech/personalities/chinese-tennis-star-zheng-qinwen-s-family-invests-in-1b-ai-startup-5161729.html" target="_blank" rel="noopener noreferrer">Read at VnExpress International</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">Entrackr · 30 Dec</span></div><h3>Dvar AI reportedly raising $5M pre-seed led by General Catalyst</h3><div class="about"><div><b>Dvar AI</b> · B2B platform to evaluate, customise and deploy AI models; AI infrastructure; Bengaluru</div></div><p>Per regulatory filings, General Catalyst has put in about $3.16M and Picus Capital is due to add about $1.9M. Post-money valuation is estimated at about $22M. The round may not be fully closed.</p><a class="read" href="https://entrackr.com/exclusive/exclusive-dvar-ai-set-to-raise-maiden-5-mn-round-led-by-general-catalyst-12962614" target="_blank" rel="noopener noreferrer">Read at Entrackr</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Indian startup funding flat at $12.9B in 2026</h3><p>AI overtook fintech as the top funded sector, and a record 21 startup IPOs were reported.</p><div class="meta">Entrackr · 30 Dec · summary only</div></li><li><h3>NAVER D2SF invests in OpenGraph Labs</h3><div class="about"><div><b>OpenGraph Labs</b> · provides data for physical AI; robotics data; South Korea</div></div><p>The Korean corporate investor backed OpenGraph Labs, a physical-AI data startup.</p><div class="meta">Yahoo Finance · 30 Dec · summary only</div></li><li><h3>Pebblous raises $2.2M bridge round</h3><div class="about"><div><b>Pebblous</b> · AI data-quality tooling; data infrastructure; South Korea</div></div><p>Bluepoint Partners led the bridge round for the AI data-quality startup.</p><div class="meta">Wowtale · 30 Dec · summary only</div></li><li><h3>Unmannd raises $5M for FURY interceptor</h3><div class="about"><div><b>Unmannd</b> · defence tech, builds the FURY interceptor; defence; India</div></div><p>The defence-tech startup raised $5M to deploy its FURY interceptor.</p><div class="meta">TechGig · 29 Dec · summary only</div></li><li><h3>Meta&#x27;s Alexandr Wang apologizes over leaked remarks</h3><p>A leaked recording of a private founders&#x27; event had him predicting AI will surpass humans at making money. He apologized.</p><div class="meta">Seeking Alpha · 29 Dec · summary only</div></li><li><h3>Sailu Medical raises $44.9M</h3><div class="about"><div><b>Sailu Medical</b> · sequencing platforms; genomics/health; location not stated</div></div><p>The funding goes to scaling its sequencing platforms.</p><div class="meta">Ventureburn · 29 Dec · summary only</div></li><li><h3>Draftype raises 3B won Series B</h3><div class="about"><div><b>Draftype</b> · AI outdoor advertising; adtech; South Korea</div></div><p>The AI outdoor-advertising startup closed a Series B.</p><div class="meta">Seoul Economic Daily · 29 Dec · summary only</div></li><li><h3>Kerala-founded AI startup wins ₹1.36 cr German government grant</h3><p>The grant supports its work on contextual AI.</p><div class="meta">Onmanorama · 30 Dec · summary only</div></li><li><h3>Future Ventures&#x27; investors want more after SpaceX gains</h3><p>Steve Jurvetson and Maryanna Saenko&#x27;s fund made investors a lot of money, largely through SpaceX, and demand is up.</p><div class="meta">TechCrunch · 29 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
