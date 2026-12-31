@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Thursday, 31 December · Morning</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Trump signed a law banning Chinese cars from the US through at least 2042.</span></li><li class="top"><span class="n">2</span><span>Stellantis sells its US battery JV stake to Samsung SDI for about $812 million.</span></li><li class="top"><span class="n">3</span><span>EU deadlock on 2035 car CO2 rules and &#x27;Made in Europe&#x27; law pushes talks into 2027.</span></li><li class="top"><span class="n">4</span><span>NHTSA widened its Tesla door handle probe to 3.7 million vehicles.</span></li><li class="top"><span class="n">5</span><span>Chinese brands reached 12.4% of Europe&#x27;s car market as German job cuts mount.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">CNBC (citing Reuters) · 31 Dec</span></div><h3>Trump signs law banning Chinese cars from the US through at least 2042</h3><p>President Trump signed legislation barring Chinese-made cars from the US market through at least 2042, a White House official told Reuters. The Commerce Department can extend the ban indefinitely, and restrictions on Chinese heavy-duty trucks and buses now run to 2032. A late amendment raised the Chinese minority-ownership threshold, which exempts Mercedes-Benz; critics warn of fewer affordable EVs and more tension with Beijing.</p><a class="read" href="https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html" target="_blank" rel="noopener noreferrer">Read at CNBC (citing Reuters)</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">EVs &amp; batteries</span><span class="meta">The Canadian Press · 30 Dec</span></div><h3>Stellantis sells its stake in US battery venture to Samsung SDI</h3><p>Stellantis is selling its stake in the Indiana battery plant (StarPlus Energy) to its joint-venture partner Samsung SDI, which takes full control. Reports put the price at about $812 million. Samsung SDI is said to be expanding US energy-storage production there, a sign Stellantis is retreating from US battery manufacturing.</p><a class="read" href="https://www.msn.com/en-ca/money/topstories/automaker-stellantis-exits-us-battery-plant-sells-stake-to-partner-samsung-sdi/ar-AA2kCJkr" target="_blank" rel="noopener noreferrer">Read at The Canadian Press</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">Yahoo Finance · 30 Dec</span></div><h3>Canadian auto industry braces for possible 50% US tariffs on 1 January</h3><p>Trump has threatened to raise US tariffs on Canadian vehicles and parts from 25% to 50%, but no order has been issued. US Ambassador Pete Hoekstra sees a high probability they start in January, while an industry lobby calls it probably a negotiating position. Canadian exporters have already paid about $8 billion in tariffs since April 2025.</p><a class="read" href="https://finance.yahoo.com/economy/policy/articles/canada-auto-industry-braces-trumps-223512773.html" target="_blank" rel="noopener noreferrer">Read at Yahoo Finance</a></li><li class="card"><div class="top-row"><span class="chip lbl-6">Tech &amp; software</span><span class="meta">Electrek · 30 Dec</span></div><h3>NHTSA widens Tesla door handle probe to 3.7 million vehicles</h3><p>NHTSA upgraded its probe from 174,290 Model Ys to an engineering analysis covering about 3.7 million Teslas (Model S, X, 3, Y and Cybertruck). It has 34 reports of handles failing, 29 of people stuck inside, and is examining failures when the 12-volt battery loses power. No recall has been ordered, but this stage can lead to one.</p><a class="read" href="https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/" target="_blank" rel="noopener noreferrer">Read at Electrek</a></li><li class="card"><div class="top-row"><span class="chip lbl-1">EVs &amp; batteries</span><span class="meta">CnEVPost · 30 Dec</span></div><h3>Leapmotor signs three-year, 100 GWh battery deal with Gotion</h3><p>Leapmotor and Gotion signed a three-year, 100 GWh agreement, which Gotion says could cover 1.6 to 2 million vehicles and 30–40% of Leapmotor&#x27;s future demand. Leapmotor passed 1 million deliveries in 2026 and targets 1.4 million in 2027. Some outlets call it a framework, and no price or annual volumes were disclosed.</p><a class="read" href="https://cnevpost.com/2026/12/30/leapmotor-signs-100-gwh-battery-deal-gotion/" target="_blank" rel="noopener noreferrer">Read at CnEVPost</a></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">EU Insider · 31 Dec</span></div><h3>EU car CO2 and &#x27;Made in Europe&#x27; talks deadlock as German auto jobs vanish</h3><p>EU ambassadors failed to agree Council positions on the revised car CO2 rules and the &#x27;Made in Europe&#x27; industrial law. Disputes cover the 90% fleet CO2 cut by 2035, a capped e-fuel category and what counts as European content, with France and Germany reportedly aligned against the wide scope. Audi plans up to 12,500 more German job cuts and VW allows for up to 100,000 group-wide, so the rules will shape which plants survive.</p><a class="read" href="https://www.euinsider.eu/news/eu-car-co2-made-in-europe-deadlock-german-jobs-2026" target="_blank" rel="noopener noreferrer">Read at EU Insider</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">World Today Journal · 31 Dec</span></div><h3>Chinese carmakers reach 12.4% of Europe&#x27;s market as Ford closes Cologne plant</h3><p>Chinese brands now hold 12.4% of Europe&#x27;s new-car market, up from 7.7% a year earlier. Ford is also ending production at its Cologne plant in 2028, affecting about 2,300 jobs.</p><a class="read" href="https://world-today-journal.com/chinese-carmakers-reach-12-4-europe-market-share-ford/" target="_blank" rel="noopener noreferrer">Read at World Today Journal</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">Marketplace · 28 Dec</span></div><h3>German carmakers cut jobs and move production abroad as costs climb</h3><p>German carmakers are cutting jobs and shifting some production abroad as costs rise. Reports cite Mercedes weighing a move of part of its German output to Hungary, with numbers varying by outlet.</p><a class="read" href="https://www.marketplace.org/story/2026/12/28/german-carmakers-cut-jobs-and-move-abroad-amid-higher-costs" target="_blank" rel="noopener noreferrer">Read at Marketplace</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">Plants &amp; jobs</span><span class="meta">International Business Times · 31 Dec</span></div><h3>Spain&#x27;s auto industry faces 2027 pressure from China and electrification</h3><p>Spanish dealers expect registrations to grow only about 1% in 2027, and Stellantis and Ford are discussing temporary layoffs that could affect around 9,000 workers. Chinese brands are building local production, such as Geely at Ford&#x27;s Almussafes plant, to avoid EU EV tariffs.</p><a class="read" href="https://mx.ibtimes.com/spain-auto-industry-2027-china-electrification-9860" target="_blank" rel="noopener noreferrer">Read at International Business Times</a></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">DER SPIEGEL · 30 Dec</span></div><h3>Ukrainian-British defence start-up Uforce seeks partners in German auto industry</h3><p>Uforce, one of Europe&#x27;s most valuable defence start-ups, is looking to the German auto industry for partners. CEO Oleg Rogynskyy is courting carmakers, a possible outlet for an industry under pressure.</p><a class="read" href="https://www.spiegel.de/wirtschaft/ruestungsindustrie-ukrainisch-britisches-start-up-uforce-sucht-partner-in-der-autoindustrie-a-c47f6771-db45-4656-807a-35b95af7b81a" target="_blank" rel="noopener noreferrer">Read at DER SPIEGEL</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Volvo&#x27;s Tesla Model Y rival is coming</h3><p>Motor1 previews Volvo&#x27;s upcoming rival to the Tesla Model Y and what is known so far.</p><div class="meta">Europe · Motor1 · 31 Dec · summary only</div></li><li><h3>Musk says Tesla signed a long-term AI deal with Anthropic</h3><p>Musk said on X that Tesla signed a long-term usage agreement with Anthropic; terms are undisclosed and neither company has announced it.</p><div class="meta">Worldwide · CEOWORLD magazine · 31 Dec · summary only</div></li><li><h3>GM promotes ex-Tesla executive, fuelling CEO speculation</h3><p>GM promoted a former Tesla executive, prompting talk that he could become CEO.</p><div class="meta">Worldwide · AFP · 31 Dec · summary only</div></li><li><h3>Korean official suggests delaying Tesla FSD to buy Hyundai time</h3><p>A regulatory reform official suggested delaying Tesla&#x27;s FSD in Korea to give Hyundai time.</p><div class="meta">Worldwide · Korea JoongAng Daily · 31 Dec · summary only</div></li><li><h3>Hyundai and Kia reach $80 million settlement over engine fires</h3><p>Hyundai and Kia settled with 50 states and DC for $80 million over engines that could seize or catch fire.</p><div class="meta">Worldwide · Road &amp; Track · 30 Dec · summary only</div></li><li><h3>E-cars in China become disposable goods, like smartphones</h3><p>Blick reports that EVs in China are being treated like smartphones, as short-lived consumer goods.</p><div class="meta">Worldwide · Blick · 31 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
