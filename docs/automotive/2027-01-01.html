@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Automotive brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Friday, 1 January · Morning</div>
+  <h1>Automotive brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>US law bans Chinese-linked vehicles for at least 15 years.</span></li><li class="top"><span class="n">2</span><span>China vows countermeasures to the US car ban.</span></li><li class="top"><span class="n">3</span><span>US raises tariffs on Canadian cars and parts to 35%.</span></li><li class="top"><span class="n">4</span><span>Trump offers tariff cuts to automakers expanding US plants.</span></li><li class="top"><span class="n">5</span><span>Leapmotor hits record December deliveries of 118,848.</span></li></ol></section>
+<h2 class="section-h">Worldwide</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Policy &amp; regulation</span><span class="meta">CNBC · 31 Dec</span></div><h3>Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers</h3><p>President Trump signed the Connected Vehicle Security Act on Dec 31, banning the import, manufacture and sale of vehicles linked to China, Russia, Iran or North Korea for at least 15 years. Commerce can extend the ban in five-year steps, and Chinese-linked heavy trucks and buses are barred until 2032. Companies with more than 25% Chinese ownership are barred through 2029, falling to 20% in 2030; the House passed the bill 405 to 7.</p><a class="read" href="https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html" target="_blank" rel="noopener noreferrer">Read at CNBC</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">Reuters · 1 Jan</span></div><h3>China vows countermeasures over US law banning Chinese cars</h3><p>China&#x27;s commerce ministry said it will &quot;resolutely take countermeasures&quot; against the US law and announce them in due course. It called the law unilateralism and protectionism that violates WTO principles. No specific retaliation has been named yet.</p><a class="read" href="https://www.usnews.com/news/top-news/articles/2027-01-01/china-vows-countermeasures-over-us-law-banning-chinese-cars" target="_blank" rel="noopener noreferrer">Read at Reuters</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">CNBC · 1 Jan</span></div><h3>Trump announces new 35% Canadian auto tariffs, sets no timeline</h3><p>Trump signed a proclamation raising tariffs on Canadian passenger vehicles and core auto parts from 25% to 35%, below the 50% he had threatened for Jan 1. It takes effect within a week of a Commerce notice in the Federal Register, which had not appeared by Thursday evening. PM Carney called it unjustified and said Canada will respond if it takes effect.</p><a class="read" href="https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html" target="_blank" rel="noopener noreferrer">Read at CNBC</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">cwibc.co.id · 1 Jan</span></div><h3>Trump Offers Tariff Cuts for Automakers Expanding US Plants</h3><p>Trump is offering tariff reductions to automakers that expand US plant capacity, according to the report. Details were not available from the snippet.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">GlobalChinaEV · 1 Jan</span></div><h3>Leapmotor sets December record with 118,848 deliveries as exports top 240,000</h3><p>Leapmotor set a December record of 118,848 deliveries, with exports above 240,000 for the year.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-7">Autonomous</span><span class="meta">BASENOR · 1 Jan</span></div><h3>Tesla Ends 2026 With 3,081 Robotaxis Registered in Texas</h3><p>Tesla ended 2026 with 3,081 robotaxis registered in Texas.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-1">EVs &amp; batteries</span><span class="meta">Autocar Professional · 1 Jan</span></div><h3>Record 2.2 Million e-2Ws Sold in 2026, TVS, Bajaj, Ather, Hero, Ampere Clock Highest-Ever Retails</h3><p>India sold a record 2.2 million electric two-wheelers in 2026, with TVS, Bajaj, Ather, Hero and Ampere posting their highest retails.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-3">Tariffs &amp; trade</span><span class="meta">BNN Bloomberg · 31 Dec</span></div><h3>What’s at stake for Canada’s auto industry if 50-per-cent tariffs come into effect</h3><p>Explainer on what is at stake for Canada&#x27;s auto industry if 50% US tariffs came into effect. Trump has since set 35% instead.</p><div class="nolink">No free link, summary only</div></li></ol><h2 class="section-h">Europe</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">CleanTechnica · 1 Jan</span></div><h3>Tesla &amp; BYD Shine in 34% BEV Share European Market — November EV Sales Update</h3><p>Battery-electric vehicles reached a 34% share of the European market in November, with Tesla and BYD highlighted as strong performers.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">The Detroit News · 1 Jan</span></div><h3>Stellantis investors, dealers and workers anxious as turnaround stalls</h3><p>Investors, dealers and workers are anxious as Stellantis&#x27; turnaround stalls.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-9">People &amp; deals</span><span class="meta">The Globe and Mail · 31 Dec</span></div><h3>Stellantis&#x27; Chinese Partner Just Hit a Major Milestone, but There&#x27;s a Catch</h3><p>Stellantis&#x27; Chinese partner Leapmotor hit a major milestone, but the article says there is a catch, likely margins.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-1">EVs &amp; batteries</span><span class="meta">ACKO Drive · 31 Dec</span></div><h3>Samsung SDI to Take Full Control of StarPlus Energy as Stellantis Exits Battery Venture</h3><p>Samsung SDI will take full control of StarPlus Energy as Stellantis exits the battery venture.</p><div class="nolink">No free link, summary only</div></li><li class="card"><div class="top-row"><span class="chip lbl-4">Sales &amp; earnings</span><span class="meta">Euronews · 22 Dec</span></div><h3>Europe&#x27;s auto market grows as industry faces a competitiveness crisis</h3><p>Euronews reports that Europe&#x27;s car market is growing while manufacturers face a competitiveness crisis. Only the headline was available, so details are not summarized.</p><a class="read" href="https://euronews.com/2026/12/22/europes-auto-market-grows-industry-in-competitiveness-crisis" target="_blank" rel="noopener noreferrer">Read at Euronews</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Honda Stock And Global Carmakers Facing A 35% Tariff Shock</h3><p>Piece on a 35% tariff shock facing Honda and global carmakers.</p><div class="meta">Worldwide · Yahoo Finance · 1 Jan · summary only</div></li><li><h3>The winners and losers of Trump’s Chinese car ban</h3><p>Look at the winners and losers of the US ban on Chinese cars.</p><div class="meta">Worldwide · Yahoo Finance UK · 31 Dec · summary only</div></li><li><h3>Japanese automakers set to sell more cars in India than China in 2026</h3><p>Japanese automakers are set to sell more cars in India than in China in 2026.</p><div class="meta">Worldwide · International Finance · 31 Dec · summary only</div></li><li><h3>How Toyota’s Solid-State Battery Roadmap Aims To Deliver 745 Miles Of Range And 10-Minute Charging</h3><p>Toyota&#x27;s solid-state battery roadmap targets 745 miles of range and 10-minute charging.</p><div class="meta">Worldwide · CarBuzz · 1 Jan · summary only</div></li><li><h3>Tesla Stock Drops 13% in 2026, While Lucid Falls 73% and Rivian 36%</h3><p>Tesla stock fell 13% in 2026, Lucid 73% and Rivian 36%.</p><div class="meta">Worldwide · electric-vehicles.com · 1 Jan · summary only</div></li><li><h3>Tesla&#x27;s Optimus Gen 3 Robots Play Soccer, Demo Other Work Tasks</h3><p>Tesla showed Optimus Gen 3 robots playing soccer and doing other tasks.</p><div class="meta">Worldwide · Gizmodo · 1 Jan · summary only</div></li><li><h3>Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker</h3><p>Ford cut its recalls in 2026 but still had more than any other automaker.</p><div class="meta">Worldwide · Stocktwits · 1 Jan · summary only</div></li><li><h3>Hyundai Recalls Nearly 15,000 Vehicles Over Cracking Suspension Parts</h3><p>Hyundai is recalling nearly 15,000 vehicles over cracking suspension parts.</p><div class="meta">Worldwide · Motor1.com · 1 Jan · summary only</div></li><li><h3>Kia India crosses 3.30 lakh sales in 2026 with 18% growth; EV wholesales jump 227%</h3><p>Kia India passed 330,000 sales in 2026, up 18%, with EV wholesales up 227%.</p><div class="meta">Worldwide · CNBC TV18 · 1 Jan · summary only</div></li><li><h3>Vietnam’s auto industry in 2026: record car sales as EVs gain ground</h3><p>Vietnam had record car sales in 2026 as EVs gain ground.</p><div class="meta">Worldwide · VnExpress International · 1 Jan · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
