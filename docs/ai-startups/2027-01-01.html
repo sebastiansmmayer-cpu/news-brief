@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI startups brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Friday, 1 January · Morning</div>
+  <h1>AI startups brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>FAA finalizes deal for up to a 10% stake in AI vendor Air Space Intelligence.</span></li><li class="top"><span class="n">2</span><span>SD Worx agrees to buy Cologne AI people-analytics startup peopleIX.</span></li><li class="top"><span class="n">3</span><span>Ex-xAI cofounder&#x27;s River AI releases a 2.66T-parameter open base model.</span></li><li class="top"><span class="n">4</span><span>TechCrunch counts nearly 190 new unicorns in 2026, mostly AI.</span></li><li class="top"><span class="n">5</span><span>Vocals (Barcelona) raises €1.3M pre-seed for a voice AI copilot.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-1">Funding</span><span class="meta">Reuters · 31 Dec</span></div><h3>FAA finalizes deal for potential stake in AI startup Air Space Intelligence</h3><div class="about"><div><b>Air Space Intelligence</b> · builds AI software for air traffic and airline operations management; aviation; US</div></div><p>The US Federal Aviation Administration has finalized an agreement that would let the government invest in Air Space Intelligence (ASI). ASI is the startup behind the AI air traffic management tool the agency uses. Reports describe a warrant for up to 10% of the company, which would make the FAA a shareholder in one of its own AI vendors.</p><a class="read" href="https://www.msn.com/en-us/technology/artificial-intelligence/faa-finalizes-deal-for-potential-stake-in-ai-startup-air-space-intelligence/ar-AA2kHNvx" target="_blank" rel="noopener noreferrer">Read at Reuters</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">M&amp;A</span><span class="meta">SD Worx · 31 Dec</span></div><h3>SD Worx acquires Cologne AI workforce analytics startup peopleIX</h3><div class="about"><div><b>peopleIX</b> · AI people-analytics platform that unifies HR and payroll data; HR tech; Cologne, Germany</div></div><p>The European HR and payroll provider SD Worx has agreed to buy peopleIX, which links data from HR, payroll and time systems and lets users query it in plain language. Terms were not disclosed, and the tool will be integrated into SD Worx platforms across Europe. peopleIX stays in Cologne with its founders involved.</p><a class="read" href="https://www.sdworx.com/en-en/about-sd-worx/our-company/press/2026-12-23-sd-worx-acquires-peopleix-accelerate-ai-innovation-and-strengthen-workforce" target="_blank" rel="noopener noreferrer">Read at SD Worx</a></li><li class="card"><div class="top-row"><span class="chip lbl-4">Valuation &amp; IPO</span><span class="meta">TechCrunch · 31 Dec</span></div><h3>Nearly 190 new unicorns were minted in 2026</h3><p>TechCrunch published its full list of startups that reached a $1B+ valuation in 2026. It says AI drove an investor frenzy, with more companies reaching unicorn status nearly every month. Other outlets count about 183 new US unicorns, mostly AI.</p><a class="read" href="https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/" target="_blank" rel="noopener noreferrer">Read at TechCrunch</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Europe</span><span class="meta">EU-Startups · 31 Dec</span></div><h3>Barcelona&#x27;s Vocals raises €1.3M pre-seed for a voice AI copilot for technicians</h3><div class="about"><div><b>Vocals</b> · voice AI copilot for maintenance technicians; industrial field service; Barcelona</div></div><p>Vocals closed a €1.3M pre-seed round led by Abac Nest Ventures, with 4Founders Capital and Athos Capital. Its voice assistant walks maintenance technicians through faults using customer manuals and service records. The company says it has handled over one million calls, with customers in elevators, industrial machinery and vending.</p><a class="read" href="https://inforcapital.com/news/barcelona-based-vocals-raises-13-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/" target="_blank" rel="noopener noreferrer">Read at EU-Startups</a></li><li class="card"><div class="top-row"><span class="chip lbl-5">People &amp; founders</span><span class="meta">OfficeChai · 31 Dec</span></div><h3>Babuschkin&#x27;s River AI releases 2.66T-parameter open model</h3><div class="about"><div><b>River AI</b> · trains open-weight models and offers training on customer data; foundation models; US</div></div><p>River AI, founded by former xAI co-founder Igor Babuschkin, released River-1-Base, a sparse mixture-of-experts model with 52.8B active parameters. The company says four people pretrained it in about 60 days for roughly $7.5M and that it beats DeepSeek V4 Pro Base; these results are self-reported. It is a base model only and is not yet instruction-tuned.</p><a class="read" href="https://officechai.com/ai/former-xai-cofounder-igor-babuschkins-river-ai-releases-2-66-trillion-parameter-open-model-built-by-4-people-in-60-days-says-it-beats-deepseek-v4-pro-base/" target="_blank" rel="noopener noreferrer">Read at OfficeChai</a></li><li class="card"><div class="top-row"><span class="chip lbl-8">Agents &amp; tools</span><span class="meta">Platum · 1 Jan</span></div><h3>BrainCrew raises about $1.9M Series A for enterprise AI agents</h3><div class="about"><div><b>BrainCrew</b> · builds enterprise AI agent platform and agents; enterprise software; South Korea</div></div><p>Korean startup BrainCrew raised a 2.5B won (about $1.88M) Series A to develop its enterprise agent platform and grow R&amp;D staff. It says it has built about 50 agents across 12 industries, with clients including SK Telecom and Shinhan Bank, and can run in air-gapped environments.</p><a class="read" href="https://platum.kr/archives/302668" target="_blank" rel="noopener noreferrer">Read at Platum</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3><a href="https://www.globenewswire.com/news-release/2026/12/17/3423452/0/en/case45-emerges-from-stealth-with-more-than-8-million-to-pioneer-zero-shot-ai-in-precision-oncology.html" target="_blank" rel="noopener noreferrer">Case45 raises more than $8M for precision oncology AI</a></h3><div class="about"><div><b>Case45</b> · zero-shot AI for precision oncology from tumor slides; health; London</div></div><p>Case45 emerged from stealth with $8M+, including a $7.4M seed led by Modi Ventures. Its model reads routine tumor slides to predict progression and treatment response; the announcement dates from Dec 17.</p><div class="meta">MobiHealthNews · 31 Dec</div></li><li><h3>Funding Wrap: Activity slows as the year comes to a close</h3><p>A year-end roundup of Indian startup funding says deal activity slowed in the final days of the year.</p><div class="meta">ET Entrepreneur · 1 Jan · summary only</div></li><li><h3>Who backed the most startups in 2026, from 3one4 to Antler</h3><p>A ranking of the most active startup investors in 2026, led by names such as 3one4 and Antler.</p><div class="meta">Inc42 · 1 Jan · summary only</div></li><li><h3>Where African tech investors will put their money in 2027</h3><p>An outlook on where investors in African tech plan to deploy capital in 2027.</p><div class="meta">CediRates · 31 Dec · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
