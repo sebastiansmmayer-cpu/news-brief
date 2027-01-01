@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crypto brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Friday, 1 January · Morning</div>
+  <h1>Crypto brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>Poland&#x27;s MiCA licensing deadlock pushes crypto firms to Latvia.</span></li><li class="top"><span class="n">2</span><span>Crypto VC funding fell about 40% in 2026 to roughly $12B.</span></li><li class="top"><span class="n">3</span><span>Ghana requires crypto custodians to hold 70% of client assets offline.</span></li><li class="top"><span class="n">4</span><span>CFTC vows to appeal the ruling halting stock perpetuals at Coinbase and Kalshi.</span></li><li class="top"><span class="n">5</span><span>Bitcoin hovers around $50,000 amid a developer agreement on a cryptography upgrade.</span></li></ol></section>
+<ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">Cointelegraph · 31 Dec</span></div><h3>Poland&#x27;s MiCA deadlock pushes crypto firms to Latvia</h3><p>Poland&#x27;s president vetoed three crypto bills, leaving no regulator able to issue EU MiCA licenses, so Polish firms are turning to Latvia. Autopay got MiCA and payment licenses via its Latvian affiliate on Dec. 16, and Latvia had 15 authorized providers as of Dec. 17, with licensing taking about nine months. The European Commission gave Poland two months to address outstanding MiCA obligations, and OKX is already Poland&#x27;s most-used MiCA-regulated app (28% of monthly users in November).</p><a class="read" href="https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock" target="_blank" rel="noopener noreferrer">Read at Cointelegraph</a></li><li class="card"><div class="top-row"><span class="chip lbl-7">Exchanges &amp; companies</span><span class="meta">The Block · 31 Dec</span></div><h3>Crypto VC funding fell 40% in 2026, with fewer but larger deals</h3><p>Crypto firms raised about $12B across roughly 480 deals in 2026, versus about $20B across 1,264 deals in 2025. The median disclosed round rose to $8M from $5M (through Nov. 30). Prediction markets took 27% of funding, while infrastructure fell to $687M from $3B, as capital concentrates in fewer, more mature companies.</p><a class="read" href="https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118" target="_blank" rel="noopener noreferrer">Read at The Block</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">TokenPost · 1 Jan</span></div><h3>Ghana sets 70% cold-storage floor for crypto custodians</h3><p>The Bank of Ghana and SEC issued three guidelines on Dec. 31 under the Virtual Asset Service Providers Act, effective immediately. Custodians must keep at least 70% of client crypto offline and back client holdings one-to-one, and may not lend or pledge them without approval. Providers also may not advertise guaranteed returns and must disclose the share of customers who lose money on advertised products.</p><a class="read" href="https://www.tokenpost.com/news/regulation/84954" target="_blank" rel="noopener noreferrer">Read at TokenPost</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Regulation</span><span class="meta">CoinCodex · 31 Dec</span></div><h3>CFTC to appeal ruling blocking stock perpetuals at Coinbase and Kalshi</h3><p>A New York federal judge issued a preliminary injunction on Dec. 29 suspending the CFTC&#x27;s approvals of stock perpetuals at Kalshi, Bitnomial and Coinbase Derivatives, with a Jan. 5 compliance date. CFTC Chairman Michael Selig said the agency will appeal to the Second Circuit, though no notice of appeal or stay was confirmed as of Dec. 31. Crypto perpetuals are not covered by the order.</p><a class="read" href="https://coincodex.com/article/97705/cftc-to-appeal-court-ruling-blocking-stock-perpetuals-on-kalshi-coinbase/" target="_blank" rel="noopener noreferrer">Read at CoinCodex</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Bitcoin</span><span class="meta">aktien.news · 1 Jan</span></div><h3>Bitcoin reportedly back above $50,000 as developers agree on cryptography upgrade</h3><p>aktien.news headlined that Bitcoin jumped above $50,000 after an agreement on a cryptography upgrade, while Börse Express reported this morning that the $50,000 level was lost again. Separately, Bitcoin Magazine reports that a Waystone compromise moves developers closer to a post-quantum output type, though activation details are left for later. No free source was found for the price move itself.</p><div class="nolink">No free link, summary only</div></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Romania adopts emergency ordinance for MiCA crypto licensing</h3><p>Romania adopted an emergency ordinance to set up MiCA crypto licensing and give its regulator authority over crypto service providers.</p><div class="meta">WEEX · 1 Jan · summary only</div></li><li><h3>Hong Kong begins crypto tax reporting ahead of 2028 data exchange</h3><p>Hong Kong started crypto tax reporting ahead of a 2028 data exchange; a separate report says new crypto tax-data rules also start Jan. 1 in Singapore.</p><div class="meta">TokenPost · 1 Jan · summary only</div></li><li><h3>South Korea proposes law to bring crypto services under regulation</h3><p>A proposed South Korean law would bring crypto services under regulation.</p><div class="meta">Chosunbiz · 31 Dec · summary only</div></li><li><h3>North Koreans arrested in Cambodia over $1.21B Bitcoin fraud</h3><p>North Korean nationals were arrested in Cambodia in connection with a $1.21 billion Bitcoin fraud.</p><div class="meta">FinanceFeeds · 31 Dec · summary only</div></li><li><h3>Morgan Stanley&#x27;s Bitcoin ETF MSBT gathers about $0.9B in 2026</h3><p>Morgan Stanley&#x27;s low-fee Bitcoin ETF MSBT took in about $0.9 billion in 2026 while the wider market lost about $7 billion.</p><div class="meta">AktienCheck.de · 31 Dec · summary only</div></li><li><h3>Crypto hackers ended 2026 with the year&#x27;s most active month</h3><p>Crypto hackers had their most active month of 2026 in December.</p><div class="meta">Yahoo! Finanzen Deutschland · 1 Jan · summary only</div></li><li><h3>Quantum attacks on Bitcoin still &#x27;far off&#x27;, says Bill Miller IV</h3><p>Bill Miller IV said quantum attacks on Bitcoin remain far in the future.</p><div class="meta">CoinMarketCap · 31 Dec · summary only</div></li><li><h3>Bitcoin wallet Bither shuts down on Jan. 1, citing SPV limits</h3><p>The Bitcoin wallet Bither is ending operations on Jan. 1 and points to the limits of SPV.</p><div class="meta">CoinMarketCap · 31 Dec · summary only</div></li><li><h3>Bitcoin fees fall to lowest level since 2020</h3><p>Bitcoin transaction fees have dropped to their lowest level since 2020.</p><div class="meta">Börse Global · 1 Jan · summary only</div></li><li><h3>Ripple&#x27;s 2026: bank charter, Robinhood deal and a $3B stablecoin</h3><p>A year-end review highlights Ripple&#x27;s bank charter, a Robinhood deal and a $3B stablecoin.</p><div class="meta">Bitcoin News · 1 Jan · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
