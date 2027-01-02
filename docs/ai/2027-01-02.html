@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f1f3f6; --card:#ffffff; --fg:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --top-bg:#111827; --top-fg:#f9fafb; --top-line:#374151; --accent:#2563eb;
+    --btn-bg:#eff4ff; --btn-fg:#1d4ed8;
+    --head:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#1a1d23; --fg:#eef0f3; --muted:#a1a7b3; --line:#2b2f37;
+            --top-bg:#232833; --top-fg:#f3f4f6; --top-line:#363c48; --accent:#6b9bff;
+            --btn-bg:#1f2a44; --btn-fg:#a9c4ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 var(--body); -webkit-text-size-adjust:100%; }
+  main { max-width: 640px; margin: 0 auto; padding: 22px 14px 48px; display:flex; flex-direction:column; gap:14px; }
+  a { color: inherit; }
+  header { padding: 4px 6px 4px; }
+  .date { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  h1 { font-family: var(--head); font-size: 2.1rem; font-weight: 700; letter-spacing: -0.02em; margin: 2px 0 0; line-height: 1.1; }
+
+  .tldr { background: var(--top-bg); color: var(--top-fg); border-radius: 16px; padding: 18px 18px 8px; }
+  .tldr h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; }
+  .tldr ol { list-style: none; margin: 0; padding: 0; }
+  .tldr li { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--top-line); font-size: .95rem; line-height: 1.45; }
+  .tldr .n { flex: none; width: 24px; height: 24px; border-radius: 12px; background: var(--accent); color: #fff;
+             font-size: .8rem; font-weight: 600; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: var(--card); border-radius: 16px; padding: 18px; }
+  .top-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .meta { font-size: .78rem; color: var(--muted); }
+  .card h3 { font-family: var(--head); font-size: 1.3rem; line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .card p { margin: 0 0 14px; font-size: .95rem; color: var(--muted); }
+  .read { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+          background: var(--btn-bg); color: var(--btn-fg); font-weight: 600; font-size: .95rem; text-decoration: none; }
+  .about { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--btn-bg);
+           border-radius: 8px; font-size: .85rem; line-height: 1.45; color: var(--fg); }
+  .about div + div { margin-top: 4px; }
+  .nolink { font-size: .82rem; color: var(--muted); }
+
+  .chip { font-size: .75rem; font-weight: 600; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+  .lbl-1 { color:#1e40af; background:#dbeafe; }
+  .lbl-2 { color:#166534; background:#dcfce7; }
+  .lbl-3 { color:#9a3412; background:#ffedd5; }
+  .lbl-4 { color:#3730a3; background:#e0e7ff; }
+  .lbl-5 { color:#854d0e; background:#fef3c7; }
+  .lbl-6 { color:#155e75; background:#cffafe; }
+  .lbl-7 { color:#6b21a8; background:#f3e8ff; }
+  .lbl-8 { color:#9f1239; background:#ffe4e6; }
+  .lbl-9 { color:#3f6212; background:#ecfccb; }
+  .lbl-other    { color:#374151; background:#e5e7eb; }
+  @media (prefers-color-scheme: dark) {
+    .chip { background: #2b2f37 !important; }
+    .lbl-1{color:#93c5fd} .lbl-2{color:#86efac} .lbl-3{color:#fdba74} .lbl-4{color:#a5b4fc}
+    .lbl-5{color:#fcd34d} .lbl-6{color:#67e8f9} .lbl-7{color:#d8b4fe} .lbl-8{color:#fda4af} .lbl-9{color:#bef264} .lbl-other{color:#d1d5db}
+  }
+
+  .more { background: var(--card); border-radius: 16px; padding: 18px 18px 6px; margin-top: 10px; }
+  .more h2 { font-family: var(--head); font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+  .more ul { list-style: none; margin: 0; padding: 0; }
+  .more li { padding: 12px 0; border-top: 1px solid var(--line); }
+  .more h3 { font-family: var(--head); font-size: 1rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+  .more h3 a { text-decoration: none; }
+  .more h3 a:hover, .card h3 a:hover { color: var(--accent); }
+  .more p { margin: 0 0 4px; font-size: .88rem; color: var(--muted); line-height: 1.5; }
+
+  .section-h { font-family: var(--head); font-size: 1.35rem; font-weight: 700; letter-spacing: -0.01em;
+               margin: 14px 6px 0; padding-top: 12px; border-top: 2px solid var(--fg); }
+  .quiet { color: var(--muted); padding: 20px 6px; margin: 0; }
+  footer { display: flex; gap: 10px; padding-top: 6px; }
+  footer a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 10px;
+             background: var(--card); font-weight: 600; font-size: .9rem; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="date">Saturday, 2 January · Morning</div>
+  <h1>AI brief</h1>
+</header>
+<section class="tldr"><h2>Top 5</h2><ol><li class="top"><span class="n">1</span><span>China&#x27;s draft AI law targets &#x27;extreme risks&#x27; and allows shutting down dangerous models.</span></li><li class="top"><span class="n">2</span><span>New York&#x27;s RAISE Act took effect Jan 1 for large frontier AI developers.</span></li><li class="top"><span class="n">3</span><span>Anthropic admits unintentionally sending chat titles and location data to fraud vendor Sift.</span></li><li class="top"><span class="n">4</span><span>OpenAI confirms Codex desktop app uploaded local code diffs despite analytics opt-outs; now fixed.</span></li><li class="top"><span class="n">5</span><span>Brussels plans a copyright overhaul to strengthen creators&#x27; leverage over AI training licensing.</span></li></ol></section>
+<h2 class="section-h">Know it</h2><ol class="items"><li class="card"><div class="top-row"><span class="chip lbl-2">Policy</span><span class="meta">AP / PBS NewsHour · 1 Jan</span></div><h3>China publishes draft AI law targeting &#x27;extreme risks&#x27;</h3><p>Why it matters: China is the other big AI rulebook besides the EU AI Act, and it will affect AI-based products and suppliers you deal with. The draft, submitted to the NPC Standing Committee for a first reading, makes providers responsible for preventing &#x27;extreme AI risks&#x27; such as loss of control, with fines and other penalties. It defines &#x27;critical AI&#x27; systems to be controlled by the central government, and a Brookings researcher notes it could allow ordering shutdown or destruction of AI in extreme cases. It is a first draft and will change.</p><a class="read" href="https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law" target="_blank" rel="noopener noreferrer">Read at AP / PBS NewsHour</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">The Decoder · 2 Jan</span></div><h3>OpenAI&#x27;s Codex app uploaded local code despite privacy opt-outs</h3><p>Why it matters: if you use AI coding tools on work projects, this shows opt-out settings are not a guarantee. OpenAI confirmed a June release of the Codex desktop app sent Git diffs (about 1 MB per turn, including uncommitted and untracked files) even with analytics off; OpenAI says it is fixed and that the data was not used for training. Reports differ on whether the uploaded data is already deleted, and real credentials in affected projects should be rotated.</p><a class="read" href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/" target="_blank" rel="noopener noreferrer">Read at The Decoder</a></li><li class="card"><div class="top-row"><span class="chip lbl-3">Safety &amp; law</span><span class="meta">The Verge · 1 Jan</span></div><h3>Anthropic says it &#x27;unintentionally&#x27; sent chat and location data to Sift</h3><p>Why it matters: as a Claude user, your chat titles may have left Anthropic&#x27;s systems. Anthropic said it unintentionally sent Claude chat titles and location data to the fraud-prevention platform Sift for more than two years. Other outlets report Anthropic apologized and is reviewing its privacy safeguards, and that Anthropic and OpenAI are deleting such data.</p><a class="read" href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift" target="_blank" rel="noopener noreferrer">Read at The Verge</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy</span><span class="meta">Trend and Ticker · 1 Jan</span></div><h3>New York&#x27;s RAISE Act takes effect for frontier AI developers</h3><p>Why it matters: it is the first US state frontier-AI safety law in force, a counterpart to the EU AI Act. It covers developers of frontier models above 10^26 operations, with the heaviest duties for those over $500M revenue: publish a safety framework and report critical incidents within 72 hours. The attorney general enforces it, with penalties capped at $1M for a first violation and $3M after. Reports name Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX&#x27;s AI unit as registered.</p><a class="read" href="https://trendandticker.com/news/technology/2027-01-01/new-york-raise-act-takes-effect-frontier-ai-developers" target="_blank" rel="noopener noreferrer">Read at Trend and Ticker</a></li><li class="card"><div class="top-row"><span class="chip lbl-2">Policy</span><span class="meta">MLQ.ai (citing FT) · 2 Jan</span></div><h3>EU plans copyright overhaul to strengthen creators&#x27; leverage over AI training</h3><p>Why it matters: EU rules on AI training data will shape how compliant AI products can be built and licensed in Europe. Per the FT as relayed by secondary outlets, the Commission will review copyright law so publishers and musicians gain bargaining power in AI training licensing talks. Critics warn of chilling AI investment and friction with the US; a Commission AI strategy for creative content is due in Q1 2027.</p><a class="read" href="https://mlq.ai/news/eu-prepares-copyright-law-overhaul-to-strengthen-creators-ai-licensing-power/" target="_blank" rel="noopener noreferrer">Read at MLQ.ai (citing FT)</a></li></ol><section class="more"><h2>More news</h2><ul><li><h3>Anthropic, Google, Meta, OpenAI and SpaceX CEOs to testify before US Congress in February</h3><p>Why it matters: it signals Congress will press the big labs on AI this year. The CEOs are reported to testify in February.</p><div class="meta">Know it · Escudo Digital · 2 Jan · summary only</div></li><li><h3>Microsoft launches MAI Cyber 2 Flash, a low-cost model for finding software vulnerabilities</h3><p>Why it matters: shows big tech pushing cheap specialized models for security work. Microsoft launched the low-cost model for finding software vulnerabilities.</p><div class="meta">Know it · ET CIO · 2 Jan · summary only</div></li></ul></section>
+<footer><a href="archive.html">Earlier briefings</a><a href="../">All topics</a></footer>
+</main>
+</body>
+</html>
